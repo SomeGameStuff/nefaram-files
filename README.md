@@ -19,3 +19,7 @@ Source of record: use this repository at `<repo-root>` for source edits, commits
 | MO2 Mod List Compare | `tools/ModListCompare` | Compares another MO2 `modlist.txt` against the local NEFARAM install and drafts installer manifests for missing mods. | Python script plus generated comparison output in `out`. | Run `python tools/ModListCompare/compare_modlists.py --source-modlist <local-download>\modlist.txt --mo2-root <mo2-root>`. | Review `out/missing.md`, then feed selected `out/manifests/*.mods.txt` files to the Mod Group Installer. |
 
 Each listed folder has a README with purpose, source, build, and install notes.
+
+## Mod research
+
+[NEFARAM Discord mod recommendations August to November 2026](docs/nefaram-discord-mods-2026-11.md) lists mods, patches, presets, tools, and guides shared in the mod suggestions and modding channels, with community feedback and source links.
