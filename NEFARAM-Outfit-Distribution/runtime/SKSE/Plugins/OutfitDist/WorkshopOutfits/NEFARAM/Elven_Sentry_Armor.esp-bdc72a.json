@@ -1,0 +1,204 @@
+{
+  "packName": "NEFARAM | Elven Sentry Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_cb2ef4116ff679e910ef",
+      "name": "Elven Sentry Steel Cuirass",
+      "items": [
+        {
+          "reference": "0x0007D8~Elven Sentry Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007D9~Elven Sentry Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DA~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DB~Elven Sentry Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DC~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DD~Elven Sentry Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DE~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007DF~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007F7~Elven Sentry Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2fd92f00403e3a0d0d01",
+      "name": "Elven Sentry Golden Cuirass",
+      "items": [
+        {
+          "reference": "0x00080E~Elven Sentry Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007F6~Elven Sentry Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000818~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000823~Elven Sentry Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~Elven Sentry Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Elven Sentry Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e781bfa54db31880b9a5",
+      "name": "Elven Sentry Ebony Cuirass",
+      "items": [
+        {
+          "reference": "0x0007C7~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007C1~Elven Sentry Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007BF~Elven Sentry Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0007F5~Elven Sentry Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082D~Elven Sentry Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082F~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Elven Sentry Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000833~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~Elven Sentry Armor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

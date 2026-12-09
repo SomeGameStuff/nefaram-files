@@ -1,0 +1,192 @@
+{
+  "packName": "NEFARAM | TsunTsun Armor Remastered",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_b7c0cf4ca10c3bf474fa",
+      "name": "TsunTsun Upper Belt - Light [pairing review]",
+      "items": [
+        {
+          "reference": "0x000814~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000839~TsunTsun Armor Remastered.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~TsunTsun Armor Remastered.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a1353f20f984a2f20b5",
+      "name": "TsunTsun Upper Belt - Dark [pairing review]",
+      "items": [
+        {
+          "reference": "0x000815~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TsunTsun Armor Remastered.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TsunTsun Armor Remastered.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_18dd4c7fc242d6a50b55",
+      "name": "TsunTsun Upper Slipped - Light [pairing review]",
+      "items": [
+        {
+          "reference": "0x000816~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1ea41c9dad7ed82c0cc1",
+      "name": "TsunTsun Upper Slipped - Dark [pairing review]",
+      "items": [
+        {
+          "reference": "0x000817~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cb2bf9d4a1552d57d4d0",
+      "name": "TsunTsun Upper Pasties - Light [pairing review]",
+      "items": [
+        {
+          "reference": "0x000818~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5ee23517603cf9c5a3ea",
+      "name": "TsunTsun Upper Slipped [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081A~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7f346cea00a060d20cd9",
+      "name": "TsunTsun Upper Pasties - Dark [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081B~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f311360dc5fade9b39ac",
+      "name": "TsunTsun Upper Belt",
+      "items": [
+        {
+          "reference": "0x000D69~TsunTsun Armor Remastered.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6E~TsunTsun Armor Remastered.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6B~TsunTsun Armor Remastered.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6C~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1069dfa5e28ba1079342",
+      "name": "TsunTsun Upper Pasties [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6D~TsunTsun Armor Remastered.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | [Rayzar] Absolvo Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_7df484297a90ae6f3e5a",
+      "name": "Absolvo Armor - Torso [pairing review]",
+      "items": [
+        {
+          "reference": "0x000800~[Rayzar] Absolvo Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

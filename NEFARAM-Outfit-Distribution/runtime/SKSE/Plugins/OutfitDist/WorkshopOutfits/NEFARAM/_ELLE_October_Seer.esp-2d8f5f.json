@@ -1,0 +1,186 @@
+{
+  "packName": "NEFARAM | [ELLE] October Seer",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_058b3d08aff1ef219d5d",
+      "name": "[E] Seer Corset 3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000802~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_88b8006e16d676af478e",
+      "name": "[E] Seer Corset 1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000867~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c4ccb76c48ab3850d6ab",
+      "name": "[E] Seer Corset 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000868~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96e9934a1563f9714a3e",
+      "name": "[E] Seer Corset 4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000869~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6f5e4e05845f456d0995",
+      "name": "[E] Seer Corset 5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086A~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b496b355a42e59aa462b",
+      "name": "[E] Seer Corset 6 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086B~[ELLE] October Seer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[ELLE] October Seer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[ELLE] October Seer.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

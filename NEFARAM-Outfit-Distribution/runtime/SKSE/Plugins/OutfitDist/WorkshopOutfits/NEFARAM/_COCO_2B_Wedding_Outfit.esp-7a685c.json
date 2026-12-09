@@ -1,0 +1,174 @@
+{
+  "packName": "NEFARAM | [COCO] 2B Wedding Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_0f523a50aeeb6d34b0ff",
+      "name": "[COCO]2B Wedding Bra 02",
+      "items": [
+        {
+          "reference": "0x00082B~[COCO] 2B Wedding Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~[COCO] 2B Wedding Outfit.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[COCO] 2B Wedding Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~[COCO] 2B Wedding Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[COCO] 2B Wedding Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~[COCO] 2B Wedding Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0c27310920f961c7c9e2",
+      "name": "[COCO]2B Wedding BraS 02",
+      "items": [
+        {
+          "reference": "0x00083B~[COCO] 2B Wedding Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~[COCO] 2B Wedding Outfit.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[COCO] 2B Wedding Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~[COCO] 2B Wedding Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[COCO] 2B Wedding Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~[COCO] 2B Wedding Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5270ddd1cd42440e98b2",
+      "name": "[COCO]2B Wedding Bra 01",
+      "items": [
+        {
+          "reference": "0x000862~[COCO] 2B Wedding Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000877~[COCO] 2B Wedding Outfit.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~[COCO] 2B Wedding Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~[COCO] 2B Wedding Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~[COCO] 2B Wedding Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[COCO] 2B Wedding Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7c9d7a42de9a217b3774",
+      "name": "[COCO]2B Wedding BraS 01",
+      "items": [
+        {
+          "reference": "0x000873~[COCO] 2B Wedding Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000877~[COCO] 2B Wedding Outfit.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~[COCO] 2B Wedding Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~[COCO] 2B Wedding Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~[COCO] 2B Wedding Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[COCO] 2B Wedding Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

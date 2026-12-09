@@ -1,0 +1,114 @@
+{
+  "packName": "NEFARAM | [COCO] Twilight Sorceress",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_3df06b8446ed51505c01",
+      "name": "[COCO] Twilight Sorceress Bra II",
+      "items": [
+        {
+          "reference": "0x00080F~[COCO] Twilight Sorceress.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000819~[COCO] Twilight Sorceress.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000815~[COCO] Twilight Sorceress.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~[COCO] Twilight Sorceress.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~[COCO] Twilight Sorceress.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2b0908bf6bfb25428342",
+      "name": "[COCO] Twilight Sorceress Bra III",
+      "items": [
+        {
+          "reference": "0x000810~[COCO] Twilight Sorceress.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087F~[COCO] Twilight Sorceress.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~[COCO] Twilight Sorceress.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[COCO] Twilight Sorceress.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000884~[COCO] Twilight Sorceress.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_43aeaaf7ba7cf7aa2188",
+      "name": "[COCO] Twilight Sorceress Bra I",
+      "items": [
+        {
+          "reference": "0x00085C~[COCO] Twilight Sorceress.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~[COCO] Twilight Sorceress.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~[COCO] Twilight Sorceress.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085E~[COCO] Twilight Sorceress.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~[COCO] Twilight Sorceress.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

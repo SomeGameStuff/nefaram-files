@@ -1,0 +1,1350 @@
+{
+  "packName": "NEFARAM | ralfetas-deze-clothing",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a551897e674e9b3a8803",
+      "name": "Deze Blacksmith's Apron",
+      "items": [
+        {
+          "reference": "0x000BCE~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD2~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD0~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28c6c4b1b09940e8d65d",
+      "name": "Deze Alchemist Apron",
+      "items": [
+        {
+          "reference": "0x000BD4~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD2~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD8~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7e539fa8440d6c773d05",
+      "name": "Dealer",
+      "items": [
+        {
+          "reference": "0x000BDA~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6fa6e9baa8317e83ae3d",
+      "name": "Deze Blacksmith's Apron",
+      "items": [
+        {
+          "reference": "0x000BDE~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BDF~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE0~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_336baa432eaa299b05be",
+      "name": "Deze Alchemist Apron",
+      "items": [
+        {
+          "reference": "0x000BE1~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BDE~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6637c655d37b9256569c",
+      "name": "Dealer",
+      "items": [
+        {
+          "reference": "0x000BDE~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE3~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B78~pantiesofskyrim.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f3b74ae320e93f941c99",
+      "name": "Master Dress of Restoration",
+      "items": [
+        {
+          "reference": "0x000BE7~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b0e47091700b69638e4c",
+      "name": "Dress of Restoration",
+      "items": [
+        {
+          "reference": "0x000BE9~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BEE~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_40eca3ebda2903d1f712",
+      "name": "Apprentice Dress",
+      "items": [
+        {
+          "reference": "0x000BF4~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF5~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8dfd71edd73d56d2873f",
+      "name": "Apprentice Dress",
+      "items": [
+        {
+          "reference": "0x000BF6~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF5~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_93f843505d09374b1972",
+      "name": "Journey Dress",
+      "items": [
+        {
+          "reference": "0x000BF8~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF9~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_468091e3fda9f3c34595",
+      "name": "Destruction Bodysuit",
+      "items": [
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0D~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C11~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c45f25c56fca296a0139",
+      "name": "Apprentice Dress",
+      "items": [
+        {
+          "reference": "0x000C1D~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C19~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C17~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4c1c93ce03fab9b99b6c",
+      "name": "Destruction Bodysuit",
+      "items": [
+        {
+          "reference": "0x000C1F~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a41684cbde852a0828a3",
+      "name": "Apprentice Dress",
+      "items": [
+        {
+          "reference": "0x000C20~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF5~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cee1523228bf3193c551",
+      "name": "Dress of Restoration",
+      "items": [
+        {
+          "reference": "0x000C26~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_207a828ef25c710a72e0",
+      "name": "Necromancer Dress",
+      "items": [
+        {
+          "reference": "0x000C2D~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4ac8f9216d68ff05ca1e",
+      "name": "Necromancer of Alteration",
+      "items": [
+        {
+          "reference": "0x000C35~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8a24272b81253e19a891",
+      "name": "Necromancer of Eminent Alteration",
+      "items": [
+        {
+          "reference": "0x000C36~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_587611c6ea91f0270027",
+      "name": "Necromancer of Peerless Alteration",
+      "items": [
+        {
+          "reference": "0x000C37~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cafcd750e5437d2d5572",
+      "name": "Necromancer of Conjuration",
+      "items": [
+        {
+          "reference": "0x000C38~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_10384e8ef38d16f7261f",
+      "name": "Necromancer of Eminent Conjuration",
+      "items": [
+        {
+          "reference": "0x000C39~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6fb1147c39274fa190b8",
+      "name": "Necromancer of Peerless Conjuration",
+      "items": [
+        {
+          "reference": "0x000C3A~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e1977672a0263a4dfab6",
+      "name": "Necromancer of Destruction",
+      "items": [
+        {
+          "reference": "0x000C3B~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8abd9381cbc5180f66d7",
+      "name": "Necromancer of Eminent Destruction",
+      "items": [
+        {
+          "reference": "0x000C3C~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8795efc4254497c2ccbc",
+      "name": "Necromancer of Peerless Destruction",
+      "items": [
+        {
+          "reference": "0x000C3D~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_77f95371c5c82c17e776",
+      "name": "Necromancer of Illusion",
+      "items": [
+        {
+          "reference": "0x000C3E~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_68dbac19b46482906735",
+      "name": "Necromancer of Eminent Illusion",
+      "items": [
+        {
+          "reference": "0x000C3F~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5b7b8fc77a4520785592",
+      "name": "Necromancer of Peerless Illusion",
+      "items": [
+        {
+          "reference": "0x000C40~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a33a9b704e23599c797",
+      "name": "Necromancer of Peerless Restoration",
+      "items": [
+        {
+          "reference": "0x000C41~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_edec45bb85fccb04be2d",
+      "name": "Necromancer of Eminent Restoration",
+      "items": [
+        {
+          "reference": "0x000C42~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1d0dc26dfa01d1d2c568",
+      "name": "Necromancer of Restoration",
+      "items": [
+        {
+          "reference": "0x000C43~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_43951b86cfa8ea49b8ef",
+      "name": "Necromancer of Resurgence",
+      "items": [
+        {
+          "reference": "0x000C44~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cef1c766ed7ca5485bf7",
+      "name": "Necromancer of Recharging",
+      "items": [
+        {
+          "reference": "0x000C45~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C46~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e27ea55805c7627016e3",
+      "name": "Warlock",
+      "items": [
+        {
+          "reference": "0x000C4A~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ef082bb31006689aafd3",
+      "name": "Warlock of Alteration",
+      "items": [
+        {
+          "reference": "0x000C4C~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eec4490ebdccd3276f5b",
+      "name": "Warlock of Eminent Alteration",
+      "items": [
+        {
+          "reference": "0x000C4D~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d8a4be8bd5d11fc526f",
+      "name": "Warlock of  Peerless Alteration",
+      "items": [
+        {
+          "reference": "0x000C4E~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3028e9760edd4d08c72",
+      "name": "Warlock of Conjuration",
+      "items": [
+        {
+          "reference": "0x000C4F~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_32ccef087522f89b41e4",
+      "name": "Warlock of Eminent Conjuration",
+      "items": [
+        {
+          "reference": "0x000C50~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b9b56210bfdccad80d46",
+      "name": "Warlock of Peerless Conjuration",
+      "items": [
+        {
+          "reference": "0x000C51~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55d9fd8f93899d78e5f2",
+      "name": "Warlock of Destruction",
+      "items": [
+        {
+          "reference": "0x000C52~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1c5a72c89cda70f626d",
+      "name": "Warlock of Eminent Destruction",
+      "items": [
+        {
+          "reference": "0x000C53~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8be87e7f40d01a1b99d5",
+      "name": "Warlock of Peerless Destruction",
+      "items": [
+        {
+          "reference": "0x000C54~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C08~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C0A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a458456e606a9ae5974",
+      "name": "Warlock of Illusion",
+      "items": [
+        {
+          "reference": "0x000C55~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_30f6580c5c7d86f81eb7",
+      "name": "Warlock of Eminent Illusion",
+      "items": [
+        {
+          "reference": "0x000C56~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_abe9a5bfa465204056dc",
+      "name": "Warlock of Peerless Illusion",
+      "items": [
+        {
+          "reference": "0x000C57~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_794dcd7013ae1eaebae6",
+      "name": "Warlock of Restoration",
+      "items": [
+        {
+          "reference": "0x000C58~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6e8a399fe1046e21e50d",
+      "name": "Warlock of Eminent Restoration",
+      "items": [
+        {
+          "reference": "0x000C59~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_24391a3927da4ee7f601",
+      "name": "Warlock of Peerless Restoration",
+      "items": [
+        {
+          "reference": "0x000C5A~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE8~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_081564fa538880e8df89",
+      "name": "Warlock of Recharging",
+      "items": [
+        {
+          "reference": "0x000C5B~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dfd230a9a71266f428ab",
+      "name": "Warlock of Resurgence",
+      "items": [
+        {
+          "reference": "0x000C5C~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C49~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6cbc8d678663d011e62f",
+      "name": "Court Bodysuit",
+      "items": [
+        {
+          "reference": "0x000C66~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C64~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C6A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C6C~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_41a9fd53cb30bca55429",
+      "name": "Court Bodysuit",
+      "items": [
+        {
+          "reference": "0x000C68~ralfetas-deze-clothing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C66~ralfetas-deze-clothing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C6C~ralfetas-deze-clothing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C6A~ralfetas-deze-clothing.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

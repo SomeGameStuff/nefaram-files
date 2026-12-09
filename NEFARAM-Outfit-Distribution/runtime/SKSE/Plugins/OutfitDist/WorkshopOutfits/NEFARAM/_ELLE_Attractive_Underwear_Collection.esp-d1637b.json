@@ -1,0 +1,2112 @@
+{
+  "packName": "NEFARAM | [ELLE] Attractive Underwear Collection",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_2d810fbd6d76c2f51424",
+      "name": "[E] Vivacity - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000957~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7daf4aff061c4e9fa925",
+      "name": "[E] Conservative - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x000845~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5033a853ef716e46486f",
+      "name": "[E] Conservative - Black",
+      "items": [
+        {
+          "reference": "0x000846~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_64d8569c17b91de7bd8a",
+      "name": "[E] Conservative - Pink",
+      "items": [
+        {
+          "reference": "0x000847~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_26b36cb731ac78fa7316",
+      "name": "[E] Conservative - Purple",
+      "items": [
+        {
+          "reference": "0x000848~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b741dbec4f7734523c8e",
+      "name": "[E] Conservative - Red",
+      "items": [
+        {
+          "reference": "0x000849~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6172ded1eff145ea78fe",
+      "name": "[E] Conservative - White",
+      "items": [
+        {
+          "reference": "0x00084A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3bfc5696d39925630465",
+      "name": "[E] Conservative - Yellow",
+      "items": [
+        {
+          "reference": "0x00084B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_adcb143746853c64f697",
+      "name": "[E] Conservative - Green",
+      "items": [
+        {
+          "reference": "0x00084C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e7504f2b6d7494ff8684",
+      "name": "[E] Conservative - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x00084D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eac728ebd5dd6649b98b",
+      "name": "[E] Conservative - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x00084E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_204e3799e50e9d3871af",
+      "name": "[E] Conservative - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x00084F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bf53c9df7e251be32b7a",
+      "name": "[E] Conservative - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000850~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_69a7cbf63d26ea61d861",
+      "name": "[E] Conservative - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000851~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3a51524dcef3e37be6b3",
+      "name": "[E] Conservative - Fishnets - Yellow [pairing review]",
+      "items": [
+        {
+          "reference": "0x000852~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9318cd58826dd22a3366",
+      "name": "[E] Hot Suit - Pink",
+      "items": [
+        {
+          "reference": "0x000853~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_50a5a64eefebf800ae7d",
+      "name": "[E] Hot Suit - Purple",
+      "items": [
+        {
+          "reference": "0x000854~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_238b76660d543d89820c",
+      "name": "[E] Hot Suit - Red",
+      "items": [
+        {
+          "reference": "0x000855~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_205b1762e6481218494b",
+      "name": "[E] Hot Suit - White",
+      "items": [
+        {
+          "reference": "0x000856~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ad001fcaeaf71623a07a",
+      "name": "[E] Cool Suit - Black",
+      "items": [
+        {
+          "reference": "0x000857~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_02bff172d8b4eb2a643b",
+      "name": "[E] Cool Suit - Green",
+      "items": [
+        {
+          "reference": "0x000858~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5f4d718869babeb3f78c",
+      "name": "[E] Cool Suit - Orange",
+      "items": [
+        {
+          "reference": "0x000859~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_966a3ee42f6a68efba24",
+      "name": "[E] Cool Suit - Pink",
+      "items": [
+        {
+          "reference": "0x00085A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_567dff9e9c114933befa",
+      "name": "[E] Cool Suit - Purple",
+      "items": [
+        {
+          "reference": "0x00085B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b60a94e979cea6c4a858",
+      "name": "[E] Cool Suit - Red",
+      "items": [
+        {
+          "reference": "0x00085C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_09212163b070e27e736c",
+      "name": "[E] Cool Suit - White",
+      "items": [
+        {
+          "reference": "0x00085D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ccbce7f0f2167df7d14",
+      "name": "[E] Hot Suit - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_de18fac180454d48da49",
+      "name": "[E] Hot Suit - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_432dbc32249837fe95b8",
+      "name": "[E] Hot Suit - Fishnets - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x000860~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9e7ae57f740bbfe4e627",
+      "name": "[E] Hot Suit - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000861~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4980541c7dd11c2d8105",
+      "name": "[E] Hot Suit - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x000862~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_402491083abfc52fda66",
+      "name": "[E] Hot Suit - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000863~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dee246b79fab2915651a",
+      "name": "[E] Hot Suit - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000864~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fd13556146a1b07e9415",
+      "name": "[E] Hot Suit - Black",
+      "items": [
+        {
+          "reference": "0x000865~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fb5f4f71c9faca131adb",
+      "name": "[E] Hot Suit - Green",
+      "items": [
+        {
+          "reference": "0x000866~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0ae256bc76c885053194",
+      "name": "[E] Hot Suit - Orange",
+      "items": [
+        {
+          "reference": "0x000867~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d993d99397c991c137dd",
+      "name": "[E] Provocative - White",
+      "items": [
+        {
+          "reference": "0x000868~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0948d37c54522e082a90",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x000869~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_32e3ce2820fa7cde8cac",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_da1fb622f47a57cff37b",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e275d0ce36ae00ea8f24",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55e6471b55634d1884d9",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d384c1afc495de01f999",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f4bab220011fd9381934",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a503c462efe4c01af434",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Lower - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000870~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d2e0b30287fbd15b835b",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000871~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ae8c78915b39c355181f",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x000872~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_43bdfaee6d2cdfea8b50",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000873~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55970e22f767945a2f31",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x000874~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7ef05c95419acdce03af",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000875~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5d4e53386b213dfaf552",
+      "name": "[E] Nightclub Jumpsuit - Fishnets Full - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000876~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2c725c4b2548484d21df",
+      "name": "[E] Provocative - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x000877~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf9ab566c888b4bf000d",
+      "name": "[E] Provocative - Fishnets - Floral [pairing review]",
+      "items": [
+        {
+          "reference": "0x000878~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3933dc33d0bd01ea2ea6",
+      "name": "[E] Provocative - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000879~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_afed616e68d1f0a6e974",
+      "name": "[E] Provocative - Fishnets - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cffe70d1e02ad6429cd6",
+      "name": "[E] Provocative - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a3415dfc5d29c159aba",
+      "name": "[E] Provocative - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0cd41079815c1077ad74",
+      "name": "[E] Provocative - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_24c2a2229a15b98f5996",
+      "name": "[E] Provocative - Fishnets - Roses [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_953a3482332f3a674d95",
+      "name": "[E] Provocative - Fishnets - RosesV2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0fc7676f36cc8d436544",
+      "name": "[E] Provocative - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000880~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_df787dc3a80a323d652e",
+      "name": "[E] Provocative - Black",
+      "items": [
+        {
+          "reference": "0x000881~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_30c753dc882d462592df",
+      "name": "[E] Provocative - Green",
+      "items": [
+        {
+          "reference": "0x000882~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ecd7c0134c98527614a1",
+      "name": "[E] Provocative - Orange",
+      "items": [
+        {
+          "reference": "0x000883~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_541a8652345f87efe1bb",
+      "name": "[E] Provocative - Pink",
+      "items": [
+        {
+          "reference": "0x000884~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c02779086392cb6e92f4",
+      "name": "[E] Provocative - Purple",
+      "items": [
+        {
+          "reference": "0x000885~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a90403fdee872c3df96f",
+      "name": "[E] Provocative - Red",
+      "items": [
+        {
+          "reference": "0x000886~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_18ffd9534656bb1a9e90",
+      "name": "[E] Provocative - Rose",
+      "items": [
+        {
+          "reference": "0x000887~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4b9c1359d54314745bcb",
+      "name": "[E] Provocative - Floral",
+      "items": [
+        {
+          "reference": "0x000888~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_65a5ff8db0d11adcf775",
+      "name": "[E] Provocative - RoseV2",
+      "items": [
+        {
+          "reference": "0x000889~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ed2076a87909ef2c7d45",
+      "name": "[E] Queen - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x00092F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71025d6b7b1527e0e7ab",
+      "name": "[E] Queen - Fishnets - Floral [pairing review]",
+      "items": [
+        {
+          "reference": "0x000930~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3a4f5631fcb60c598311",
+      "name": "[E] Queen - Fishnets - Floralv2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000931~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_068cdee8fc9fa3afe7a1",
+      "name": "[E] Queen - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000932~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b4e6349e72f13e9c284f",
+      "name": "[E] Queen - Fishnets - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x000933~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a5a2d5c0be8dd6f0905f",
+      "name": "[E] Queen - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000934~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_33b0c3779ec974e437a6",
+      "name": "[E] Queen - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x000935~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f93af6378315da268027",
+      "name": "[E] Queen - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000936~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e29916db5fd15022124",
+      "name": "[E] Queen - Fishnets - Rose [pairing review]",
+      "items": [
+        {
+          "reference": "0x000937~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_775421dfd703b7f45b73",
+      "name": "[E] Queen - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000938~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b3e288ec61c78e2ef69f",
+      "name": "[E] Queen - Black",
+      "items": [
+        {
+          "reference": "0x000939~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fe716d1367868ccda5a3",
+      "name": "[E] Queen - Floral",
+      "items": [
+        {
+          "reference": "0x00093A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ffb5d61e2bf27eaccb69",
+      "name": "[E] Queen - FloralV2",
+      "items": [
+        {
+          "reference": "0x00093B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_50acb1b034368f0e4b72",
+      "name": "[E] Queen - Green",
+      "items": [
+        {
+          "reference": "0x00093C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_098d46e65a9e20d1a512",
+      "name": "[E] Queen - Orange",
+      "items": [
+        {
+          "reference": "0x00093D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f6ca12f4963858c674a5",
+      "name": "[E] Queen - Pink",
+      "items": [
+        {
+          "reference": "0x00093E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bbf0339553294d8198a9",
+      "name": "[E] Queen - Purple",
+      "items": [
+        {
+          "reference": "0x00093F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_21a4efc83e8a867b7922",
+      "name": "[E] Queen - Red",
+      "items": [
+        {
+          "reference": "0x000940~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bc08167b510ce2a5b1fb",
+      "name": "[E] Queen - Rose",
+      "items": [
+        {
+          "reference": "0x000941~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e064327152e2d2f7fa5f",
+      "name": "[E] Queen - White",
+      "items": [
+        {
+          "reference": "0x000942~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8c205f5cdc3257cc05a1",
+      "name": "[E] Sexy - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x000943~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bb3ed58f44b22e2be888",
+      "name": "[E] Sexy - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000944~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1619d70c79f775089f75",
+      "name": "[E] Sexy - Fishnets - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x000945~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e86e72159baa924d6229",
+      "name": "[E] Sexy - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000946~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_590ee273d2aa9eb15763",
+      "name": "[E] Sexy - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x000947~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_64a4a3bed36a2d22ec96",
+      "name": "[E] Sexy - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000948~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_751a4fd1353f2d5f4feb",
+      "name": "[E] Sexy - Fishnets - White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000949~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_45d9d7f78dca4d19195e",
+      "name": "[E] Sexy - Black",
+      "items": [
+        {
+          "reference": "0x00094A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aa490d3f89eb32b0d64f",
+      "name": "[E] Sexy - Green",
+      "items": [
+        {
+          "reference": "0x00094B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7666d0f03bba6955db87",
+      "name": "[E] Sexy - Orange",
+      "items": [
+        {
+          "reference": "0x00094C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1bfb871117e05cd65bec",
+      "name": "[E] Sexy - Pink",
+      "items": [
+        {
+          "reference": "0x00094D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_577436e9860a199800e0",
+      "name": "[E] Sexy - Purple",
+      "items": [
+        {
+          "reference": "0x00094E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0ec9f71c9f285ac8ba41",
+      "name": "[E] Sexy - Red",
+      "items": [
+        {
+          "reference": "0x00094F~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7910358dcb5b18ffcf69",
+      "name": "[E] Sexy - White",
+      "items": [
+        {
+          "reference": "0x000950~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_64d047213f58b64cb438",
+      "name": "[E] Vivacity - Fishnets - Black [pairing review]",
+      "items": [
+        {
+          "reference": "0x000951~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a02d87c6578587449dd",
+      "name": "[E] Vivacity - Fishnets - Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000952~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_77ac354b9799e864048b",
+      "name": "[E] Vivacity - Fishnets - Orange [pairing review]",
+      "items": [
+        {
+          "reference": "0x000953~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9fe2ee08471f829a7cad",
+      "name": "[E] Vivacity - Fishnets - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000954~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bfe7678ad4bf2a47a15c",
+      "name": "[E] Vivacity - Fishnets - Purple [pairing review]",
+      "items": [
+        {
+          "reference": "0x000955~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a20d7a09fe79e91e6fe",
+      "name": "[E] Vivacity - Fishnets - Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000956~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8cbd8066f0a98623a43b",
+      "name": "[E] Vivacity - Black",
+      "items": [
+        {
+          "reference": "0x000958~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c43b7db98627a8bd88b7",
+      "name": "[E] Vivacity - Green",
+      "items": [
+        {
+          "reference": "0x000959~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7645c44662dbb119a9bc",
+      "name": "[E] Vivacity - Orange",
+      "items": [
+        {
+          "reference": "0x00095A~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c0ff3e5263d92a362dcf",
+      "name": "[E] Vivacity - Pink",
+      "items": [
+        {
+          "reference": "0x00095B~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2f2af585ed2b918ca049",
+      "name": "[E] Vivacity - Purple",
+      "items": [
+        {
+          "reference": "0x00095C~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eaebf4428b1472456980",
+      "name": "[E] Vivacity - Red",
+      "items": [
+        {
+          "reference": "0x00095D~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_61135f3adacadea3844f",
+      "name": "[E] Vivacity - White",
+      "items": [
+        {
+          "reference": "0x00095E~[ELLE] Attractive Underwear Collection.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

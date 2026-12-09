@@ -1,0 +1,60 @@
+{
+  "packName": "NEFARAM | Sir Rumple Dark Elf Beastmaster",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_191a7ab4c0e89086b655",
+      "name": "Sir Rumple Dark Elf Beastmaster - Top (Blood) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D77~Sir Rumple Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0bbbd0679e207218252b",
+      "name": "Sir Rumple Dark Elf Beastmaster - Top (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D78~Sir Rumple Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_455eb84d5b166b9148c7",
+      "name": "Sir Rumple Dark Elf Beastmaster - Top (Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D79~Sir Rumple Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "packName": "NEFARAM | [Rektas] Nord Queen [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_8b4121598954b94147d6",
+      "name": "Nord Queen - Top 01",
+      "items": [
+        {
+          "reference": "0x000B7F~[Rektas] Nord Queen [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B81~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B79~[Rektas] Nord Queen [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B73~[Rektas] Nord Queen [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B75~[Rektas] Nord Queen [SE].esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B77~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B7D~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B44~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B71~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B7B~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_38a0e6ff53d4e68b9aa8",
+      "name": "Nord Queen - Top 02",
+      "items": [
+        {
+          "reference": "0x000BA2~[Rektas] Nord Queen [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BA4~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B98~[Rektas] Nord Queen [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B93~[Rektas] Nord Queen [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B96~[Rektas] Nord Queen [SE].esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B86~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B9F~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B8D~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B90~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B9B~[Rektas] Nord Queen [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

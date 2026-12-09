@@ -1,0 +1,96 @@
+{
+  "packName": "NEFARAM | [COCO] RONIN",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_3808b2e4c499ab0a5c67",
+      "name": "[COCO] RONIN Underwear [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B6~[COCO] RONIN.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_33165bb221fb07bf93da",
+      "name": "[COCO] RONIN Underwear 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008E3~[COCO] RONIN.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_61600a255f307b99b52b",
+      "name": "[COCO] RONIN Underwear 3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000906~[COCO] RONIN.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6beb0648c39c4ff1cc9f",
+      "name": "[COCO] RONIN Underwear 4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000928~[COCO] RONIN.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2c1f9453bac43b5217c1",
+      "name": "[COCO] RONIN Underwear 5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00093F~[COCO] RONIN.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

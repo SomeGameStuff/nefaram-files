@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | [Enovilum] Vampire Temptress Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_64cbf21cff9f73244e38",
+      "name": "[Envl] VT Corset [pairing review]",
+      "items": [
+        {
+          "reference": "0x000806~[Enovilum] Vampire Temptress Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[Enovilum] Vampire Temptress Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000803~[Enovilum] Vampire Temptress Armor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

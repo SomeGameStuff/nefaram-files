@@ -1,0 +1,174 @@
+{
+  "packName": "NEFARAM | ralfetas-deze-armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_49c321d4792eadf4862f",
+      "name": "Thieves Guild Armor - Deze [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BB6~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a63dd27eaf7f4d9b1310",
+      "name": "Guild Master's Armor - Deze [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BB7~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b0cca0dd7e5a258f27b4",
+      "name": "Thieves Guild Armor - Deze [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BBE~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e8ff1deb6c354da77a33",
+      "name": "Steel Plate Armor - Deze Skirt [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BC5~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d4282fa71ae9e865cb33",
+      "name": "Steel Plate Armor - Deze Panty",
+      "items": [
+        {
+          "reference": "0x01395B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01395D~Skyrim.esm",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BC7~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e9c377aad2337b1a502",
+      "name": "Whiterun Cuirass 1 - Deze",
+      "items": [
+        {
+          "reference": "0x000BCE~ralfetas-deze-armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BCF~ralfetas-deze-armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD9~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f29198b8c8cb29b0bee3",
+      "name": "Whiterun Cuirass 2 - Deze",
+      "items": [
+        {
+          "reference": "0x000BDC~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BCE~ralfetas-deze-armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BCF~ralfetas-deze-armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9eb95e6371ebcd83e05f",
+      "name": "Dwarven Armor - Deze",
+      "items": [
+        {
+          "reference": "0x01394C~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01394E~Skyrim.esm",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE2~ralfetas-deze-armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

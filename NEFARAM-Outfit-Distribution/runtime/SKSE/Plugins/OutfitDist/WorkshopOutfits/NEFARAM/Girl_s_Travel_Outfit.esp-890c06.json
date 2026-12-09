@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | Girl's Travel Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_484cf7e07e4556e28974",
+      "name": "Girl's Travel Outfit",
+      "items": [
+        {
+          "reference": "0x000803~Girl's Travel Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~Girl's Travel Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~Girl's Travel Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

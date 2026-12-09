@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | Turbo Sancta Amoris",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_dbdc1627160d20c8b2ad",
+      "name": "[TD] Sancta Amoris Clothes",
+      "items": [
+        {
+          "reference": "0x000801~Turbo Sancta Amoris.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000802~Turbo Sancta Amoris.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7383c28beb7732b7e60a",
+      "name": "[TD] Sancta Amoris Clothes Dark",
+      "items": [
+        {
+          "reference": "0x00081F~Turbo Sancta Amoris.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000820~Turbo Sancta Amoris.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cd469f32118952c54a29",
+      "name": "[TD] Sancta Amoris Clothes Red",
+      "items": [
+        {
+          "reference": "0x000833~Turbo Sancta Amoris.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~Turbo Sancta Amoris.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

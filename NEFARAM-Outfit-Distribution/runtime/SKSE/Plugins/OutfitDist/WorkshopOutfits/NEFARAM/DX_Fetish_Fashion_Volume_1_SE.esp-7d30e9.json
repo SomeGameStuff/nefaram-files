@@ -1,0 +1,150 @@
+{
+  "packName": "NEFARAM | DX Fetish Fashion Volume 1 SE",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f3599ac5c9a248d82e1d",
+      "name": "DXFC CallMeYours Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000804~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4065a5a3ffb8bfe86786",
+      "name": "DXFC CallMeYours Top Gold [pairing review]",
+      "items": [
+        {
+          "reference": "0x000807~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d1f87d3611ff2dd4c7c1",
+      "name": "DXFC CallMeYours Nonet Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000809~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_497cd7a3bf9738d5de35",
+      "name": "DXFC CallMeYours Nonet Top Gold [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080B~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c12662ae048063ccb9bb",
+      "name": "DXFC TooHotForYou top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000824~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082C~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_73c9835fd6ef27044249",
+      "name": "DXFC TooHotForYou top Gold [pairing review]",
+      "items": [
+        {
+          "reference": "0x000827~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082F~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_715227dd5460e6b16946",
+      "name": "DXFC FireMeUp Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000831~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9a5b422081e53950322c",
+      "name": "DXFC FireMeUp Top Gold [pairing review]",
+      "items": [
+        {
+          "reference": "0x000834~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000839~DX Fetish Fashion Volume 1 SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

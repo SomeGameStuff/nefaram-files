@@ -1,0 +1,528 @@
+{
+  "packName": "NEFARAM | DX Pornstar SE",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_6c71e79cedf85079c403",
+      "name": "DX Pornstar Underwear Leather NeonGreen",
+      "items": [
+        {
+          "reference": "0x007EC7~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b276bc66d62b5caa129d",
+      "name": "DX Pornstar Underwear ChromeDance",
+      "items": [
+        {
+          "reference": "0x00691C~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x009484~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_47e982458055de1045b7",
+      "name": "DX Pornstar Underwear Leather PeachBeige",
+      "items": [
+        {
+          "reference": "0x007ECA~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_363520d4ddd31521f3eb",
+      "name": "DX Pornstar Underwear PeachBeige",
+      "items": [
+        {
+          "reference": "0x005386~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089AF~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5c8249543929a1da5120",
+      "name": "DX Pornstar Underwear Leather Strawberry",
+      "items": [
+        {
+          "reference": "0x007ECD~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b985f9411a1e0a9942e3",
+      "name": "DX Pornstar Underwear Leather White",
+      "items": [
+        {
+          "reference": "0x007ED6~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x009F74~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f442793d7720c8f2cb06",
+      "name": "DX Pornstar Underwear BabyBlue",
+      "items": [
+        {
+          "reference": "0x0048B0~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00843B~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ece7ee2a8415454957e",
+      "name": "DX Pornstar Underwear Leather Eggplant",
+      "items": [
+        {
+          "reference": "0x007EC1~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089A6~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4d6fda977d280eb487c1",
+      "name": "DX Pornstar Underwear BabyPink",
+      "items": [
+        {
+          "reference": "0x0048B3~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089A0~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_caae3d4275167a5889ec",
+      "name": "DX Pornstar Underwear Leather Lilac",
+      "items": [
+        {
+          "reference": "0x007EC4~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0d8e9d46dd4591e18b2d",
+      "name": "DX Pornstar Underwear Gold",
+      "items": [
+        {
+          "reference": "0x00691F~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71bed1a1d23c92f00be2",
+      "name": "DX Pornstar Underwear Leather Black",
+      "items": [
+        {
+          "reference": "0x007EBE~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099FA~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_070705c7e5578bb8eb9d",
+      "name": "DX Pornstar Underwear ExtremeRainbow",
+      "items": [
+        {
+          "reference": "0x0063B7~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x009487~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c59a6146c5b5595e3659",
+      "name": "DX Pornstar Underwear Gold Rose",
+      "items": [
+        {
+          "reference": "0x006922~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00948D~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d1c247f786e42d8b73b2",
+      "name": "DX Pornstar Underwear Lilac",
+      "items": [
+        {
+          "reference": "0x004E1E~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089A9~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9fe6fc7ca5b106ae5413",
+      "name": "DX Pornstar Underwear Strawberry",
+      "items": [
+        {
+          "reference": "0x005389~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089B2~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3c2bf16f60ef7f93d686",
+      "name": "DX Pornstar Underwear NeonGreen",
+      "items": [
+        {
+          "reference": "0x005383~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089AC~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a8c0a5f85133bcb81128",
+      "name": "DX Pornstar Underwear VaultBlue",
+      "items": [
+        {
+          "reference": "0x006E87~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089B5~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_df22a5b1a33b738f90cc",
+      "name": "DX Pornstar Underwear Eggplant",
+      "items": [
+        {
+          "reference": "0x004E1B~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089A6~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_76db1dab49a1ac72a067",
+      "name": "DX Pornstar Underwear White",
+      "items": [
+        {
+          "reference": "0x006E8D~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_965255e4db4081af73e4",
+      "name": "DX Pornstar Underwear Black",
+      "items": [
+        {
+          "reference": "0x0048B6~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5831eb667f1c7d4502ea",
+      "name": "DX Pornstar Underwear Leather",
+      "items": [
+        {
+          "reference": "0x0073F1~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1cdb59e0bb615cafc413",
+      "name": "DX Pornstar Underwear Chrome",
+      "items": [
+        {
+          "reference": "0x0063B4~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x009481~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f425f009ec04aae9b349",
+      "name": "DX Pornstar Underwear VaultYellow",
+      "items": [
+        {
+          "reference": "0x006E8A~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x008F1A~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1871e57d0d2da275216",
+      "name": "DX Pornstar Underwear Leather VaultBlue",
+      "items": [
+        {
+          "reference": "0x007ED0~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_16d74ff97f22578860e9",
+      "name": "DX Pornstar Underwear Leather BabyBlue",
+      "items": [
+        {
+          "reference": "0x007956~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00843B~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5baebe28d3e212c88bba",
+      "name": "DX Pornstar Underwear Leather BabyPink",
+      "items": [
+        {
+          "reference": "0x007959~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0089A0~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e6f330239196098d79ef",
+      "name": "DX Pornstar Underwear",
+      "items": [
+        {
+          "reference": "0x00331D~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6c913e80d7c313fd452b",
+      "name": "DX Pornstar Underwear Leather VaultYellow",
+      "items": [
+        {
+          "reference": "0x007ED3~DX Pornstar SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0099F1~DX Pornstar SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

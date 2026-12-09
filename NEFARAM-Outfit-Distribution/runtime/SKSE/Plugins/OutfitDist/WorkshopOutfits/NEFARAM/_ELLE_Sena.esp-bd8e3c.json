@@ -1,0 +1,216 @@
+{
+  "packName": "NEFARAM | [ELLE] Sena",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_90efafb5f8d4d4d637b7",
+      "name": "[E] Sena Bralette 1",
+      "items": [
+        {
+          "reference": "0x00080B~[ELLE] Sena.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[ELLE] Sena.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[ELLE] Sena.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Sena.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[ELLE] Sena.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[ELLE] Sena.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_57c1709d52c555987aa3",
+      "name": "[E] Sena Bralette 2",
+      "items": [
+        {
+          "reference": "0x000824~[ELLE] Sena.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[ELLE] Sena.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[ELLE] Sena.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Sena.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[ELLE] Sena.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[ELLE] Sena.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6fdb4be486691db80216",
+      "name": "[E] Sena Bralette 3",
+      "items": [
+        {
+          "reference": "0x000825~[ELLE] Sena.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[ELLE] Sena.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[ELLE] Sena.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Sena.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[ELLE] Sena.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[ELLE] Sena.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_018fca6f9499747f6916",
+      "name": "[E] Sena Bralette 4",
+      "items": [
+        {
+          "reference": "0x000826~[ELLE] Sena.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[ELLE] Sena.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[ELLE] Sena.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Sena.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[ELLE] Sena.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[ELLE] Sena.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6f788d6b91c9990b2343",
+      "name": "[E] Sena Bralette 5",
+      "items": [
+        {
+          "reference": "0x000827~[ELLE] Sena.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[ELLE] Sena.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[ELLE] Sena.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Sena.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[ELLE] Sena.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[ELLE] Sena.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

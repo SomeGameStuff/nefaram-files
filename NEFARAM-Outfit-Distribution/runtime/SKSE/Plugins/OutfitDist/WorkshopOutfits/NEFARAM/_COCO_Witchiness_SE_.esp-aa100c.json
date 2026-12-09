@@ -1,0 +1,246 @@
+{
+  "packName": "NEFARAM | [COCO] Witchiness [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_020b35e433e7f4f5c751",
+      "name": "Witch Bra Blue",
+      "items": [
+        {
+          "reference": "0x00089F~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A7~[COCO] Witchiness [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089B~[COCO] Witchiness [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000929~[COCO] Witchiness [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AB~[COCO] Witchiness [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A9~[COCO] Witchiness [SE].esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82c5af1b97bd57969b04",
+      "name": "Witch Bra White Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B3~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bef61a436107e5391c40",
+      "name": "Witch Bra Black Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008C9~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8d6d8f787f86a5449998",
+      "name": "Witch Bra Black",
+      "items": [
+        {
+          "reference": "0x0008CB~[COCO] Witchiness [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CD~[COCO] Witchiness [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CF~[COCO] Witchiness [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D6~[COCO] Witchiness [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E5~[COCO] Witchiness [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E6~[COCO] Witchiness [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[COCO] Witchiness [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EA~[COCO] Witchiness [SE].esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EC~[COCO] Witchiness [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EE~[COCO] Witchiness [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F0~[COCO] Witchiness [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F4~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6930e0c22c41d68a5eca",
+      "name": "Witch Bra White",
+      "items": [
+        {
+          "reference": "0x00091F~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000913~[COCO] Witchiness [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F6~[COCO] Witchiness [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000901~[COCO] Witchiness [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000917~[COCO] Witchiness [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000915~[COCO] Witchiness [SE].esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_68121ecd1c0c1b72779e",
+      "name": "Witch Bra Red",
+      "items": [
+        {
+          "reference": "0x000940~[COCO] Witchiness [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000934~[COCO] Witchiness [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000921~[COCO] Witchiness [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A3~[COCO] Witchiness [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000938~[COCO] Witchiness [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000936~[COCO] Witchiness [SE].esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

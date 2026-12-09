@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | gui-SucubusSister Shinano",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_9713f1120258888e7f1f",
+      "name": "(gui)SucubusSister body1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000365~gui-SucubusSister Shinano.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_791c9df850cfb8a2c732",
+      "name": "(gui)SucubusSister body2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000372~gui-SucubusSister Shinano.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eabb4846ab9e0d985e17",
+      "name": "(gui)SucubusSister body3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000373~gui-SucubusSister Shinano.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67810d8131339ee81786",
+      "name": "(gui)SucubusSister body4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000374~gui-SucubusSister Shinano.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

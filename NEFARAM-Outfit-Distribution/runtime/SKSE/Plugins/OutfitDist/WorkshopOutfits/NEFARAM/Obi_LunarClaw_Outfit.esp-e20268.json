@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Obi LunarClaw Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_85582b8f7450ec864105",
+      "name": "LunarClaw Top",
+      "items": [
+        {
+          "reference": "0x000D68~Obi LunarClaw Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Obi LunarClaw Outfit.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D66~Obi LunarClaw Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D69~Obi LunarClaw Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

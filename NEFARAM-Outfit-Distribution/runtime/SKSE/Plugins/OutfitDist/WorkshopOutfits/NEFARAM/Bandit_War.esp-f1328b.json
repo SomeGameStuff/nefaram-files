@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Bandit War",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_cf1daccced368eed5eb1",
+      "name": "Nordic Leather Armor",
+      "items": [
+        {
+          "reference": "0x10F141~Bandit War.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x10F142~Bandit War.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x10F144~Bandit War.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x10F145~Bandit War.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

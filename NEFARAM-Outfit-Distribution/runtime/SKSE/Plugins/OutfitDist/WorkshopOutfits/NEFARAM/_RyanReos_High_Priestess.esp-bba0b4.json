@@ -1,0 +1,84 @@
+{
+  "packName": "NEFARAM | [RyanReos] High Priestess",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_bcbd3ab2b89e110c577f",
+      "name": "[Ryan Reos] Corrupted High Priestess Leotard",
+      "items": [
+        {
+          "reference": "0x00081E~[RyanReos] High Priestess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~[RyanReos] High Priestess.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081A~[RyanReos] High Priestess.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000826~[RyanReos] High Priestess.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_38c989b2c56ddce114da",
+      "name": "[Ryan Reos] High Priestess Leotard [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D67~[RyanReos] High Priestess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6535b9174473f88d8714",
+      "name": "[Ryan Reos] Inquisitor High Priestess Leotard",
+      "items": [
+        {
+          "reference": "0x000823~[RyanReos] High Priestess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000822~[RyanReos] High Priestess.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081F~[RyanReos] High Priestess.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~[RyanReos] High Priestess.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

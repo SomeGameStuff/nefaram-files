@@ -1,0 +1,114 @@
+{
+  "packName": "NEFARAM | [RektBird] 1001 Nights [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ec7dfc3dd55ee356f70b",
+      "name": "1001 Nights - Cyan Bra ",
+      "items": [
+        {
+          "reference": "0x0008A2~[RektBird] 1001 Nights [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B73~[RektBird] 1001 Nights [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B75~[RektBird] 1001 Nights [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B71~[RektBird] 1001 Nights [SE].esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3bbb6ea29046e45294a5",
+      "name": "1001 Nights - Black Bra ",
+      "items": [
+        {
+          "reference": "0x000B7B~[RektBird] 1001 Nights [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B84~[RektBird] 1001 Nights [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9f5e836bdb0ae7cc6532",
+      "name": "1001 Nights - Pink Bra ",
+      "items": [
+        {
+          "reference": "0x000B8E~[RektBird] 1001 Nights [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B96~[RektBird] 1001 Nights [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8807e960a2193097f5ba",
+      "name": "1001 Nights - White Bra ",
+      "items": [
+        {
+          "reference": "0x000B9F~[RektBird] 1001 Nights [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BA8~[RektBird] 1001 Nights [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

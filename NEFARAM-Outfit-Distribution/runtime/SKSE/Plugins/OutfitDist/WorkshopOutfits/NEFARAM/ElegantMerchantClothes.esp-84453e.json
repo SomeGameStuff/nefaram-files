@@ -1,0 +1,54 @@
+{
+  "packName": "NEFARAM | ElegantMerchantClothes",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_5517a668b386c8a0b88b",
+      "name": "Elegant Merchant Clothes",
+      "items": [
+        {
+          "reference": "0x000809~ElegantMerchantClothes.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~ElegantMerchantClothes.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082A~ElegantMerchantClothes.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2e161fec343409343249",
+      "name": "Elegant Blue Merchant Clothes",
+      "items": [
+        {
+          "reference": "0x000829~ElegantMerchantClothes.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~ElegantMerchantClothes.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082A~ElegantMerchantClothes.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

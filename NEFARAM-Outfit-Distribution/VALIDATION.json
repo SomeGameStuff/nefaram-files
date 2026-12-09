@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "testedGame": "1.6.1170",
+  "jsonFiles": 133,
+  "workshopPacks": 132,
+  "catalogueVariants": 1761,
+  "automaticVariants": 319,
+  "rules": 45,
+  "nativeStartupPassed": true,
+  "nativeParserWarnings": 0,
+  "loadedSavePlaytest": false
+}

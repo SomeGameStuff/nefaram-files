@@ -1,0 +1,120 @@
+{
+  "packName": "NEFARAM | [Odd] Daemon Girl Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a5bb20002e5e9fe6be20",
+      "name": "Daemon Girl 2 Asmodeus Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081D~[Odd] Daemon Girl Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083D~[Odd] Daemon Girl Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~[Odd] Daemon Girl Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000828~[Odd] Daemon Girl Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bd76cda8a02047aad4e4",
+      "name": "Daemon Girl 3 Prestigious Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000820~[Odd] Daemon Girl Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083E~[Odd] Daemon Girl Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000838~[Odd] Daemon Girl Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~[Odd] Daemon Girl Outfit.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e1f2c763a10a8608496",
+      "name": "Daemon Girl 5 Crimson Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000858~[Odd] Daemon Girl Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000855~[Odd] Daemon Girl Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5124613f40bbd8c66a30",
+      "name": "Daemon Girl 1 Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000807~[Odd] Daemon Girl Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000839~[Odd] Daemon Girl Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2df258270fbe69f37a95",
+      "name": "Daemon Girl 4 Black Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085E~[Odd] Daemon Girl Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~[Odd] Daemon Girl Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

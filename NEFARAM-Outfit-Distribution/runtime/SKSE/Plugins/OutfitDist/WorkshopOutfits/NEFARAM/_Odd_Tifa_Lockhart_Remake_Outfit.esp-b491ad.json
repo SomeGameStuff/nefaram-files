@@ -1,0 +1,96 @@
+{
+  "packName": "NEFARAM | [Odd] Tifa Lockhart Remake Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f90c07f21fdb53d96961",
+      "name": "[Odd] Tifa Lockhart's Top",
+      "items": [
+        {
+          "reference": "0x000800~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_279e518cedf63998ad46",
+      "name": "[Odd] Tifa Lockhart's Black Top",
+      "items": [
+        {
+          "reference": "0x000D81~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82973019aaf09364ae45",
+      "name": "[Odd] Tifa Lockhart's White Top",
+      "items": [
+        {
+          "reference": "0x000D7C~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[Odd] Tifa Lockhart Remake Outfit.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

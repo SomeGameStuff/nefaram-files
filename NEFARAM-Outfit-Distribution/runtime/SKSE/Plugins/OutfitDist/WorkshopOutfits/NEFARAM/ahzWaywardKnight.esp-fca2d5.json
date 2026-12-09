@@ -1,0 +1,1590 @@
+{
+  "packName": "NEFARAM | ahzWaywardKnight",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_1ca35f121a4b13ebaf8b",
+      "name": "Wayward Knight Armor",
+      "items": [
+        {
+          "reference": "0x000801~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5b33a20ed539696c316e",
+      "name": "Wayward Knight Top",
+      "items": [
+        {
+          "reference": "0x00081D~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4e5f165184e7413715e7",
+      "name": "Wayward Knight Armor S",
+      "items": [
+        {
+          "reference": "0x000825~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b5df414731ab3d9081c4",
+      "name": "Wayward Knight Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000834~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_645046e4d8d6751e0b6f",
+      "name": "Wayward Knight Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000835~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3db2d6c98b78e6f63118",
+      "name": "Wayward Knight Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000836~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0a474fcbdb647ed028b0",
+      "name": "Wayward Knight Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000838~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0525f504c6ef4d1da872",
+      "name": "Wayward Knight Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000839~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_887ab8e33d0017b562c5",
+      "name": "Wayward Knight Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083A~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aa722d6444f2d962a9a5",
+      "name": "Wayward Knight Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083B~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2cfe1d6125084acc46b0",
+      "name": "Wayward Knight 0 Armor",
+      "items": [
+        {
+          "reference": "0x00085A~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cea226f3ed7a88aa931f",
+      "name": "Wayward Knight 0 Top",
+      "items": [
+        {
+          "reference": "0x00085C~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d1a495e785fd46523787",
+      "name": "Wayward Knight 0 Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085E~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e018fed4077b8ac6b12",
+      "name": "Wayward Knight 0 Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085F~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_da168830581ccd0894ee",
+      "name": "Wayward Knight 0 Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000860~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d961a27d9591d110fe22",
+      "name": "Wayward Knight 0 Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000861~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_891fdd7d06b0f0656f04",
+      "name": "Wayward Knight 0 Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000862~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4ec92b501d7fbc6ef186",
+      "name": "Wayward Knight 0 Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000863~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5ddc5d2b96ad747b685b",
+      "name": "Wayward Knight 0 Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000864~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fabe67761b8a6bc26556",
+      "name": "Wayward Knight 0 Armor S",
+      "items": [
+        {
+          "reference": "0x000875~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2bd87a5dc86f4227865f",
+      "name": "Wayward Knight 1 Armor",
+      "items": [
+        {
+          "reference": "0x000DD8~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5e9d98a268a812557f94",
+      "name": "Wayward Knight 1 Top",
+      "items": [
+        {
+          "reference": "0x000DDA~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_203c673c09ac6aad13e6",
+      "name": "Wayward Knight 1 Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DDC~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_81b8cdc8784389eec847",
+      "name": "Wayward Knight 1 Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DDD~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d97f66b4ea223b9948cc",
+      "name": "Wayward Knight 1 Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DDE~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_713e1c8bbf3396f2b3c4",
+      "name": "Wayward Knight 1 Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DDF~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_437a836794ecc17089e5",
+      "name": "Wayward Knight 1 Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DE0~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ce740ddc576d3e5ccc92",
+      "name": "Wayward Knight 1 Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DE1~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dd00e522cb81f8f8885f",
+      "name": "Wayward Knight 1 Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DE2~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_60e9b75dcfc296966270",
+      "name": "Wayward Knight 1 Armor S",
+      "items": [
+        {
+          "reference": "0x000DE5~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_401163d274d0bfa35bd5",
+      "name": "Wayward Knight 2 Armor",
+      "items": [
+        {
+          "reference": "0x000DF4~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b3e4f0637d4d1379750d",
+      "name": "Wayward Knight 2 Top",
+      "items": [
+        {
+          "reference": "0x000DF6~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_98ac3c4be1a1816c05ff",
+      "name": "Wayward Knight 2 Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DF8~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7440123e514ed8f3bc9b",
+      "name": "Wayward Knight 2 Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DF9~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3ee5ce226f61cdf65d93",
+      "name": "Wayward Knight 2 Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DFA~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f2eecfec97cda72129d2",
+      "name": "Wayward Knight 2 Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DFB~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0348095ee72a39ee2775",
+      "name": "Wayward Knight 2 Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DFC~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3f79e9300aa42db5b38",
+      "name": "Wayward Knight 2 Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DFD~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8dd27f3c9cbd41c68b67",
+      "name": "Wayward Knight 2 Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000DFE~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a1bc8342dfe994dfc88f",
+      "name": "Wayward Knight 2 Armor S",
+      "items": [
+        {
+          "reference": "0x000E01~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c765f26f9363911de6a3",
+      "name": "Wayward Knight 3 Armor",
+      "items": [
+        {
+          "reference": "0x000E2C~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bbc6bf08e4e112633e4a",
+      "name": "Wayward Knight 3 Top",
+      "items": [
+        {
+          "reference": "0x000E2E~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ba7c650721837e9f8ed",
+      "name": "Wayward Knight 3 Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E30~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0110bceb8b4aa227b698",
+      "name": "Wayward Knight 3 Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E31~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5c0e33b00f0a4870cb3b",
+      "name": "Wayward Knight 3 Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E32~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dca32cdf5ab0f8186281",
+      "name": "Wayward Knight 3 Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E33~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_83ef9219778592abc159",
+      "name": "Wayward Knight 3 Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E34~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ee2368f45baed10c00a",
+      "name": "Wayward Knight 3 Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E35~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_054e29b5eaf4ffe1d0f3",
+      "name": "Wayward Knight 3 Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E36~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_44822d9e8eb64262e81b",
+      "name": "Wayward Knight 3 Armor S",
+      "items": [
+        {
+          "reference": "0x000E39~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_73b14e456417fb9848bd",
+      "name": "Wayward Knight 4 Armor",
+      "items": [
+        {
+          "reference": "0x000E3A~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a179cd828bcf9d7219a",
+      "name": "Wayward Knight 4 Top",
+      "items": [
+        {
+          "reference": "0x000E3C~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7523dff5758edce9a0c3",
+      "name": "Wayward Knight 4 Set Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E3E~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_af33b6e5252004bd8327",
+      "name": "Wayward Knight 4 Set Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E3F~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_89f86c9b7d708cce2327",
+      "name": "Wayward Knight 4 Set Top Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E40~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b97c17af4ff7915a97ab",
+      "name": "Wayward Knight 4 Top - Pulled [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E41~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f2e918096bac05ca48a6",
+      "name": "Wayward Knight 4 Set Pulled Armor S [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E42~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c27ed179333865f0be03",
+      "name": "Wayward Knight 4 Set Pulled Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E43~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_947c5a0d579b7b1a5cf5",
+      "name": "Wayward Knight 4 Set Pulled x2 Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000E44~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c74a65fcc245a8f889aa",
+      "name": "Wayward Knight 4 Armor S",
+      "items": [
+        {
+          "reference": "0x000E47~ahzWaywardKnight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~ahzWaywardKnight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~ahzWaywardKnight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~ahzWaywardKnight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~ahzWaywardKnight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

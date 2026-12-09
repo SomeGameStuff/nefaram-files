@@ -1,0 +1,90 @@
+{
+  "packName": "NEFARAM | StarGuardian",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_dfd42841de63376c16c8",
+      "name": "Star Guardian Emerald Dress [pairing review]",
+      "items": [
+        {
+          "reference": "0x000003~StarGuardian.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000004~StarGuardian.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0e359c562dd00016cc8b",
+      "name": "Star Guardian Sapphire Dress",
+      "items": [
+        {
+          "reference": "0x00000C~StarGuardian.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000012~StarGuardian.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000010~StarGuardian.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00000D~StarGuardian.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0b2231c072e42b6885e2",
+      "name": "Star Guardian Ruby Dress",
+      "items": [
+        {
+          "reference": "0x000861~StarGuardian.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~StarGuardian.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~StarGuardian.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~StarGuardian.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

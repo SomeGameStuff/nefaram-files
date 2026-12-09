@@ -1,0 +1,6562 @@
+{
+  "excludeFollowers": true,
+  "defaultExclude": {
+    "excludeFactions": [
+      "0x0BD738~Skyrim.esm",
+      "0x05C84E~Skyrim.esm",
+      "0x00E50F~SexLab.esm",
+      "0x049068~SexLab.esm",
+      "0x0096AE~ZaZAnimationPack.esm",
+      "0x0096B1~ZaZAnimationPack.esm",
+      "0x0096B0~ZaZAnimationPack.esm",
+      "0xC92D9D~BaboInteractiveDia.esp",
+      "0x05C84D~Skyrim.esm",
+      "0x0C6472~Skyrim.esm"
+    ],
+    "excludeRaces": [
+      "0x02C659~Skyrim.esm",
+      "0x02C65B~Skyrim.esm",
+      "0x02C65C~Skyrim.esm",
+      "0x108272~Skyrim.esm",
+      "0x02C65A~Skyrim.esm",
+      "0x00FDEB~BSAssets.esm",
+      "0x00FE7D~BSAssets.esm",
+      "0x00FE84~BSAssets.esm",
+      "0x00FE8D~BSAssets.esm",
+      "0x00FE99~BSAssets.esm",
+      "0x0461D9~Vigilant.esm",
+      "0x06592B~Vigilant.esm",
+      "0x50F8C8~Vigilant.esm",
+      "0x6A01D8~GORE.esp",
+      "0x012E77~Glenmoril.esm",
+      "0x015374~Glenmoril.esm",
+      "0x015AEF~Glenmoril.esm",
+      "0x006F13~Glenmoril.esm",
+      "0x92E37C~AX ValSerano.esp",
+      "0xA822FA~AX ValSerano.esp",
+      "0x0CE5EF~Unslaad.esm",
+      "0x0099A6~Fertility Mode.esm",
+      "0x0099A7~Fertility Mode.esm",
+      "0x0099A8~Fertility Mode.esm",
+      "0x0099A9~Fertility Mode.esm",
+      "0x0099AA~Fertility Mode.esm",
+      "0x000D24~Fertility Mode 3 Fixes and Updates.esp",
+      "0x0099A5~Fertility Mode.esm"
+    ],
+    "excludeKeywords": [
+      "SexLabActive"
+    ]
+  },
+  "keepItemsFrom": [
+    "SexLab.esm",
+    "SexLabAroused.esm",
+    "ZaZAnimationPack.esm",
+    "Devious Devices - Assets.esm",
+    "Devious Devices - Integration.esm",
+    "Devious Devices - Expansion.esm",
+    "Devious Devices - Contraptions.esm",
+    "KLBZazFixerSEClean.esl",
+    "SexLab_DibellaCult.esp",
+    "SexLab_DibellaCult_Sisters.esp",
+    "PAH_HomeSweetHome.esp",
+    "PAH_HomeSweetAdditions.esp",
+    "PAH_AndYouGetASlave.esp",
+    "MilkModNEW ZaZ.esp",
+    "Misty_Sexlab_Addon.esp",
+    "deirdre_sexlab.esp",
+    "BPUFXelzazFollower.esp",
+    "BPUFXelzazFollowerAE.esp",
+    "BPUFXelzazFollowerWyrmstooth.esp",
+    "BPUFXelzazFollowerSirenroot.esp",
+    "Gourmet - BPUFXelzaz.esp",
+    "Apothecary - BPUFXelzaz.esp",
+    "citizens_sexlab_patch.esp",
+    "submissivelola_est.esp",
+    "DeviousFollowers.esp",
+    "Devious Lore.esp",
+    "Devious Devices - NG - Armbinder replacer.esp",
+    "Devious Devices - NG - Piercing replacer.esp",
+    "Devious Devices - NG - Catsuit replacer.esp",
+    "SexLabHorribleHarassment.esp",
+    "SexLab_Solutions.esp",
+    "SexLab Confabulation.esp",
+    "SexLab-AmorousAdventures.esp",
+    "SexLab Confabulation - Solutions Patch.esp",
+    "SGT - Xelzaz Bard Addon.esp",
+    "Deviously Vanilla.esp",
+    "SexLab Inflation Framework.esp",
+    "DwarvenDeviousCuirass.esp",
+    "Devious Chastity Piercing.esp",
+    "Devious Curses.esp",
+    "FDE Aela Xelzaz.esp",
+    "Lux Orbis - Xelzaz patch.esp",
+    "_NEFARAM_PEGI16_DeviousFollower.esp",
+    "_NEFARAM_PEGI18_DeviousVanilla.esp",
+    "UnforgivingDevices.esp",
+    "UnforgivingDevices - LBS Patch.esp",
+    "UnforgivingDevices - DD Patch.esp",
+    "UnforgivingDevices - Security Overhaul Patch.esp",
+    "UnforgivingDevices - Chastity Piercing Patch.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose0.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose1.esp",
+    "SkyrimNet_SexLab.esp",
+    "SkyrimNet_SexLab_Handler_UDNG.esp"
+  ],
+  "rules": [
+    {
+      "ruleId": "nefaram_bandits_1",
+      "name": "NEFARAM bandits_1",
+      "faction": [
+        "0x01BCC0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_706960071ccf1a7956a4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_522498ceac96c499acb6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_63663f9525e3eaa391da",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_dc1b857a5d54d849cb96",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fd883d46b0ecb6bde0e5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d2c857ce6a13f4188fc0",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_869bea44a7f2f6f7d0a4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1d4ae2d510117f90acde",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_93d3ec3f5431c6d15d49",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6d1a573e4780773723ef",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_ec78426c529f30ffed86",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_220ae6039e9687f2b5b5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_521d2f5d0e8a226b2f22",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4a7f2154f24f220afa9f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a46d88a0360f601c72af",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7c966924333ab71b140d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_484cf7e07e4556e28974",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_51f5f127fbff990a2b38",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7d8cbaf1184941791698",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2ca43f0f6b1fe52565d1",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_c57e995aac28b424ed7f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2deea0c06d54c44cff27",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_8b392d3869c255cdb19f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a8032662ad4babea5c4b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_85582b8f7450ec864105",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_warlocks_1",
+      "name": "NEFARAM warlocks_1",
+      "faction": [
+        "0x026724~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_c27a54eda20bd240ccf2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_020b35e433e7f4f5c751",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_8d6d8f787f86a5449998",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6930e0c22c41d68a5eca",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_68121ecd1c0c1b72779e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_23ef407a4fb289fe69d6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_28c6c4b1b09940e8d65d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_908fdeede2a07bf1c0c4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0700876373593f4ff17b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_3df06b8446ed51505c01",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2b0908bf6bfb25428342",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_43aeaaf7ba7cf7aa2188",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1470d811047d57ed454f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_637a92b038ff9ffe975e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_685311244fd09ed2fffb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5b43ed1132b723caabc9",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_88c21fe5c571566f5bca",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_97b6d5c427c703a400a5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_daf8e439a3f7189b6e7b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a4a034f4049ff4f8388d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d89e38fc2613d5cf7dc2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_615f5115517eaad0f02b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_afba837c69670d4f2d89",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_83edbb85ce64369bc93e",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vampires_1",
+      "name": "NEFARAM vampires_1",
+      "faction": [
+        "0x027242~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_644f4095c4e25b77a82e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1304f54eb320cbbc0164",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_14e788a5e773a460d5ce",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_457a9bb345bd1dc93ce8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bc858b29c2c8166dceab",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_646fe7068a5a2a3acd17",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d48e3386580367b68d89",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4c540d5b1a7e58f5314c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0ebaf60a8927c17897eb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f5efd84553fcb7e4a160",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bac86425e46a32398641",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d2a9f6f87323bd6c239c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0cd77c5d00bcac52a466",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_98d7f67114a010a6ed52",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a1b14e828f82a8f9e4c8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b1398622af0a3b744965",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9c60b05c69a6615d9812",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0a8620ef1908f6f57a63",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6c9ff2cecd534a786a46",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_86e39cfc870c748599d5",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_forsworn_1",
+      "name": "NEFARAM forsworn_1",
+      "faction": [
+        "0x043599~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_8b4121598954b94147d6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_38a0e6ff53d4e68b9aa8",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_imperials_1",
+      "name": "NEFARAM imperials_1",
+      "faction": [
+        "0x02BF9A~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_5f362f6c0a4ed6e31dc4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_ea8d036ed76142e2ea78",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f6125553f9971a5d74f9",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5c7617b740f06c18d6a3",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_038cf763aeba4f4f8137",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_c96b40fa51073208bf0b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_835a44fedbf071fa49bc",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_8927d38736b9f2220e72",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6e9b67bdaae3431df079",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5529dea0a6fe87334927",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6da951a1b29f91907006",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_52788163f627f0203584",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4b92bd56af832bda998e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2dbbf0a91f449be6fc39",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_546014308548bb61aa43",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_126a7ddeb2ee67509040",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_29f75dab03a059d976bc",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e14604416e4a1ba88504",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_stormcloaks_1",
+      "name": "NEFARAM stormcloaks_1",
+      "faction": [
+        "0x02BF9B~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 1,
+      "levelMax": 9,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_f8e1089e2e6798dba2d4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6bbc22653b8a0b01ffa9",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_876e8119a9507c04f50a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_dbbcb9e8e0c058e603b8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_3dd3b74e35a7a3a01285",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d902a883bcfb7084441e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_01af1f9f77523b5cd189",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9658d198eb4008cf3193",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4686bb7bbcea4743b32c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4b201afb18a66af5e809",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1f874381d3687769d873",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_55ea62c0b9f326c3b960",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_79db1d5ca3f1b5166ec4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_615c967cdc9cde494946",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bced14e60aeccc01d0fb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6ab0ff8279dbd773c874",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_735b52de8699a651f795",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b8a193694125b569665f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_940e1687a7c4a3eeef92",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5898aa635824aef1c6e6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_703b893d8b037cb15ac6",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_bandits_10",
+      "name": "NEFARAM bandits_10",
+      "faction": [
+        "0x01BCC0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_706960071ccf1a7956a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_522498ceac96c499acb6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_63663f9525e3eaa391da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d988b3c7bb369f375298",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7c17758f48103a96965e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b02e2e1c05fcb0cb71f5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9c9bd219b7da0f85d9c4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5f57ed1c3ea97f54137b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5adcad3414595be02317",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_98a9c10ac87dba3a0840",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_61883123da38a181eefc",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_dc1b857a5d54d849cb96",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ff58cae7d92b0bf66a0",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_ac78fd432699b1c08e2d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_88eedeb8b6ca6b4b6586",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_747262e9e653af2eaf1f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fd883d46b0ecb6bde0e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_481c48cb506f25598c70",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_10b5916cf956e7afc827",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fd246be2e22880f6a635",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1bb84f2bb74233744f23",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_729de0be507e2994b4e2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e5a41509eb73792051a0",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1d461b4d43202d58c5fe",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_205b8c85dfff3428fde5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_87bb29f10c5b01d868ef",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_215601d9ffe4620c74cc",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7ecd83080b7ce5fb0731",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d2c857ce6a13f4188fc0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_869bea44a7f2f6f7d0a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_36bf23be92965967239e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1d4ae2d510117f90acde",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_93d3ec3f5431c6d15d49",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6d1a573e4780773723ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ec78426c529f30ffed86",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_220ae6039e9687f2b5b5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_521d2f5d0e8a226b2f22",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4a7f2154f24f220afa9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a46d88a0360f601c72af",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c966924333ab71b140d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_484cf7e07e4556e28974",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51f5f127fbff990a2b38",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7d8cbaf1184941791698",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2ca43f0f6b1fe52565d1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c57e995aac28b424ed7f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2deea0c06d54c44cff27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8b392d3869c255cdb19f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a8032662ad4babea5c4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85582b8f7450ec864105",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_warlocks_10",
+      "name": "NEFARAM warlocks_10",
+      "faction": [
+        "0x026724~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_c27a54eda20bd240ccf2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_020b35e433e7f4f5c751",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8d6d8f787f86a5449998",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6930e0c22c41d68a5eca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68121ecd1c0c1b72779e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_23ef407a4fb289fe69d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28c6c4b1b09940e8d65d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_908fdeede2a07bf1c0c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0700876373593f4ff17b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0d6ad7c3ac794aade072",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9f2c4ccf0dd5d7b50ebb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a674c0a625f5d1c6c9d0",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7fdb9b80dd63c164066f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e2bfe2d30de970bf5cc5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d7e4e3da780e96a55d90",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_3df06b8446ed51505c01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2b0908bf6bfb25428342",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_43aeaaf7ba7cf7aa2188",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1470d811047d57ed454f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_637a92b038ff9ffe975e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_685311244fd09ed2fffb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5b43ed1132b723caabc9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88c21fe5c571566f5bca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_97b6d5c427c703a400a5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_daf8e439a3f7189b6e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a4a034f4049ff4f8388d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d89e38fc2613d5cf7dc2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615f5115517eaad0f02b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afba837c69670d4f2d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_83edbb85ce64369bc93e",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vampires_10",
+      "name": "NEFARAM vampires_10",
+      "faction": [
+        "0x027242~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_644f4095c4e25b77a82e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1304f54eb320cbbc0164",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_14e788a5e773a460d5ce",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_457a9bb345bd1dc93ce8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bc858b29c2c8166dceab",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_646fe7068a5a2a3acd17",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d48e3386580367b68d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4c540d5b1a7e58f5314c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0ebaf60a8927c17897eb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f5efd84553fcb7e4a160",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bac86425e46a32398641",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2a9f6f87323bd6c239c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0cd77c5d00bcac52a466",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98d7f67114a010a6ed52",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1b14e828f82a8f9e4c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b1398622af0a3b744965",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c60b05c69a6615d9812",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0a8620ef1908f6f57a63",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6c9ff2cecd534a786a46",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_86e39cfc870c748599d5",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_forsworn_10",
+      "name": "NEFARAM forsworn_10",
+      "faction": [
+        "0x043599~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_8b4121598954b94147d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_38a0e6ff53d4e68b9aa8",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_imperials_10",
+      "name": "NEFARAM imperials_10",
+      "faction": [
+        "0x02BF9A~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_5f362f6c0a4ed6e31dc4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ea8d036ed76142e2ea78",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f6125553f9971a5d74f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5c7617b740f06c18d6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_038cf763aeba4f4f8137",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c96b40fa51073208bf0b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_835a44fedbf071fa49bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8927d38736b9f2220e72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6e9b67bdaae3431df079",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5529dea0a6fe87334927",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6da951a1b29f91907006",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_52788163f627f0203584",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b92bd56af832bda998e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2dbbf0a91f449be6fc39",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_546014308548bb61aa43",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_126a7ddeb2ee67509040",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29f75dab03a059d976bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e14604416e4a1ba88504",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_stormcloaks_10",
+      "name": "NEFARAM stormcloaks_10",
+      "faction": [
+        "0x02BF9B~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_a8422d447f37dc138644",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f8e1089e2e6798dba2d4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bbc22653b8a0b01ffa9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_876e8119a9507c04f50a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbbcb9e8e0c058e603b8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3dd3b74e35a7a3a01285",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d902a883bcfb7084441e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_01af1f9f77523b5cd189",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9658d198eb4008cf3193",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4686bb7bbcea4743b32c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b201afb18a66af5e809",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1f874381d3687769d873",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_55ea62c0b9f326c3b960",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_79db1d5ca3f1b5166ec4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615c967cdc9cde494946",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bced14e60aeccc01d0fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ab0ff8279dbd773c874",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_735b52de8699a651f795",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8a193694125b569665f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_940e1687a7c4a3eeef92",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5898aa635824aef1c6e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_703b893d8b037cb15ac6",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thieves_10",
+      "name": "NEFARAM thieves_10",
+      "faction": [
+        "0x029DA9~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 10,
+      "levelMax": 19,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_9eb95e6371ebcd83e05f",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_bandits_20",
+      "name": "NEFARAM bandits_20",
+      "faction": [
+        "0x01BCC0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_cf1daccced368eed5eb1",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_083a9986e3becdfeb290",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f311360dc5fade9b39ac",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_706960071ccf1a7956a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_522498ceac96c499acb6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bb66682b77bd149ad5c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_78b1ab9e6591543a51e6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b333a934f599f71962f6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_68401716419e5f669daf",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_33d00ea84de9be7a69ba",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b2da945cd6eb6b88350a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_51df3082babe74851b09",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2952b399cbf7e73be3cb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9f19bce1c5b050adc981",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_63663f9525e3eaa391da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ce638227450a213cc791",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f9b17c054000f57ef5a6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a31c4e793cd938c53e7b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e87154e64e84de058ca5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d988b3c7bb369f375298",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c17758f48103a96965e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b02e2e1c05fcb0cb71f5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c9bd219b7da0f85d9c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5f57ed1c3ea97f54137b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5adcad3414595be02317",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98a9c10ac87dba3a0840",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_61883123da38a181eefc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8e167880ecb3b1351ef9",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_dc1b857a5d54d849cb96",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ff58cae7d92b0bf66a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ac78fd432699b1c08e2d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88eedeb8b6ca6b4b6586",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_747262e9e653af2eaf1f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4cc8dc5a2843a28e3d44",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_eeccbe872e0743b067a0",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0e75073728fff6e6e244",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_cbb976ced1f4204a74b2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_4e22c93628f3607877dd",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_c749b0ddf145dd9467ae",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fb95fcaea471ed72518d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1cf94d2143795781b415",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_0eec23e1fc27efb91bbf",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fd883d46b0ecb6bde0e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_481c48cb506f25598c70",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_10b5916cf956e7afc827",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fd246be2e22880f6a635",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1bb84f2bb74233744f23",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_729de0be507e2994b4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e5a41509eb73792051a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1d461b4d43202d58c5fe",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_205b8c85dfff3428fde5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_87bb29f10c5b01d868ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_215601d9ffe4620c74cc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7ecd83080b7ce5fb0731",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2c857ce6a13f4188fc0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_869bea44a7f2f6f7d0a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cddf21d157cbd9538f2b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_c5a415ba940f59be5968",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fcdee52d2762ff749d91",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_40db3d7bc5a3f423be07",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d64f954fa17dc80b9314",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_36bf23be92965967239e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1d4ae2d510117f90acde",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_93d3ec3f5431c6d15d49",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6d1a573e4780773723ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ec78426c529f30ffed86",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_220ae6039e9687f2b5b5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_521d2f5d0e8a226b2f22",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4a7f2154f24f220afa9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a46d88a0360f601c72af",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c966924333ab71b140d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_484cf7e07e4556e28974",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51f5f127fbff990a2b38",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7d8cbaf1184941791698",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2ca43f0f6b1fe52565d1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c57e995aac28b424ed7f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2deea0c06d54c44cff27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8b392d3869c255cdb19f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a8032662ad4babea5c4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85582b8f7450ec864105",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_warlocks_20",
+      "name": "NEFARAM warlocks_20",
+      "faction": [
+        "0x026724~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_c27a54eda20bd240ccf2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_020b35e433e7f4f5c751",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8d6d8f787f86a5449998",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6930e0c22c41d68a5eca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68121ecd1c0c1b72779e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_23ef407a4fb289fe69d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28c6c4b1b09940e8d65d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_908fdeede2a07bf1c0c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0700876373593f4ff17b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0d6ad7c3ac794aade072",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f2c4ccf0dd5d7b50ebb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eda3a5a4be0428c8303d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a674c0a625f5d1c6c9d0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7fdb9b80dd63c164066f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_461e8dc22ad672acdf31",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e2bfe2d30de970bf5cc5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d7e4e3da780e96a55d90",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eea0f52598af73ca8924",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_3df06b8446ed51505c01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2b0908bf6bfb25428342",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_43aeaaf7ba7cf7aa2188",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1470d811047d57ed454f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_637a92b038ff9ffe975e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_685311244fd09ed2fffb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_592d848b40cfaa5641f4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_58f4ae7a98b5372e80fb",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_82adb624c1a14c8da0ed",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_04f1121a326b1a376d30",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2e95711e28bc1166d40d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_b8eaeb6ec66c83d13349",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5b43ed1132b723caabc9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88c21fe5c571566f5bca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_97b6d5c427c703a400a5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_daf8e439a3f7189b6e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a4a034f4049ff4f8388d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d89e38fc2613d5cf7dc2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615f5115517eaad0f02b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afba837c69670d4f2d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_83edbb85ce64369bc93e",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vampires_20",
+      "name": "NEFARAM vampires_20",
+      "faction": [
+        "0x027242~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_644f4095c4e25b77a82e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1304f54eb320cbbc0164",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_14e788a5e773a460d5ce",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_457a9bb345bd1dc93ce8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bc858b29c2c8166dceab",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_646fe7068a5a2a3acd17",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d48e3386580367b68d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4c540d5b1a7e58f5314c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0ebaf60a8927c17897eb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f5efd84553fcb7e4a160",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bac86425e46a32398641",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2a9f6f87323bd6c239c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0cd77c5d00bcac52a466",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98d7f67114a010a6ed52",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1b14e828f82a8f9e4c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b1398622af0a3b744965",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c60b05c69a6615d9812",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0a8620ef1908f6f57a63",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6c9ff2cecd534a786a46",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_86e39cfc870c748599d5",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_forsworn_20",
+      "name": "NEFARAM forsworn_20",
+      "faction": [
+        "0x043599~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_8b4121598954b94147d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_38a0e6ff53d4e68b9aa8",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thalmor_20",
+      "name": "NEFARAM thalmor_20",
+      "faction": [
+        "0x039F26~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_ce326dba9fded18e0213",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_cb2ef4116ff679e910ef",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2fd92f00403e3a0d0d01",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_imperials_20",
+      "name": "NEFARAM imperials_20",
+      "faction": [
+        "0x02BF9A~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_5f362f6c0a4ed6e31dc4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ea8d036ed76142e2ea78",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f6125553f9971a5d74f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5c7617b740f06c18d6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_038cf763aeba4f4f8137",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c96b40fa51073208bf0b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_835a44fedbf071fa49bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8927d38736b9f2220e72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6e9b67bdaae3431df079",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5529dea0a6fe87334927",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6da951a1b29f91907006",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_52788163f627f0203584",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b92bd56af832bda998e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2dbbf0a91f449be6fc39",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_546014308548bb61aa43",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_126a7ddeb2ee67509040",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29f75dab03a059d976bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e14604416e4a1ba88504",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_stormcloaks_20",
+      "name": "NEFARAM stormcloaks_20",
+      "faction": [
+        "0x02BF9B~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_a8422d447f37dc138644",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f8e1089e2e6798dba2d4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bbc22653b8a0b01ffa9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_876e8119a9507c04f50a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbbcb9e8e0c058e603b8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3dd3b74e35a7a3a01285",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d902a883bcfb7084441e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_01af1f9f77523b5cd189",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9658d198eb4008cf3193",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4686bb7bbcea4743b32c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b201afb18a66af5e809",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1f874381d3687769d873",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_55ea62c0b9f326c3b960",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_79db1d5ca3f1b5166ec4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615c967cdc9cde494946",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bced14e60aeccc01d0fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ab0ff8279dbd773c874",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_735b52de8699a651f795",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8a193694125b569665f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_940e1687a7c4a3eeef92",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5898aa635824aef1c6e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_703b893d8b037cb15ac6",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vigilants_20",
+      "name": "NEFARAM vigilants_20",
+      "faction": [
+        "0x0B3292~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_72d2c0f428072e379935",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f1e1b531a3434f3112da",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_71de387c1e6a45d5c44d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_737852f547eda3244b4f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6b198a6f4a3e6f8b3438",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_dbdc1627160d20c8b2ad",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7383c28beb7732b7e60a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_cd469f32118952c54a29",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_09728958df0947eaae16",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thieves_20",
+      "name": "NEFARAM thieves_20",
+      "faction": [
+        "0x029DA9~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d4282fa71ae9e865cb33",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9eb95e6371ebcd83e05f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_assassins_20",
+      "name": "NEFARAM assassins_20",
+      "faction": [
+        "0x01BDB3~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 20,
+      "levelMax": 29,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_bandits_30",
+      "name": "NEFARAM bandits_30",
+      "faction": [
+        "0x01BCC0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf1daccced368eed5eb1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a2998553a1578a296a3d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b75028fb0b2db0d04c27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f214393427ef75304ade",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_968bc0dd84de77d4531a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4dd9620f2ca55ebdca08",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29e573e33342970447dc",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_28f37405a1b2c9ae7cd9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85c9e3288fd97b6a305b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2aeedfe5a20ad8994687",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a5f600d100f6528aa816",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2d3e181d449b6d480422",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_684a389266c8cda428c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_03889522d45c8ddad7ae",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e448a11527f4f6e2e893",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9a451b39482f868bc499",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_083a9986e3becdfeb290",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_be30e533aa2e9c52e296",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b6e317dae55ff5cd791e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f311360dc5fade9b39ac",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_706960071ccf1a7956a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_522498ceac96c499acb6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bb66682b77bd149ad5c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_78b1ab9e6591543a51e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b333a934f599f71962f6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68401716419e5f669daf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_33d00ea84de9be7a69ba",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b2da945cd6eb6b88350a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51df3082babe74851b09",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2952b399cbf7e73be3cb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f19bce1c5b050adc981",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_63663f9525e3eaa391da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ce638227450a213cc791",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f9b17c054000f57ef5a6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a31c4e793cd938c53e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e87154e64e84de058ca5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d988b3c7bb369f375298",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c17758f48103a96965e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b02e2e1c05fcb0cb71f5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c9bd219b7da0f85d9c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5f57ed1c3ea97f54137b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5adcad3414595be02317",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98a9c10ac87dba3a0840",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_61883123da38a181eefc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8e167880ecb3b1351ef9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dc1b857a5d54d849cb96",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ff58cae7d92b0bf66a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ac78fd432699b1c08e2d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88eedeb8b6ca6b4b6586",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_747262e9e653af2eaf1f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4cc8dc5a2843a28e3d44",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eeccbe872e0743b067a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0e75073728fff6e6e244",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cbb976ced1f4204a74b2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4e22c93628f3607877dd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c749b0ddf145dd9467ae",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fb95fcaea471ed72518d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1cf94d2143795781b415",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0eec23e1fc27efb91bbf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fd883d46b0ecb6bde0e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_481c48cb506f25598c70",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_10b5916cf956e7afc827",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fd246be2e22880f6a635",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1bb84f2bb74233744f23",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_729de0be507e2994b4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e5a41509eb73792051a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1d461b4d43202d58c5fe",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_205b8c85dfff3428fde5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_87bb29f10c5b01d868ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_215601d9ffe4620c74cc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7ecd83080b7ce5fb0731",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f77634094bf6936966e1",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_fbfcf5463d93ebbead34",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_28d769aa7e1fac225e1e",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d2c857ce6a13f4188fc0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_869bea44a7f2f6f7d0a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cddf21d157cbd9538f2b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c5a415ba940f59be5968",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fcdee52d2762ff749d91",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_40db3d7bc5a3f423be07",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d64f954fa17dc80b9314",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_459d92cf571bb6f2a8a5",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_ef131271e6bc7b0ef750",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1ee2f369354ddb053d7a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_5e300e1e4dfd48958e50",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_36bf23be92965967239e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e3c531f8a061748f3364",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_09531e9dd3ed1406972b",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9f8909600551b5ed599c",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_68964e1edd0946a5832a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_aa85adf3d287f4c6a400",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a901e65145eb1c56b107",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_861d604fa26252012e99",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1ca35f121a4b13ebaf8b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5b33a20ed539696c316e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4e5f165184e7413715e7",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2cfe1d6125084acc46b0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cea226f3ed7a88aa931f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fabe67761b8a6bc26556",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2bd87a5dc86f4227865f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5e9d98a268a812557f94",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_60e9b75dcfc296966270",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_401163d274d0bfa35bd5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b3e4f0637d4d1379750d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1bc8342dfe994dfc88f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c765f26f9363911de6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bbc6bf08e4e112633e4a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44822d9e8eb64262e81b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_73b14e456417fb9848bd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1a179cd828bcf9d7219a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c74a65fcc245a8f889aa",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_be9951eef01aa901f04a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_1d4ae2d510117f90acde",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_93d3ec3f5431c6d15d49",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6d1a573e4780773723ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ec78426c529f30ffed86",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_220ae6039e9687f2b5b5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_521d2f5d0e8a226b2f22",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4a7f2154f24f220afa9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a46d88a0360f601c72af",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_77e4d0401699b55fb125",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c966924333ab71b140d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_00bc7adbbf04aaa63f26",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c2797178065e3f6acb72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ccd084ce4da9ed3db4f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_13e1f43b9483b4f6f9f0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c8fac536f65cbb215267",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_67f212dad86a1801bc4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3061102df7032582e9e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f47f544e624a872daee1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7b33b8ccdef885cc9eef",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_72394bcb63dbcc5bbb39",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bcbd3ab2b89e110c577f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6535b9174473f88d8714",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2e27d37f0614d5f4bb89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_484cf7e07e4556e28974",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_90efafb5f8d4d4d637b7",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_57c1709d52c555987aa3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6fdb4be486691db80216",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_018fca6f9499747f6916",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f788d6b91c9990b2343",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d919ac15538c3da6dffd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51f5f127fbff990a2b38",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7d8cbaf1184941791698",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2ca43f0f6b1fe52565d1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c57e995aac28b424ed7f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2deea0c06d54c44cff27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8b392d3869c255cdb19f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a8032662ad4babea5c4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9e99cb67e82abd454da8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85582b8f7450ec864105",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_warlocks_30",
+      "name": "NEFARAM warlocks_30",
+      "faction": [
+        "0x026724~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_c27a54eda20bd240ccf2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_020b35e433e7f4f5c751",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8d6d8f787f86a5449998",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6930e0c22c41d68a5eca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68121ecd1c0c1b72779e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_23ef407a4fb289fe69d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28c6c4b1b09940e8d65d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_908fdeede2a07bf1c0c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0700876373593f4ff17b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0d6ad7c3ac794aade072",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f2c4ccf0dd5d7b50ebb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eda3a5a4be0428c8303d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_868cc5a1aabd6746e34a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a674c0a625f5d1c6c9d0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7fdb9b80dd63c164066f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_461e8dc22ad672acdf31",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d7f579b8aaaa941aeb19",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_e2bfe2d30de970bf5cc5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d7e4e3da780e96a55d90",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eea0f52598af73ca8924",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_41e507d02026a519bde2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_3df06b8446ed51505c01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2b0908bf6bfb25428342",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_43aeaaf7ba7cf7aa2188",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1470d811047d57ed454f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_637a92b038ff9ffe975e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_685311244fd09ed2fffb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_592d848b40cfaa5641f4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_58f4ae7a98b5372e80fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_82adb624c1a14c8da0ed",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_04f1121a326b1a376d30",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2e95711e28bc1166d40d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8eaeb6ec66c83d13349",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5b43ed1132b723caabc9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88c21fe5c571566f5bca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_97b6d5c427c703a400a5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_daf8e439a3f7189b6e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a4a034f4049ff4f8388d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d89e38fc2613d5cf7dc2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615f5115517eaad0f02b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afba837c69670d4f2d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_83edbb85ce64369bc93e",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vampires_30",
+      "name": "NEFARAM vampires_30",
+      "faction": [
+        "0x027242~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_644f4095c4e25b77a82e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1304f54eb320cbbc0164",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_14e788a5e773a460d5ce",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_457a9bb345bd1dc93ce8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2b4a741604bcc6f8ae5a",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_410c75809591d1ddcf69",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bc858b29c2c8166dceab",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_646fe7068a5a2a3acd17",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d48e3386580367b68d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4c540d5b1a7e58f5314c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0ebaf60a8927c17897eb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f5efd84553fcb7e4a160",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bac86425e46a32398641",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2a9f6f87323bd6c239c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0cd77c5d00bcac52a466",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98d7f67114a010a6ed52",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1b14e828f82a8f9e4c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b1398622af0a3b744965",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c60b05c69a6615d9812",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0a8620ef1908f6f57a63",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6c9ff2cecd534a786a46",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_86e39cfc870c748599d5",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_forsworn_30",
+      "name": "NEFARAM forsworn_30",
+      "faction": [
+        "0x043599~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_8b4121598954b94147d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_38a0e6ff53d4e68b9aa8",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thalmor_30",
+      "name": "NEFARAM thalmor_30",
+      "faction": [
+        "0x039F26~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_ce326dba9fded18e0213",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cb2ef4116ff679e910ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2fd92f00403e3a0d0d01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e781bfa54db31880b9a5",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_imperials_30",
+      "name": "NEFARAM imperials_30",
+      "faction": [
+        "0x02BF9A~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_5f362f6c0a4ed6e31dc4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ea8d036ed76142e2ea78",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f6125553f9971a5d74f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5c7617b740f06c18d6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_038cf763aeba4f4f8137",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c96b40fa51073208bf0b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_835a44fedbf071fa49bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8927d38736b9f2220e72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6e9b67bdaae3431df079",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5529dea0a6fe87334927",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6da951a1b29f91907006",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_52788163f627f0203584",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b92bd56af832bda998e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2dbbf0a91f449be6fc39",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_546014308548bb61aa43",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_126a7ddeb2ee67509040",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29f75dab03a059d976bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e14604416e4a1ba88504",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_stormcloaks_30",
+      "name": "NEFARAM stormcloaks_30",
+      "faction": [
+        "0x02BF9B~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_a8422d447f37dc138644",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f8e1089e2e6798dba2d4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bbc22653b8a0b01ffa9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_876e8119a9507c04f50a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbbcb9e8e0c058e603b8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3dd3b74e35a7a3a01285",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d902a883bcfb7084441e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_01af1f9f77523b5cd189",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9658d198eb4008cf3193",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4686bb7bbcea4743b32c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b201afb18a66af5e809",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1f874381d3687769d873",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_55ea62c0b9f326c3b960",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_79db1d5ca3f1b5166ec4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615c967cdc9cde494946",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bced14e60aeccc01d0fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ab0ff8279dbd773c874",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_735b52de8699a651f795",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8a193694125b569665f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_940e1687a7c4a3eeef92",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5898aa635824aef1c6e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_703b893d8b037cb15ac6",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vigilants_30",
+      "name": "NEFARAM vigilants_30",
+      "faction": [
+        "0x0B3292~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_72d2c0f428072e379935",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1e1b531a3434f3112da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_71de387c1e6a45d5c44d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_737852f547eda3244b4f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6b198a6f4a3e6f8b3438",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbdc1627160d20c8b2ad",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7383c28beb7732b7e60a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cd469f32118952c54a29",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_09728958df0947eaae16",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thieves_30",
+      "name": "NEFARAM thieves_30",
+      "faction": [
+        "0x029DA9~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d4282fa71ae9e865cb33",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3e9c377aad2337b1a502",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_f29198b8c8cb29b0bee3",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_9eb95e6371ebcd83e05f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_assassins_30",
+      "name": "NEFARAM assassins_30",
+      "faction": [
+        "0x01BDB3~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 30,
+      "levelMax": 39,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_bandits_40",
+      "name": "NEFARAM bandits_40",
+      "faction": [
+        "0x01BCC0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf1daccced368eed5eb1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a2998553a1578a296a3d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b75028fb0b2db0d04c27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f214393427ef75304ade",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_968bc0dd84de77d4531a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4dd9620f2ca55ebdca08",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29e573e33342970447dc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28f37405a1b2c9ae7cd9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85c9e3288fd97b6a305b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2aeedfe5a20ad8994687",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a5f600d100f6528aa816",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2d3e181d449b6d480422",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_684a389266c8cda428c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_03889522d45c8ddad7ae",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e448a11527f4f6e2e893",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9a451b39482f868bc499",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_083a9986e3becdfeb290",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_be30e533aa2e9c52e296",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b6e317dae55ff5cd791e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f311360dc5fade9b39ac",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_706960071ccf1a7956a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_522498ceac96c499acb6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bb66682b77bd149ad5c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_78b1ab9e6591543a51e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b333a934f599f71962f6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68401716419e5f669daf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_33d00ea84de9be7a69ba",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b2da945cd6eb6b88350a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51df3082babe74851b09",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2952b399cbf7e73be3cb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f19bce1c5b050adc981",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_63663f9525e3eaa391da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ce638227450a213cc791",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f9b17c054000f57ef5a6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a31c4e793cd938c53e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e87154e64e84de058ca5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d988b3c7bb369f375298",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c17758f48103a96965e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b02e2e1c05fcb0cb71f5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c9bd219b7da0f85d9c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5f57ed1c3ea97f54137b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5adcad3414595be02317",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98a9c10ac87dba3a0840",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_61883123da38a181eefc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8e167880ecb3b1351ef9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dc1b857a5d54d849cb96",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ff58cae7d92b0bf66a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ac78fd432699b1c08e2d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88eedeb8b6ca6b4b6586",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_747262e9e653af2eaf1f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4cc8dc5a2843a28e3d44",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eeccbe872e0743b067a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0e75073728fff6e6e244",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cbb976ced1f4204a74b2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4e22c93628f3607877dd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c749b0ddf145dd9467ae",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fb95fcaea471ed72518d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1cf94d2143795781b415",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0eec23e1fc27efb91bbf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fd883d46b0ecb6bde0e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_481c48cb506f25598c70",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_10b5916cf956e7afc827",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fd246be2e22880f6a635",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1bb84f2bb74233744f23",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_729de0be507e2994b4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e5a41509eb73792051a0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1d461b4d43202d58c5fe",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_205b8c85dfff3428fde5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_87bb29f10c5b01d868ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_215601d9ffe4620c74cc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7ecd83080b7ce5fb0731",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f77634094bf6936966e1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fbfcf5463d93ebbead34",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28d769aa7e1fac225e1e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2c857ce6a13f4188fc0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_869bea44a7f2f6f7d0a4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cddf21d157cbd9538f2b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c5a415ba940f59be5968",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fcdee52d2762ff749d91",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_40db3d7bc5a3f423be07",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d64f954fa17dc80b9314",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_459d92cf571bb6f2a8a5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ef131271e6bc7b0ef750",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1ee2f369354ddb053d7a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5e300e1e4dfd48958e50",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_393063743812573b84b8",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_bc2b744e104279eba6d3",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_a80b4b23576b8f0ba546",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_36bf23be92965967239e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e3c531f8a061748f3364",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_09531e9dd3ed1406972b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f8909600551b5ed599c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68964e1edd0946a5832a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_aa85adf3d287f4c6a400",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a901e65145eb1c56b107",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_861d604fa26252012e99",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1ca35f121a4b13ebaf8b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5b33a20ed539696c316e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4e5f165184e7413715e7",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2cfe1d6125084acc46b0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cea226f3ed7a88aa931f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_fabe67761b8a6bc26556",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2bd87a5dc86f4227865f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5e9d98a268a812557f94",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_60e9b75dcfc296966270",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_401163d274d0bfa35bd5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b3e4f0637d4d1379750d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1bc8342dfe994dfc88f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c765f26f9363911de6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bbc6bf08e4e112633e4a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44822d9e8eb64262e81b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_73b14e456417fb9848bd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1a179cd828bcf9d7219a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c74a65fcc245a8f889aa",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dadc93c0246c7f2b936d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d6ae064ee5a6a9f012d2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_be9951eef01aa901f04a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1d4ae2d510117f90acde",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_93d3ec3f5431c6d15d49",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6d1a573e4780773723ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ec78426c529f30ffed86",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_220ae6039e9687f2b5b5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_521d2f5d0e8a226b2f22",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4a7f2154f24f220afa9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a46d88a0360f601c72af",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_77e4d0401699b55fb125",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7c966924333ab71b140d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_00bc7adbbf04aaa63f26",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c2797178065e3f6acb72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ccd084ce4da9ed3db4f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_13e1f43b9483b4f6f9f0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c8fac536f65cbb215267",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_67f212dad86a1801bc4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3061102df7032582e9e5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f47f544e624a872daee1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7b33b8ccdef885cc9eef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_72394bcb63dbcc5bbb39",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bcbd3ab2b89e110c577f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6535b9174473f88d8714",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2e27d37f0614d5f4bb89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_484cf7e07e4556e28974",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_90efafb5f8d4d4d637b7",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_57c1709d52c555987aa3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6fdb4be486691db80216",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_018fca6f9499747f6916",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f788d6b91c9990b2343",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d919ac15538c3da6dffd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_51f5f127fbff990a2b38",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7d8cbaf1184941791698",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2ca43f0f6b1fe52565d1",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c57e995aac28b424ed7f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2deea0c06d54c44cff27",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8b392d3869c255cdb19f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a8032662ad4babea5c4b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9e99cb67e82abd454da8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_85582b8f7450ec864105",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_warlocks_40",
+      "name": "NEFARAM warlocks_40",
+      "faction": [
+        "0x026724~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_c27a54eda20bd240ccf2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_020b35e433e7f4f5c751",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8d6d8f787f86a5449998",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6930e0c22c41d68a5eca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_68121ecd1c0c1b72779e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_23ef407a4fb289fe69d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_28c6c4b1b09940e8d65d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_908fdeede2a07bf1c0c4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0700876373593f4ff17b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0d6ad7c3ac794aade072",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9f2c4ccf0dd5d7b50ebb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eda3a5a4be0428c8303d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_868cc5a1aabd6746e34a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a674c0a625f5d1c6c9d0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7fdb9b80dd63c164066f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_461e8dc22ad672acdf31",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d7f579b8aaaa941aeb19",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e2bfe2d30de970bf5cc5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d7e4e3da780e96a55d90",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_eea0f52598af73ca8924",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_41e507d02026a519bde2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3df06b8446ed51505c01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2b0908bf6bfb25428342",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_43aeaaf7ba7cf7aa2188",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1470d811047d57ed454f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_637a92b038ff9ffe975e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_685311244fd09ed2fffb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_592d848b40cfaa5641f4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_58f4ae7a98b5372e80fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_82adb624c1a14c8da0ed",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_04f1121a326b1a376d30",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2e95711e28bc1166d40d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8eaeb6ec66c83d13349",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5b43ed1132b723caabc9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_88c21fe5c571566f5bca",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_97b6d5c427c703a400a5",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_daf8e439a3f7189b6e7b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a4a034f4049ff4f8388d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d89e38fc2613d5cf7dc2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615f5115517eaad0f02b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afba837c69670d4f2d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_83edbb85ce64369bc93e",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vampires_40",
+      "name": "NEFARAM vampires_40",
+      "faction": [
+        "0x027242~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_644f4095c4e25b77a82e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1304f54eb320cbbc0164",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_14e788a5e773a460d5ce",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_457a9bb345bd1dc93ce8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dadc93c0246c7f2b936d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d6ae064ee5a6a9f012d2",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_2b4a741604bcc6f8ae5a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_410c75809591d1ddcf69",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bc858b29c2c8166dceab",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_646fe7068a5a2a3acd17",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d48e3386580367b68d89",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4c540d5b1a7e58f5314c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0ebaf60a8927c17897eb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f5efd84553fcb7e4a160",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bac86425e46a32398641",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d2a9f6f87323bd6c239c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0cd77c5d00bcac52a466",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_98d7f67114a010a6ed52",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a1b14e828f82a8f9e4c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b1398622af0a3b744965",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9c60b05c69a6615d9812",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_0a8620ef1908f6f57a63",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6c9ff2cecd534a786a46",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_86e39cfc870c748599d5",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_forsworn_40",
+      "name": "NEFARAM forsworn_40",
+      "faction": [
+        "0x043599~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_8b4121598954b94147d6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_38a0e6ff53d4e68b9aa8",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thalmor_40",
+      "name": "NEFARAM thalmor_40",
+      "faction": [
+        "0x039F26~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_ce326dba9fded18e0213",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cb2ef4116ff679e910ef",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2fd92f00403e3a0d0d01",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e781bfa54db31880b9a5",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_imperials_40",
+      "name": "NEFARAM imperials_40",
+      "faction": [
+        "0x02BF9A~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_5f362f6c0a4ed6e31dc4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_ea8d036ed76142e2ea78",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f6125553f9971a5d74f9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5c7617b740f06c18d6a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_038cf763aeba4f4f8137",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c96b40fa51073208bf0b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_835a44fedbf071fa49bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8927d38736b9f2220e72",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6e9b67bdaae3431df079",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5529dea0a6fe87334927",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6da951a1b29f91907006",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_52788163f627f0203584",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b92bd56af832bda998e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2dbbf0a91f449be6fc39",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_546014308548bb61aa43",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_126a7ddeb2ee67509040",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_29f75dab03a059d976bc",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_e14604416e4a1ba88504",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_stormcloaks_40",
+      "name": "NEFARAM stormcloaks_40",
+      "faction": [
+        "0x02BF9B~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_a8422d447f37dc138644",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f8e1089e2e6798dba2d4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6bbc22653b8a0b01ffa9",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_876e8119a9507c04f50a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbbcb9e8e0c058e603b8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3dd3b74e35a7a3a01285",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d902a883bcfb7084441e",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_01af1f9f77523b5cd189",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9658d198eb4008cf3193",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4686bb7bbcea4743b32c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4b201afb18a66af5e809",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1f874381d3687769d873",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_55ea62c0b9f326c3b960",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_79db1d5ca3f1b5166ec4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_615c967cdc9cde494946",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_bced14e60aeccc01d0fb",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ab0ff8279dbd773c874",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_735b52de8699a651f795",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_b8a193694125b569665f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_940e1687a7c4a3eeef92",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5898aa635824aef1c6e6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_703b893d8b037cb15ac6",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_vigilants_40",
+      "name": "NEFARAM vigilants_40",
+      "faction": [
+        "0x0B3292~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_72d2c0f428072e379935",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1e1b531a3434f3112da",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_71de387c1e6a45d5c44d",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_737852f547eda3244b4f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6b198a6f4a3e6f8b3438",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dbdc1627160d20c8b2ad",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7383c28beb7732b7e60a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cd469f32118952c54a29",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_09728958df0947eaae16",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_thieves_40",
+      "name": "NEFARAM thieves_40",
+      "faction": [
+        "0x029DA9~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_d4282fa71ae9e865cb33",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_3e9c377aad2337b1a502",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f29198b8c8cb29b0bee3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9eb95e6371ebcd83e05f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dadc93c0246c7f2b936d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d6ae064ee5a6a9f012d2",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_assassins_40",
+      "name": "NEFARAM assassins_40",
+      "faction": [
+        "0x01BDB3~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "levelMin": 40,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "override",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_fb5187647aaaf39a6444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6ddb95496f7f61a9a8c6",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6f7ba1cccff13b8df322",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_22b4e219e98a4ca58872",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_59a0836d1c809ff465c2",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_afed9d1f9dc64c19d8c8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_f1a85cc742089e2afdaf",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96162fd292ea745db8b3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_239cd97d53bf549f9bf4",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_062b5bee329d7dfabdd8",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7f5ab94663baf5d2522c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_44be33db5b738aadcc9f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cf04c306dc5bc865ce57",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_dadc93c0246c7f2b936d",
+          "weight": 2
+        },
+        {
+          "id": "nefaram_d6ae064ee5a6a9f012d2",
+          "weight": 2
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_civilians_common",
+      "name": "NEFARAM civilians common",
+      "currentOutfit": [
+        "0x0DAB79~Skyrim.esm",
+        "0x0DAB78~Skyrim.esm",
+        "0x0DAB77~Skyrim.esm",
+        "0x0B0108~Skyrim.esm",
+        "0x09D5DF~Skyrim.esm",
+        "0x09D4B5~Skyrim.esm",
+        "0x09CCA4~Skyrim.esm",
+        "0x09CCA3~Skyrim.esm",
+        "0x09CCA2~Skyrim.esm",
+        "0x028B61~Skyrim.esm",
+        "0x028B60~Skyrim.esm",
+        "0x028B58~Skyrim.esm",
+        "0x037C53~Skyrim.esm",
+        "0x0330B9~Skyrim.esm",
+        "0x02D75D~Skyrim.esm",
+        "0x01DC10~Skyrim.esm",
+        "0x02D75E~Skyrim.esm",
+        "0x02D75F~Skyrim.esm",
+        "0x057C4C~Skyrim.esm",
+        "0x0958AB~Skyrim.esm",
+        "0x0DAB76~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "vanillaChance": 60,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "skip",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_a551897e674e9b3a8803",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7e539fa8440d6c773d05",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_4c1c93ce03fab9b99b6c",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    },
+    {
+      "ruleId": "nefaram_civilians_fine",
+      "name": "NEFARAM civilians fine",
+      "currentOutfit": [
+        "0x0F871A~Skyrim.esm",
+        "0x0F8718~Skyrim.esm",
+        "0x0F8717~Skyrim.esm",
+        "0x0F8716~Skyrim.esm",
+        "0x0DAB75~Skyrim.esm",
+        "0x0DAB74~Skyrim.esm",
+        "0x0E40DD~Skyrim.esm",
+        "0x09D5E0~Skyrim.esm"
+      ],
+      "gender": "female",
+      "isUnique": false,
+      "vanillaChance": 60,
+      "maxPerOutfit": 3,
+      "outfitSelectionMode": "persistent",
+      "onConflict": "skip",
+      "onRuntimeConflict": "respect",
+      "workshopOutfits": [
+        {
+          "id": "nefaram_b0e47091700b69638e4c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_40eca3ebda2903d1f712",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_8dfd71edd73d56d2873f",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_93f843505d09374b1972",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_a41684cbde852a0828a3",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_cee1523228bf3193c551",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_207a828ef25c710a72e0",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_41a9fd53cb30bca55429",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_1296808ab6934a125cd7",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_6157f20714379b512895",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5818260b30a95455c283",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_429e20ebe7f682893084",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_c45da952295b5bd0ff69",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_5517a668b386c8a0b88b",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_2e161fec343409343249",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_438dfb1ca994e993456a",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_238540450ecff3d4e444",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_7cfaa0ec5fc45311f049",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_96919751713020b7a2de",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_9d8a3d9689d3c42fe3bd",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_335c6dff81b18ab1ea8c",
+          "weight": 1
+        },
+        {
+          "id": "nefaram_237c3ab8ff34e488667b",
+          "weight": 1
+        }
+      ],
+      "race": [
+        "0x013740~Skyrim.esm",
+        "0x013741~Skyrim.esm",
+        "0x013742~Skyrim.esm",
+        "0x013743~Skyrim.esm",
+        "0x013744~Skyrim.esm",
+        "0x013745~Skyrim.esm",
+        "0x013746~Skyrim.esm",
+        "0x013747~Skyrim.esm",
+        "0x013748~Skyrim.esm",
+        "0x013749~Skyrim.esm",
+        "0x088794~Skyrim.esm",
+        "0x08883A~Skyrim.esm",
+        "0x08883C~Skyrim.esm",
+        "0x08883D~Skyrim.esm",
+        "0x088840~Skyrim.esm",
+        "0x088844~Skyrim.esm",
+        "0x088845~Skyrim.esm",
+        "0x088846~Skyrim.esm",
+        "0x088884~Skyrim.esm",
+        "0x0A82B9~Skyrim.esm"
+      ]
+    }
+  ]
+}

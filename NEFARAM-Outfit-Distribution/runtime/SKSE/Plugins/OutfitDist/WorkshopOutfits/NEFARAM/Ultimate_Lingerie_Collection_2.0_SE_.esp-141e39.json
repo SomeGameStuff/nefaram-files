@@ -1,0 +1,1440 @@
+{
+  "packName": "NEFARAM | Ultimate Lingerie Collection 2.0 [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_73e310db6fa734a22c33",
+      "name": "Blue Nightie",
+      "items": [
+        {
+          "reference": "0x000802~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b0d8e35cb2167170612d",
+      "name": "Pink Nightie",
+      "items": [
+        {
+          "reference": "0x000806~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_63e5683dfacc54a95dc1",
+      "name": "Green Nightie",
+      "items": [
+        {
+          "reference": "0x000807~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bf289d7a7a21be6a0e10",
+      "name": "Pink Sexy Body",
+      "items": [
+        {
+          "reference": "0x00080B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1e287c03bcc5f48be409",
+      "name": "Red Sexy Body",
+      "items": [
+        {
+          "reference": "0x000810~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_afd5e60357cfba6f710f",
+      "name": "Blue Sexy Body",
+      "items": [
+        {
+          "reference": "0x000811~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b5b4e79264b4f6186ae0",
+      "name": "Beige Sexy Body",
+      "items": [
+        {
+          "reference": "0x000812~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ba99168c954a0dd4dc0a",
+      "name": "Green Sexy Body",
+      "items": [
+        {
+          "reference": "0x000816~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_accb4398a5c87f26726d",
+      "name": "Blue Romantic Bra",
+      "items": [
+        {
+          "reference": "0x00081F~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000823~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_016e8a40d0eb5bc82fd1",
+      "name": "Red Romantic Bra",
+      "items": [
+        {
+          "reference": "0x000820~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000824~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b058f6e7ad2e75f1f917",
+      "name": "Pink Romantic Bra",
+      "items": [
+        {
+          "reference": "0x000821~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000826~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ff43bdd19768f94046fb",
+      "name": "Beige Romantic Bra",
+      "items": [
+        {
+          "reference": "0x000822~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5309e087bfd547e3819b",
+      "name": "Beige Translucent Bra",
+      "items": [
+        {
+          "reference": "0x000830~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f24b23031ea92568535b",
+      "name": "Black Translucent Bra",
+      "items": [
+        {
+          "reference": "0x000834~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000841~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_813c706527083c3c58ec",
+      "name": "Green Translucent Bra",
+      "items": [
+        {
+          "reference": "0x000836~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000842~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_abf22db6b9d8bd5cab83",
+      "name": "Orange Translucent Bra",
+      "items": [
+        {
+          "reference": "0x000839~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ef60049f42961211b737",
+      "name": "Rose Romantic Bra",
+      "items": [
+        {
+          "reference": "0x000849~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000823~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d1b35081a26f9372d35",
+      "name": "Pink Translucent Bra",
+      "items": [
+        {
+          "reference": "0x00084F~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ae8f1cca71f6d66282c8",
+      "name": "Blue Brassiere",
+      "items": [
+        {
+          "reference": "0x000855~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0baf1d8d2491a98bfbec",
+      "name": "White Brassiere",
+      "items": [
+        {
+          "reference": "0x00085A~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf24ab9120c851b96f40",
+      "name": "Pink Brassiere",
+      "items": [
+        {
+          "reference": "0x00085B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f01a96941764d61c8875",
+      "name": "Beige Brassiere",
+      "items": [
+        {
+          "reference": "0x00085C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8e80726fd04a9d669fd8",
+      "name": "Green Romantic Bra",
+      "items": [
+        {
+          "reference": "0x00085F~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0755d8c09e222eeeb13a",
+      "name": "White Babydoll",
+      "items": [
+        {
+          "reference": "0x000863~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a6dd70c3a6a60b8c302a",
+      "name": "Blue Babydoll",
+      "items": [
+        {
+          "reference": "0x000866~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a8cb0ec2b280e00de31",
+      "name": "Green Babydoll",
+      "items": [
+        {
+          "reference": "0x00086A~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bd240bc988a23b979a63",
+      "name": "Pink Babydoll",
+      "items": [
+        {
+          "reference": "0x00086B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_80644fd93ba372867f7e",
+      "name": "White Sexy Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086E~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dd54a6d2c09c60c50a35",
+      "name": "Yellow Sexy Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000870~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f4eb398f1d3a957c302e",
+      "name": "Blue Bodysuit",
+      "items": [
+        {
+          "reference": "0x000875~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f6c24999df02aca2beed",
+      "name": "Beige Bodysuit",
+      "items": [
+        {
+          "reference": "0x000876~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1083cd9f27375ac4a021",
+      "name": "Blue Bodysuit Ouvert",
+      "items": [
+        {
+          "reference": "0x000877~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_66a60299151613416314",
+      "name": "Beige Bodysuit Ouvert",
+      "items": [
+        {
+          "reference": "0x000878~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_346a50ac665aaf677f81",
+      "name": "Blue Translucent Body",
+      "items": [
+        {
+          "reference": "0x00087D~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71e567b8a9b9e375f6dc",
+      "name": "Orange Translucent Body",
+      "items": [
+        {
+          "reference": "0x00087E~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b9832281d20186a3552d",
+      "name": "Blue Body Ouvert",
+      "items": [
+        {
+          "reference": "0x000882~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d012a0658631ea91589d",
+      "name": "Orange Body Ouvert",
+      "items": [
+        {
+          "reference": "0x000883~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3c31fab4e2e76a555497",
+      "name": "Pink Translucent Body",
+      "items": [
+        {
+          "reference": "0x000886~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6bcabe866d8a77599752",
+      "name": "Pink Body Ouvert",
+      "items": [
+        {
+          "reference": "0x000888~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2a60f5db5f6f589931dd",
+      "name": "White Sexy Top Ouvert [pairing review]",
+      "items": [
+        {
+          "reference": "0x00088C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2655cb097f18c8dab451",
+      "name": "Yellow Sexy Top Ouvert [pairing review]",
+      "items": [
+        {
+          "reference": "0x00088D~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_814cf22f7d763a42f791",
+      "name": "Yellow Short Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000896~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3a7d59cfeda232e0f094",
+      "name": "Blue Short Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000897~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9616d5af306db668013c",
+      "name": "Blue Translucent Top",
+      "items": [
+        {
+          "reference": "0x00089B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ef4017b49787773c2849",
+      "name": "Pink Translucent Top",
+      "items": [
+        {
+          "reference": "0x00089C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c9fb0da2b54689a9d26c",
+      "name": "White Translucent Top",
+      "items": [
+        {
+          "reference": "0x0008A0~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1cdb4fa6269e9382047c",
+      "name": "Yellow Tank Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AC~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d6aa54c025a3f4b2db5",
+      "name": "Beige Tank Top",
+      "items": [
+        {
+          "reference": "0x0008AD~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c22e701afa5ada5cf545",
+      "name": "Blue Tank Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B0~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3c54a1660c1b9b6d52c7",
+      "name": "Red Bodysuit",
+      "items": [
+        {
+          "reference": "0x0008C0~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FB~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c084e0c8df70ae17d434",
+      "name": "Red Bodysuit Ouvert",
+      "items": [
+        {
+          "reference": "0x0008C2~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e61f354a444b33a8d919",
+      "name": "Yellow Bikini",
+      "items": [
+        {
+          "reference": "0x0008C8~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F8~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ce3a53e762e108d573d",
+      "name": "Red Bikini",
+      "items": [
+        {
+          "reference": "0x0008C9~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FB~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_80b752a1a5fbc9af07e2",
+      "name": "Blue Bikini",
+      "items": [
+        {
+          "reference": "0x0008CA~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1e1d62326f3c5e363d65",
+      "name": "Pink Bodysuit",
+      "items": [
+        {
+          "reference": "0x0008D9~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_01edbef931511a7cc190",
+      "name": "Yellow Top",
+      "items": [
+        {
+          "reference": "0x0008F0~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F8~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f7e7cc3f70ec5a2c4931",
+      "name": "Beige Top",
+      "items": [
+        {
+          "reference": "0x0008F1~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5fd077993a5fcd537b56",
+      "name": "Pink Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F2~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a35b60eb2b3a890b7fac",
+      "name": "Blue Micro Bikini",
+      "items": [
+        {
+          "reference": "0x000900~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_37872390c140ef32ae4f",
+      "name": "Red Micro Bikini",
+      "items": [
+        {
+          "reference": "0x000901~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_526abf909291028260e8",
+      "name": "Green Monokini",
+      "items": [
+        {
+          "reference": "0x00090B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e6c6ad10097d79812bf",
+      "name": "Pink Monokini",
+      "items": [
+        {
+          "reference": "0x00090E~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5342286a508b1cbfdea9",
+      "name": "Orange Monokini",
+      "items": [
+        {
+          "reference": "0x000912~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_97124e144a3aa208d4f2",
+      "name": "Yellow Monokini",
+      "items": [
+        {
+          "reference": "0x000913~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f077ef4a095a2e5a772b",
+      "name": "Red Sport Shirt",
+      "items": [
+        {
+          "reference": "0x00091B~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a35ec1c14d9ee900f4fc",
+      "name": "Blue Sport Shirt",
+      "items": [
+        {
+          "reference": "0x00091C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_24faa67a6af585bdbfae",
+      "name": "Cyan Bikini",
+      "items": [
+        {
+          "reference": "0x000920~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000923~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0d7c990141cbe1e46326",
+      "name": "Blue Translucent Shirt",
+      "items": [
+        {
+          "reference": "0x000927~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_debeb069ba25c343bd9c",
+      "name": "Yellow Translucent Shirt",
+      "items": [
+        {
+          "reference": "0x000928~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~Ultimate Lingerie Collection 2.0 [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

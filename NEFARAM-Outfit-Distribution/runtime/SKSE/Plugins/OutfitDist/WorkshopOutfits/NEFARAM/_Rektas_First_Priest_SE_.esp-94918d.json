@@ -1,0 +1,168 @@
+{
+  "packName": "NEFARAM | [Rektas] First Priest [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_72d2c0f428072e379935",
+      "name": "First Priest - Top 02",
+      "items": [
+        {
+          "reference": "0x000808~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[Rektas] First Priest [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[Rektas] First Priest [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~[Rektas] First Priest [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f64747d1357a5962f0e7",
+      "name": "First Priest - Top Var [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080B~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1e1b531a3434f3112da",
+      "name": "First Priest - Top 03",
+      "items": [
+        {
+          "reference": "0x00081D~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000839~[Rektas] First Priest [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~[Rektas] First Priest [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71de387c1e6a45d5c44d",
+      "name": "First Priest - Top 04",
+      "items": [
+        {
+          "reference": "0x00081E~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~[Rektas] First Priest [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~[Rektas] First Priest [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~[Rektas] First Priest [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_737852f547eda3244b4f",
+      "name": "First Priest - Top 01",
+      "items": [
+        {
+          "reference": "0x000824~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F4~[Rektas] First Priest [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000820~[Rektas] First Priest [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F2~[Rektas] First Priest [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b198a6f4a3e6f8b3438",
+      "name": "First Priest - Top 05",
+      "items": [
+        {
+          "reference": "0x000846~[Rektas] First Priest [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~[Rektas] First Priest [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~[Rektas] First Priest [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~[Rektas] First Priest [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

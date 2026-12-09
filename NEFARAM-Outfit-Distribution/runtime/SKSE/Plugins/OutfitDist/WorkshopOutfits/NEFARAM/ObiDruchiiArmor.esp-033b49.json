@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | ObiDruchiiArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_cdb0d833286dc7c27f4e",
+      "name": "Druchii Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000811~ObiDruchiiArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~ObiDruchiiArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080F~ObiDruchiiArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

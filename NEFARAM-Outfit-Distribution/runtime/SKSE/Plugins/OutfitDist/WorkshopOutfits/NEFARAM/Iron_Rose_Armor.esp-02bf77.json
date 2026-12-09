@@ -1,0 +1,96 @@
+{
+  "packName": "NEFARAM | Iron Rose Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_677bab3003a8243d6fb2",
+      "name": "Golden Rose Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000ED1~Iron Rose Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000ED5~Iron Rose Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000ED9~Iron Rose Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f46f116d3084375f9d94",
+      "name": "Silver Rose Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000EF0~Iron Rose Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EF4~Iron Rose Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EF8~Iron Rose Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_be9951eef01aa901f04a",
+      "name": "Iron Rose Cuirass",
+      "items": [
+        {
+          "reference": "0x000F23~Iron Rose Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F1F~Iron Rose Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F1E~Iron Rose Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F1D~Iron Rose Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "packName": "NEFARAM | [FB] Bishop Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_8c5824b4cff0eb041781",
+      "name": "Bishop Bodysuit (Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000811~[FB] Bishop Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000819~[FB] Bishop Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~[FB] Bishop Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~[FB] Bishop Armor.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7498834103c8566543d2",
+      "name": "Bishop Bodysuit (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000812~[FB] Bishop Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081A~[FB] Bishop Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~[FB] Bishop Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081F~[FB] Bishop Armor.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4375f9178323bc4a3288",
+      "name": "Bishop Bodysuit (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000813~[FB] Bishop Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~[FB] Bishop Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[FB] Bishop Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~[FB] Bishop Armor.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_be2a46a9382900a8b600",
+      "name": "Bishop Bodysuit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D65~[FB] Bishop Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000815~[FB] Bishop Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D66~[FB] Bishop Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~[FB] Bishop Armor.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

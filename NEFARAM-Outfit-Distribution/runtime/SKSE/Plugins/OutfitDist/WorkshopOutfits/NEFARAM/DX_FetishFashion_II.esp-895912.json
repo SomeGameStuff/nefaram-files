@@ -1,0 +1,258 @@
+{
+  "packName": "NEFARAM | DX FetishFashion II",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_6da7705886ae3e8d90e3",
+      "name": "DXFII ExoticNights Monokini",
+      "items": [
+        {
+          "reference": "0x000815~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000817~DX FetishFashion II.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_184013af883d17f4f3a0",
+      "name": "DXFII WildDreams Outfit",
+      "items": [
+        {
+          "reference": "0x00081F~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3a9280ccdd931490653",
+      "name": "DXFII BegForIt Outfit Gold",
+      "items": [
+        {
+          "reference": "0x00082A~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9bf010ddf90ecbca61fe",
+      "name": "DXFII WildDreams All but Bra_Panty",
+      "items": [
+        {
+          "reference": "0x000836~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12a434e1c83feb02cfc8",
+      "name": "DXFII ExoticNights Monokini without Chains",
+      "items": [
+        {
+          "reference": "0x000838~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000817~DX FetishFashion II.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_947ab86d32fa00e05e39",
+      "name": "DXFII WildDreams Outfit Gold",
+      "items": [
+        {
+          "reference": "0x00083A~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67c1d41a4d1a0dfdbe66",
+      "name": "DXFII WildDreams Bra_Panty",
+      "items": [
+        {
+          "reference": "0x00083E~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dc8465151ddd5d230848",
+      "name": "DXFII WildDreams Bra_Panty Gold",
+      "items": [
+        {
+          "reference": "0x000840~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8fd4517fe73b123599ec",
+      "name": "DXFII WildDreams All but Bra_Panty Gold",
+      "items": [
+        {
+          "reference": "0x000842~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~DX FetishFashion II.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_340e85af45345df05b98",
+      "name": "DXFII ExoticNights Monokini Gold",
+      "items": [
+        {
+          "reference": "0x00084C~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~DX FetishFashion II.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d339e5eedbaba273175c",
+      "name": "DXFII ExoticNights Monokini without Chains Gold",
+      "items": [
+        {
+          "reference": "0x00084E~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~DX FetishFashion II.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4894d719a8ddff469bb4",
+      "name": "DXFII BegForIt Outfit",
+      "items": [
+        {
+          "reference": "0x000D63~DX FetishFashion II.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

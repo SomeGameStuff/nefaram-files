@@ -1,0 +1,96 @@
+{
+  "packName": "NEFARAM | Traveler's Romper Outfit 3BA",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_521d2f5d0e8a226b2f22",
+      "name": "Traveler's Romper Bra",
+      "items": [
+        {
+          "reference": "0x000D69~Traveler's Romper Outfit 3BA.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Traveler's Romper Outfit 3BA.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D64~Traveler's Romper Outfit 3BA.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6B~Traveler's Romper Outfit 3BA.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4a7f2154f24f220afa9f",
+      "name": "Traveler's Romper Top",
+      "items": [
+        {
+          "reference": "0x000D6D~Traveler's Romper Outfit 3BA.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Traveler's Romper Outfit 3BA.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D64~Traveler's Romper Outfit 3BA.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6B~Traveler's Romper Outfit 3BA.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a46d88a0360f601c72af",
+      "name": "Traveler's Romper Top Black",
+      "items": [
+        {
+          "reference": "0x000D74~Traveler's Romper Outfit 3BA.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Traveler's Romper Outfit 3BA.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D64~Traveler's Romper Outfit 3BA.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6B~Traveler's Romper Outfit 3BA.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "packName": "NEFARAM | [COCO] Succubus",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_25f92997b377d226c23b",
+      "name": "[COCO] Succubus Corset IV Alt",
+      "items": [
+        {
+          "reference": "0x0008A7~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000940~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00093E~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_466f6e375f451b99d51a",
+      "name": "[COCO] Succubus Corset I",
+      "items": [
+        {
+          "reference": "0x0008C8~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A9~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D1~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c4b135de7b16c606dadd",
+      "name": "[COCO] Succubus Corset II",
+      "items": [
+        {
+          "reference": "0x000901~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E4~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FD~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5c864de8bea5a987459b",
+      "name": "[COCO] Succubus Corset III",
+      "items": [
+        {
+          "reference": "0x00092C~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000920~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ce4723a00d18649cfef",
+      "name": "[COCO] Succubus Corset IV",
+      "items": [
+        {
+          "reference": "0x00094A~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000940~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00093E~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c69eefc4a63ea1f2dbec",
+      "name": "[COCO] Succubus Corset V",
+      "items": [
+        {
+          "reference": "0x000968~[COCO] Succubus.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A9~[COCO] Succubus.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D1~[COCO] Succubus.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

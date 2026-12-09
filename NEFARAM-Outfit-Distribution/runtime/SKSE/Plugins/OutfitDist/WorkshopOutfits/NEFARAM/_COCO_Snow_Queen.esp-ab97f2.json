@@ -1,0 +1,216 @@
+{
+  "packName": "NEFARAM | [COCO] Snow Queen",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_9bb6298b192350376991",
+      "name": "[COCO] Snow Queen Bra 5",
+      "items": [
+        {
+          "reference": "0x00087B~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Snow Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D4~[COCO] Snow Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f8387644ab819d74bce2",
+      "name": "[COCO] Snow Queen Bra Fur 5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000887~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b8c60f4e7a2e145e366e",
+      "name": "[COCO] Snow Queen Bra 3",
+      "items": [
+        {
+          "reference": "0x00089F~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Snow Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D4~[COCO] Snow Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_74c84c2303e41c5f8863",
+      "name": "[COCO] Snow Queen Bra Fur 3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AB~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6de9c8b15ff06818db8c",
+      "name": "[COCO] Snow Queen Bra 4",
+      "items": [
+        {
+          "reference": "0x0008B3~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Snow Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D4~[COCO] Snow Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_946a9c5ed3b9de006a87",
+      "name": "[COCO] Snow Queen Bra Fur 4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008BF~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_392b87769a695e193aa4",
+      "name": "[COCO] Snow Queen Bra 1",
+      "items": [
+        {
+          "reference": "0x0008CD~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Snow Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D4~[COCO] Snow Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_809658ceac856333aa71",
+      "name": "[COCO] Snow Queen Bra Fur 1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008E6~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf728ea5a9988b6ec95e",
+      "name": "[COCO] Snow Queen Bra 2",
+      "items": [
+        {
+          "reference": "0x0008F8~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Snow Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D4~[COCO] Snow Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f99dcf65f68adec11771",
+      "name": "[COCO] Snow Queen Bra Fur 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000908~[COCO] Snow Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

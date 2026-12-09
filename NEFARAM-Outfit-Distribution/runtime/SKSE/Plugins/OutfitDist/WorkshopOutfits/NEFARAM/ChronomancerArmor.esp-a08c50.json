@@ -1,0 +1,168 @@
+{
+  "packName": "NEFARAM | ChronomancerArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_1470d811047d57ed454f",
+      "name": "Ebony Chronomancer Panties",
+      "items": [
+        {
+          "reference": "0x000722~ChronomancerArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00071F~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00071C~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006E9~ChronomancerArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006EA~ChronomancerArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006EF~ChronomancerArmor.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006F6~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006F7~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_637a92b038ff9ffe975e",
+      "name": "Golden Chronomancer Panties",
+      "items": [
+        {
+          "reference": "0x000723~ChronomancerArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000720~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00071D~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000700~ChronomancerArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FF~ChronomancerArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FD~ChronomancerArmor.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FB~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006F9~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_685311244fd09ed2fffb",
+      "name": "Silver Chronomancer Panties",
+      "items": [
+        {
+          "reference": "0x000724~ChronomancerArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000721~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00071E~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000702~ChronomancerArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000701~ChronomancerArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FE~ChronomancerArmor.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FC~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0006FA~ChronomancerArmor.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

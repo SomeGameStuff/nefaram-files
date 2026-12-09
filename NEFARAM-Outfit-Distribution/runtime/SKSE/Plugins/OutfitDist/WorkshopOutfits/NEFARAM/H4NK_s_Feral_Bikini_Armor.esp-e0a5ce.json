@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | H4NK's Feral Bikini Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_8a2ba0e584c8bbec8c7f",
+      "name": "H4NK's Feral Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D66~H4NK's Feral Bikini Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D69~H4NK's Feral Bikini Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~H4NK's Feral Bikini Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9f2bc23a7b5fef1e5e0d",
+      "name": "H4NK's Feral Bikini Top Green [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D81~H4NK's Feral Bikini Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D88~H4NK's Feral Bikini Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D84~H4NK's Feral Bikini Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1eb692783299112aded",
+      "name": "H4NK's Feral Bikini Top White [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D82~H4NK's Feral Bikini Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D89~H4NK's Feral Bikini Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D85~H4NK's Feral Bikini Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

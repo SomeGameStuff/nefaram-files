@@ -1,0 +1,282 @@
+{
+  "packName": "NEFARAM | [COCO]BattleAngels",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_67f212dad86a1801bc4b",
+      "name": "[COCO] Battle Angels Torso 02",
+      "items": [
+        {
+          "reference": "0x0008B0~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000887~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008DD~[COCO]BattleAngels.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BC~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EC~[COCO]BattleAngels.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EA~[COCO]BattleAngels.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3061102df7032582e9e5",
+      "name": "[COCO] Battle Angels Torso 01",
+      "items": [
+        {
+          "reference": "0x0008B6~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A7~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A5~[COCO]BattleAngels.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000881~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B4~[COCO]BattleAngels.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B2~[COCO]BattleAngels.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_836189a6342c8e5f9af4",
+      "name": "[COCO] Battle Angels Torso 04 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008E8~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C2~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000914~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00091E~[COCO]BattleAngels.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f47f544e624a872daee1",
+      "name": "[COCO] Battle Angels Torso 03",
+      "items": [
+        {
+          "reference": "0x0008EE~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008DF~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000901~[COCO]BattleAngels.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F2~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000910~[COCO]BattleAngels.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00090E~[COCO]BattleAngels.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a8bbec1204944a17ecb",
+      "name": "[COCO] Battle Angels Torso 06 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00090C~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F8~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D62~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_37f40fb8a2eace124a15",
+      "name": "[COCO] Battle Angels Torso 05 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000912~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000903~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO]BattleAngels.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~[COCO]BattleAngels.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_146069c0b03384a87e2b",
+      "name": "[COCO] Battle Angels Torso 08 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00091C~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000916~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b9babfb1ce55ab1dfc29",
+      "name": "[COCO] Battle Angels Torso 07 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000920~[COCO]BattleAngels.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000918~[COCO]BattleAngels.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

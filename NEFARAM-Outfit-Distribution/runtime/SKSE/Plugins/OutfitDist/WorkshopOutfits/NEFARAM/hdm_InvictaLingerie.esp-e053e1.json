@@ -1,0 +1,318 @@
+{
+  "packName": "NEFARAM | hdm_InvictaLingerie",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_1e5a8dbb050233b395e5",
+      "name": "Invicta Lingerie Bra Half Silk",
+      "items": [
+        {
+          "reference": "0x000801~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086B~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a30bdee7dcd914f66b17",
+      "name": "Invicta Lingerie Bra Silk",
+      "items": [
+        {
+          "reference": "0x000805~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086B~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1d6026abd9fee6d7124c",
+      "name": "Invicta Lingerie Bra Leather [pairing review]",
+      "items": [
+        {
+          "reference": "0x000809~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000881~hdm_InvictaLingerie.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f210c397b2aeecc93f41",
+      "name": "Invicta Lingerie Bra Half Silk Red",
+      "items": [
+        {
+          "reference": "0x00084D~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000848~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086B~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_97c7a5545edb40ed5ae0",
+      "name": "Invicta Lingerie Bra Silk Red",
+      "items": [
+        {
+          "reference": "0x000851~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000848~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086B~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_33584c64a00946df564d",
+      "name": "Invicta Lingerie Bra Leather Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x000855~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000881~hdm_InvictaLingerie.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b263d89d26e4f997fe74",
+      "name": "Invicta Lingerie Bra Open Lace",
+      "items": [
+        {
+          "reference": "0x000918~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~hdm_InvictaLingerie.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087D~hdm_InvictaLingerie.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_336b533cbb6d60c15ad7",
+      "name": "Invicta Lingerie Bra Open Lace Variant",
+      "items": [
+        {
+          "reference": "0x000919~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~hdm_InvictaLingerie.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_58114d38072935d6f7e1",
+      "name": "Invicta Lingerie Bra Nylon [pairing review]",
+      "items": [
+        {
+          "reference": "0x00091A~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ac8dd7738cf5b9e72a0",
+      "name": "Invicta Lingerie Bra Open Lace Red",
+      "items": [
+        {
+          "reference": "0x00091B~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~hdm_InvictaLingerie.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087D~hdm_InvictaLingerie.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8e53ecf16cb191287744",
+      "name": "Invicta Lingerie Bra Open Lace Red Variant",
+      "items": [
+        {
+          "reference": "0x00091C~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~hdm_InvictaLingerie.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~hdm_InvictaLingerie.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~hdm_InvictaLingerie.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ea20ce522229b7294ba7",
+      "name": "Invicta Lingerie Bra Nylon Red [pairing review]",
+      "items": [
+        {
+          "reference": "0x00091D~hdm_InvictaLingerie.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

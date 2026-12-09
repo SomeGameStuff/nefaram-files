@@ -23,3 +23,10 @@ Each listed folder has a README with purpose, source, build, and install notes.
 ## Mod research
 
 [NEFARAM Discord mod recommendations August to November 2026](docs/nefaram-discord-mods-2026-11.md) lists mods, patches, presets, tools, and guides shared in the mod suggestions and modding channels, with community feedback and source links.
+
+## Outfit distribution and acquisition
+
+[Download the current outfit configurations](https://github.com/SomeGameStuff/nefaram-files/releases/tag/outfit-configs-v2026.12.08): NPC outfit rules and Workshop packs, plus the optional balance/crafting/merchant addon. Original outfit mods and frameworks are separate requirements.
+
+- [NPC distribution configs and requirements](NEFARAM-Outfit-Distribution)
+- [Balance, crafting and merchant access](NEFARAM-Outfit-Balance-Acquisition)

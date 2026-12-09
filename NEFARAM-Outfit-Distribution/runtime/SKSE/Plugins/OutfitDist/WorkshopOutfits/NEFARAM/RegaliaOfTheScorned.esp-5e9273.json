@@ -1,0 +1,42 @@
+{
+  "packName": "NEFARAM | RegaliaOfTheScorned",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_748989f83c4365a50d5f",
+      "name": "Scorned Vest [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080E~RegaliaOfTheScorned.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c3e0fe3154899f879e0a",
+      "name": "Regalia of the Scorned [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080F~RegaliaOfTheScorned.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

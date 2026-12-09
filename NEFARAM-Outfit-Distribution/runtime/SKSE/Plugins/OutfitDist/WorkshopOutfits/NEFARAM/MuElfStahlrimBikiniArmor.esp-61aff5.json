@@ -1,0 +1,60 @@
+{
+  "packName": "NEFARAM | MuElfStahlrimBikiniArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a8a128b570a0944ea2f8",
+      "name": "Elf Stahlrim Bikini Armor Bra [pairing review]",
+      "items": [
+        {
+          "reference": "0x000802~MuElfStahlrimBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ec26f74f9edb0cb89ff6",
+      "name": "Elf Stahlrim Bikini Armor Bra2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000805~MuElfStahlrimBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ccc902cba0d9a7722686",
+      "name": "Elf Stahlrim Bikini Armor Bra3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000807~MuElfStahlrimBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

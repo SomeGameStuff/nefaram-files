@@ -1,0 +1,342 @@
+{
+  "packName": "NEFARAM | TAWOBA_sons",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_bced14e60aeccc01d0fb",
+      "name": "Stormcloak Officer Bikini Top A",
+      "items": [
+        {
+          "reference": "0x00080E~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ab0ff8279dbd773c874",
+      "name": "Stormcloak Officer Bikini Top B",
+      "items": [
+        {
+          "reference": "0x00081D~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2f8e5b9e04dd2daaf4e2",
+      "name": "Stormcloak Officer Bikini Top C",
+      "items": [
+        {
+          "reference": "0x00081F~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_735b52de8699a651f795",
+      "name": "Stormcloak Officer Bikini Top D",
+      "items": [
+        {
+          "reference": "0x000821~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b8a193694125b569665f",
+      "name": "Stormcloak Officer Bikini Top E",
+      "items": [
+        {
+          "reference": "0x000823~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_940e1687a7c4a3eeef92",
+      "name": "Stormcloak Officer Bikini Top F",
+      "items": [
+        {
+          "reference": "0x000825~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5898aa635824aef1c6e6",
+      "name": "Stormcloak Officer Bikini Top G",
+      "items": [
+        {
+          "reference": "0x000848~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_703b893d8b037cb15ac6",
+      "name": "Stormcloak Officer Bikini Top H",
+      "items": [
+        {
+          "reference": "0x000849~TAWOBA_sons.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~TAWOBA_sons.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~TAWOBA_sons.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_sons.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_sons.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~TAWOBA_sons.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

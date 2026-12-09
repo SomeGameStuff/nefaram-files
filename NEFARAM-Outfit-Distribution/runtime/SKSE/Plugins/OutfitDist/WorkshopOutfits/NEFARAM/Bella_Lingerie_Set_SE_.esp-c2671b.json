@@ -1,0 +1,126 @@
+{
+  "packName": "NEFARAM | Bella Lingerie Set [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_030f8f1e903e17b29f7f",
+      "name": "Bella Lingerie Set - Top (Gray)",
+      "items": [
+        {
+          "reference": "0x000829~Bella Lingerie Set [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~Bella Lingerie Set [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82fd4431e7a3f61c1198",
+      "name": "Bella Lingerie Set - Top",
+      "items": [
+        {
+          "reference": "0x000D63~Bella Lingerie Set [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6A~Bella Lingerie Set [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b5ea8b2c162bc1bf4976",
+      "name": "Bella Lingerie Set - Top (Black)",
+      "items": [
+        {
+          "reference": "0x000D65~Bella Lingerie Set [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6C~Bella Lingerie Set [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5199a79634de0c25f4fc",
+      "name": "Bella Lingerie Set - Top (Yellow)",
+      "items": [
+        {
+          "reference": "0x000D66~Bella Lingerie Set [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D72~Bella Lingerie Set [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e79722baafa4231ddd65",
+      "name": "Bella Lingerie Set - Top (Pink)",
+      "items": [
+        {
+          "reference": "0x000D68~Bella Lingerie Set [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6F~Bella Lingerie Set [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

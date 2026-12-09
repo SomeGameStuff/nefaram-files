@@ -1,0 +1,1234 @@
+{
+  "format": 1,
+  "testedGame": "Skyrim SE/AE 1.6.1170",
+  "framework": {
+    "name": "Outfit Distributor SKSE",
+    "testedPackageVersion": "4.1.6",
+    "url": "https://www.nexusmods.com/skyrimspecialedition/mods/181328"
+  },
+  "note": "Original outfit mods, meshes/textures and suitable body/BodySlide output must be installed separately. Plugin filenames and form IDs must match. Packs can be adapted individually, but remove or change rule references when removing packs.",
+  "workshopPacks": [
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Aether_Outfit.esp-7fa8f5.json",
+      "name": "NEFARAM | Aether Outfit",
+      "outfits": 8,
+      "plugins": [
+        "Aether Outfit.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ahzWaywardKnight.esp-fca2d5.json",
+      "name": "NEFARAM | ahzWaywardKnight",
+      "outfits": 60,
+      "plugins": [
+        "ahzWaywardKnight.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Armor_Depravity_3ba.esp-722235.json",
+      "name": "NEFARAM | Armor Depravity 3ba",
+      "outfits": 1,
+      "plugins": [
+        "Armor Depravity 3ba.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Azure_Knight_Armor.esp-6bd687.json",
+      "name": "NEFARAM | Azure Knight Armor",
+      "outfits": 3,
+      "plugins": [
+        "Azure Knight Armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Bandit_War.esp-f1328b.json",
+      "name": "NEFARAM | Bandit War",
+      "outfits": 1,
+      "plugins": [
+        "Bandit War.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Bella_Lingerie_Set_SE_.esp-c2671b.json",
+      "name": "NEFARAM | Bella Lingerie Set [SE]",
+      "outfits": 5,
+      "plugins": [
+        "Bella Lingerie Set [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Budoka_Goddess_SE_.esp-1da2d5.json",
+      "name": "NEFARAM | Budoka Goddess [SE]",
+      "outfits": 1,
+      "plugins": [
+        "Budoka Goddess [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/C5Kevs_Yumiko_Light_Tank_Armor_CBBE.esp-a1efd7.json",
+      "name": "NEFARAM | C5Kevs_Yumiko_Light_Tank_Armor_CBBE",
+      "outfits": 1,
+      "plugins": [
+        "C5Kevs_Yumiko_Light_Tank_Armor_CBBE.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ChampionofAzura.esp-706965.json",
+      "name": "NEFARAM | ChampionofAzura",
+      "outfits": 7,
+      "plugins": [
+        "ChampionofAzura.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ChronomancerArmor.esp-a08c50.json",
+      "name": "NEFARAM | ChronomancerArmor",
+      "outfits": 3,
+      "plugins": [
+        "ChronomancerArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Daedra_Hunter_Complete.esp-5dddc1.json",
+      "name": "NEFARAM | Daedra Hunter Complete",
+      "outfits": 1,
+      "plugins": [
+        "Daedra Hunter Complete.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Dark_Dreams.esp-57da36.json",
+      "name": "NEFARAM | Dark Dreams",
+      "outfits": 2,
+      "plugins": [
+        "Dark Dreams.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Daughters_of_Dimitrescu.esp-7b53fe.json",
+      "name": "NEFARAM | Daughters of Dimitrescu",
+      "outfits": 8,
+      "plugins": [
+        "Daughters of Dimitrescu.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DCR_KingCrusaderMegaPack_SSE.esp-e76be5.json",
+      "name": "NEFARAM | DCR_KingCrusaderMegaPack_SSE",
+      "outfits": 2,
+      "plugins": [
+        "DCR_KingCrusaderMegaPack_SSE.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DracaniaArmor.esp-46f691.json",
+      "name": "NEFARAM | DracaniaArmor",
+      "outfits": 3,
+      "plugins": [
+        "DracaniaArmor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DX_FetishFashion_II.esp-895912.json",
+      "name": "NEFARAM | DX FetishFashion II",
+      "outfits": 12,
+      "plugins": [
+        "DX FetishFashion II.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DX_Fetish_Fashion_Volume_1_SE.esp-7d30e9.json",
+      "name": "NEFARAM | DX Fetish Fashion Volume 1 SE",
+      "outfits": 8,
+      "plugins": [
+        "DX Fetish Fashion Volume 1 SE.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DX_Pornstar_SE.esp-66705b.json",
+      "name": "NEFARAM | DX Pornstar SE",
+      "outfits": 29,
+      "plugins": [
+        "DX Pornstar SE.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/DX_StLouis_SE.esp-355b4d.json",
+      "name": "NEFARAM | DX StLouis SE",
+      "outfits": 1,
+      "plugins": [
+        "DX StLouis SE.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Ebokini.esp-223ca4.json",
+      "name": "NEFARAM | Ebokini",
+      "outfits": 1,
+      "plugins": [
+        "Ebokini.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ElegantMerchantClothes.esp-84453e.json",
+      "name": "NEFARAM | ElegantMerchantClothes",
+      "outfits": 2,
+      "plugins": [
+        "ElegantMerchantClothes.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Elvenia_Armor.esp-73b5de.json",
+      "name": "NEFARAM | Elvenia Armor",
+      "outfits": 2,
+      "plugins": [
+        "Elvenia Armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Elven_Princess.esp-a9756c.json",
+      "name": "NEFARAM | Elven Princess",
+      "outfits": 8,
+      "plugins": [
+        "Elven Princess.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Elven_Sentry_Armor.esp-bdc72a.json",
+      "name": "NEFARAM | Elven Sentry Armor",
+      "outfits": 3,
+      "plugins": [
+        "Elven Sentry Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/EtV_-_Arena_Bikini.esp-bc5578.json",
+      "name": "NEFARAM | EtV - Arena Bikini",
+      "outfits": 1,
+      "plugins": [
+        "EtV - Arena Bikini.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Etv_-_Monokini.esp-f6bc4a.json",
+      "name": "NEFARAM | Etv - Monokini",
+      "outfits": 1,
+      "plugins": [
+        "Etv - Monokini.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/GirlHeavyArmor.esp-e02d2b.json",
+      "name": "NEFARAM | GirlHeavyArmor",
+      "outfits": 9,
+      "plugins": [
+        "GirlHeavyArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Girl_s_Travel_Outfit.esp-890c06.json",
+      "name": "NEFARAM | Girl's Travel Outfit",
+      "outfits": 1,
+      "plugins": [
+        "Girl's Travel Outfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/gui-SucubusSister_Shinano.esp-4b70ef.json",
+      "name": "NEFARAM | gui-SucubusSister Shinano",
+      "outfits": 4,
+      "plugins": [
+        "gui-SucubusSister Shinano.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/H4NK_s_Feral_Bikini_Armor.esp-e0a5ce.json",
+      "name": "NEFARAM | H4NK's Feral Bikini Armor",
+      "outfits": 3,
+      "plugins": [
+        "H4NK's Feral Bikini Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/H4NK_s_Quenched_Leathers_3BA.esp-d39576.json",
+      "name": "NEFARAM | H4NK's Quenched Leathers 3BA",
+      "outfits": 1,
+      "plugins": [
+        "H4NK's Quenched Leathers 3BA.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/HB_archmage.esp-db2ca9.json",
+      "name": "NEFARAM | HB_archmage",
+      "outfits": 2,
+      "plugins": [
+        "HB_archmage.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/hdm_InvictaLingerie.esp-e053e1.json",
+      "name": "NEFARAM | hdm_InvictaLingerie",
+      "outfits": 12,
+      "plugins": [
+        "hdm_InvictaLingerie.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Iron_Rose_Armor.esp-02bf77.json",
+      "name": "NEFARAM | Iron Rose Armor",
+      "outfits": 3,
+      "plugins": [
+        "Iron Rose Armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Jinga_Christmas_2024.esp-40320c.json",
+      "name": "NEFARAM | Jinga Christmas 2024",
+      "outfits": 5,
+      "plugins": [
+        "Jinga Christmas 2024.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Knight_of_The_Village_Set.esp-c41fe0.json",
+      "name": "NEFARAM | Knight of The Village Set",
+      "outfits": 12,
+      "plugins": [
+        "Knight of The Village Set.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/MuElfStahlrimBikiniArmor.esp-61aff5.json",
+      "name": "NEFARAM | MuElfStahlrimBikiniArmor",
+      "outfits": 3,
+      "plugins": [
+        "MuElfStahlrimBikiniArmor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/NightBeforeChristmas.esp-2579f2.json",
+      "name": "NEFARAM | NightBeforeChristmas",
+      "outfits": 14,
+      "plugins": [
+        "NightBeforeChristmas.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Nordic_Wanderer.esp-0c15a0.json",
+      "name": "NEFARAM | Nordic Wanderer",
+      "outfits": 1,
+      "plugins": [
+        "Nordic Wanderer.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ObiDruchiiArmor.esp-033b49.json",
+      "name": "NEFARAM | ObiDruchiiArmor",
+      "outfits": 1,
+      "plugins": [
+        "ObiDruchiiArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_-_Eve_s_Sunfire_Armor.esp-82443d.json",
+      "name": "NEFARAM | Obi - Eve's Sunfire Armor",
+      "outfits": 1,
+      "plugins": [
+        "Obi - Eve's Sunfire Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_LunarClaw_Outfit.esp-e20268.json",
+      "name": "NEFARAM | Obi LunarClaw Outfit",
+      "outfits": 1,
+      "plugins": [
+        "Obi LunarClaw Outfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_s_Cimmerian.esp-382cfe.json",
+      "name": "NEFARAM | Obi's Cimmerian",
+      "outfits": 1,
+      "plugins": [
+        "Obi's Cimmerian.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_s_Gladiator_Armor.esp-606256.json",
+      "name": "NEFARAM | Obi's Gladiator Armor",
+      "outfits": 1,
+      "plugins": [
+        "Obi's Gladiator Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_s_Leather_Outfit.esp-1eabce.json",
+      "name": "NEFARAM | Obi's Leather Outfit",
+      "outfits": 6,
+      "plugins": [
+        "Obi's Leather Outfit.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Obi_s_SkimpyDemonArmor.esp-6448d2.json",
+      "name": "NEFARAM | Obi's SkimpyDemonArmor",
+      "outfits": 1,
+      "plugins": [
+        "Obi's SkimpyDemonArmor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Outlawer_Kardia_Maid.esl-5c8e8d.json",
+      "name": "NEFARAM | Outlawer Kardia Maid",
+      "outfits": 5,
+      "plugins": [
+        "Outlawer Kardia Maid.esl",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ralfetas-deze-armor.esp-31f968.json",
+      "name": "NEFARAM | ralfetas-deze-armor",
+      "outfits": 8,
+      "plugins": [
+        "ralfetas-deze-armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ralfetas-deze-clothing.esp-281088.json",
+      "name": "NEFARAM | ralfetas-deze-clothing",
+      "outfits": 54,
+      "plugins": [
+        "pantiesofskyrim.esp",
+        "ralfetas-deze-clothing.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/ralfetas-helphand.esp-269be1.json",
+      "name": "NEFARAM | ralfetas-helphand",
+      "outfits": 2,
+      "plugins": [
+        "ralfetas-helphand.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/RegaliaOfTheScorned.esp-5e9273.json",
+      "name": "NEFARAM | RegaliaOfTheScorned",
+      "outfits": 2,
+      "plugins": [
+        "RegaliaOfTheScorned.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/RogueOutfit.esp-3c07a8.json",
+      "name": "NEFARAM | RogueOutfit",
+      "outfits": 2,
+      "plugins": [
+        "RogueOutfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/RoverArmor.esp-124bbc.json",
+      "name": "NEFARAM | RoverArmor",
+      "outfits": 3,
+      "plugins": [
+        "RoverArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/RoyalVanguardArmor.esp-1dc89e.json",
+      "name": "NEFARAM | RoyalVanguardArmor",
+      "outfits": 1,
+      "plugins": [
+        "RoyalVanguardArmor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Sir_Rumple_Dark_Elf_Beastmaster.esp-ce3960.json",
+      "name": "NEFARAM | Sir Rumple Dark Elf Beastmaster",
+      "outfits": 3,
+      "plugins": [
+        "Sir Rumple Dark Elf Beastmaster.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/StalhrimBikini.esp-2b81a2.json",
+      "name": "NEFARAM | StalhrimBikini",
+      "outfits": 7,
+      "plugins": [
+        "StalhrimBikini.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/StarGuardian.esp-a5b3d9.json",
+      "name": "NEFARAM | StarGuardian",
+      "outfits": 3,
+      "plugins": [
+        "Skyrim.esm",
+        "StarGuardian.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/StormcloakWarmaidenArmor.esp-1a0ef5.json",
+      "name": "NEFARAM | StormcloakWarmaidenArmor",
+      "outfits": 2,
+      "plugins": [
+        "Skyrim.esm",
+        "StormcloakWarmaidenArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/TAWOBA_guards_addon.esp-da17df.json",
+      "name": "NEFARAM | TAWOBA_guards_addon",
+      "outfits": 14,
+      "plugins": [
+        "TAWOBA_guards_addon.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/TAWOBA_impe.esp-3c23ae.json",
+      "name": "NEFARAM | TAWOBA_impe",
+      "outfits": 19,
+      "plugins": [
+        "TAWOBA_impe.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/TAWOBA_sons.esp-c9a37d.json",
+      "name": "NEFARAM | TAWOBA_sons",
+      "outfits": 8,
+      "plugins": [
+        "TAWOBA_sons.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/The_Amazing_World_of_Bikini_Armors_REMASTERED.esp-f64b66.json",
+      "name": "NEFARAM | The Amazing World of Bikini Armors REMASTERED",
+      "outfits": 87,
+      "plugins": [
+        "Skyrim.esm",
+        "The Amazing World of Bikini Armors REMASTERED.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/The_Incremented_World_of_Bikini_Armor_Fur.esp-21db4d.json",
+      "name": "NEFARAM | The Incremented World of Bikini Armor Fur",
+      "outfits": 3,
+      "plugins": [
+        "The Incremented World of Bikini Armor Fur.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Traveler_s_Romper_Outfit_3BA.esp-522836.json",
+      "name": "NEFARAM | Traveler's Romper Outfit 3BA",
+      "outfits": 3,
+      "plugins": [
+        "Traveler's Romper Outfit 3BA.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/TsunTsun_Armor_Remastered.esp-135930.json",
+      "name": "NEFARAM | TsunTsun Armor Remastered",
+      "outfits": 9,
+      "plugins": [
+        "Skyrim.esm",
+        "TsunTsun Armor Remastered.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Turbo_Sancta_Amoris.esp-84229b.json",
+      "name": "NEFARAM | Turbo Sancta Amoris",
+      "outfits": 3,
+      "plugins": [
+        "Skyrim.esm",
+        "Turbo Sancta Amoris.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Twilight_Princess_Armor.esp-7912bf.json",
+      "name": "NEFARAM | Twilight Princess Armor",
+      "outfits": 4,
+      "plugins": [
+        "Skyrim.esm",
+        "Twilight Princess Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Ultimate_Lingerie_Collection_2.0_SE_.esp-141e39.json",
+      "name": "NEFARAM | Ultimate Lingerie Collection 2.0 [SE]",
+      "outfits": 69,
+      "plugins": [
+        "Skyrim.esm",
+        "Ultimate Lingerie Collection 2.0 [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/Vampire_Clothing_Expansion.esp-128ed0.json",
+      "name": "NEFARAM | Vampire Clothing Expansion",
+      "outfits": 4,
+      "plugins": [
+        "Skyrim.esm",
+        "Vampire Clothing Expansion.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/VindictorArmor.esp-49b161.json",
+      "name": "NEFARAM | VindictorArmor",
+      "outfits": 1,
+      "plugins": [
+        "Skyrim.esm",
+        "VindictorArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/VtawWardrobe5.esp-118250.json",
+      "name": "NEFARAM | VtawWardrobe5",
+      "outfits": 252,
+      "plugins": [
+        "Skyrim.esm",
+        "VtawWardrobe5.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/xxOK-SBCZ_Marian_-Bunny_Fantasy.esp-f4d4fe.json",
+      "name": "NEFARAM | xxOK-SBCZ(Marian)-Bunny Fantasy",
+      "outfits": 2,
+      "plugins": [
+        "Skyrim.esm",
+        "xxOK-SBCZ(Marian)-Bunny Fantasy.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Army_Faylana_Artnip_.esp-31c82e.json",
+      "name": "NEFARAM | [Army]Faylana (Artnip)",
+      "outfits": 4,
+      "plugins": [
+        "[Army]Faylana (Artnip).esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Army_Kurenai_Artnip_.esp-053fa8.json",
+      "name": "NEFARAM | [Army]Kurenai (Artnip)",
+      "outfits": 3,
+      "plugins": [
+        "[Army]Kurenai (Artnip).esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Cosplay_Pack.esp-1c8129.json",
+      "name": "NEFARAM | [Caenarvon] Cosplay Pack",
+      "outfits": 134,
+      "plugins": [
+        "[Caenarvon] Cosplay Pack.esp",
+        "KSWigsSMP.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Cosplay_Pack_Casual.esp-654ff1.json",
+      "name": "NEFARAM | [Caenarvon] Cosplay Pack Casual",
+      "outfits": 69,
+      "plugins": [
+        "[Caenarvon] Cosplay Pack Casual.esp",
+        "[Caenarvon] Cosplay Pack Gala.esp",
+        "[Caenarvon] Cosplay Pack.esp",
+        "pantiesofskyrim.esp",
+        "Skyrim.esm",
+        "Vanilla Chokers and Earrings [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Cosplay_Pack_Gala.esp-776e78.json",
+      "name": "NEFARAM | [Caenarvon] Cosplay Pack Gala",
+      "outfits": 126,
+      "plugins": [
+        "[Caenarvon] Cosplay Pack Gala.esp",
+        "[full_inu] Queen Marika's Dress.esp",
+        "KSWigsSMP.esp",
+        "pantiesofskyrim.esp",
+        "Skyrim.esm",
+        "Vanilla Chokers and Earrings [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Magecore.esp-218106.json",
+      "name": "NEFARAM | [Caenarvon] Magecore",
+      "outfits": 120,
+      "plugins": [
+        "[Caenarvon] Magecore.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Pharaoh_Slave.esp-476463.json",
+      "name": "NEFARAM | [Caenarvon] Pharaoh Slave",
+      "outfits": 2,
+      "plugins": [
+        "[Caenarvon] Pharaoh Slave.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_RAT.esp-51ac19.json",
+      "name": "NEFARAM | [Caenarvon] RAT",
+      "outfits": 2,
+      "plugins": [
+        "[Caenarvon] RAT.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Caenarvon_Thorn_Princess.esp-44d847.json",
+      "name": "NEFARAM | [Caenarvon] Thorn Princess",
+      "outfits": 10,
+      "plugins": [
+        "[Caenarvon] Thorn Princess.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_2B_Wedding_Outfit.esp-7a685c.json",
+      "name": "NEFARAM | [COCO] 2B Wedding Outfit",
+      "outfits": 4,
+      "plugins": [
+        "[COCO] 2B Wedding Outfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Ahri_Uniforms.esp-421081.json",
+      "name": "NEFARAM | [COCO] Ahri Uniforms",
+      "outfits": 5,
+      "plugins": [
+        "[COCO] Ahri Uniforms.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_BattleAngels.esp-088e88.json",
+      "name": "NEFARAM | [COCO]BattleAngels",
+      "outfits": 8,
+      "plugins": [
+        "[COCO]BattleAngels.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Demon_Shade.esp-af2c80.json",
+      "name": "NEFARAM | [COCO] Demon Shade",
+      "outfits": 10,
+      "plugins": [
+        "[COCO] Demon Shade.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Fairy_Queen.esp-b73603.json",
+      "name": "NEFARAM | [COCO] Fairy Queen",
+      "outfits": 8,
+      "plugins": [
+        "[COCO] Fairy Queen.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Goddess_War_v2.esp-0e81e9.json",
+      "name": "NEFARAM | [COCO]Goddess War v2",
+      "outfits": 3,
+      "plugins": [
+        "[COCO]Goddess War v2.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Lace_Lingerie_Pack.esp-0dd287.json",
+      "name": "NEFARAM | [COCO] Lace Lingerie Pack",
+      "outfits": 83,
+      "plugins": [
+        "[COCO] Lace Lingerie Pack.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Mulan.esp-b62aea.json",
+      "name": "NEFARAM | [COCO] Mulan",
+      "outfits": 4,
+      "plugins": [
+        "[COCO] Mulan.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Mysterious_Mage_SE_.esp-53f16f.json",
+      "name": "NEFARAM | [COCO] Mysterious Mage [SE]",
+      "outfits": 5,
+      "plugins": [
+        "[COCO] Mysterious Mage [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Pinup_Cheongsam_SE_.esp-17dd8e.json",
+      "name": "NEFARAM | [COCO] Pinup Cheongsam [SE]",
+      "outfits": 12,
+      "plugins": [
+        "[COCO] Pinup Cheongsam [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_RONIN.esp-521297.json",
+      "name": "NEFARAM | [COCO] RONIN",
+      "outfits": 5,
+      "plugins": [
+        "[COCO] RONIN.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Scarlet_Rose.esp-6facdb.json",
+      "name": "NEFARAM | [COCO] Scarlet Rose",
+      "outfits": 16,
+      "plugins": [
+        "[COCO] Scarlet Rose.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Shadow_Assassin_SE_.esp-798299.json",
+      "name": "NEFARAM | [COCO] Shadow Assassin [SE]",
+      "outfits": 10,
+      "plugins": [
+        "[COCO] Shadow Assassin [SE].esp",
+        "KSWigsSMP.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Snow_Queen.esp-ab97f2.json",
+      "name": "NEFARAM | [COCO] Snow Queen",
+      "outfits": 10,
+      "plugins": [
+        "[COCO] Snow Queen.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Succubus.esp-8b1428.json",
+      "name": "NEFARAM | [COCO] Succubus",
+      "outfits": 6,
+      "plugins": [
+        "[COCO] Succubus.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Twilight_Sorceress.esp-90edab.json",
+      "name": "NEFARAM | [COCO] Twilight Sorceress",
+      "outfits": 3,
+      "plugins": [
+        "[COCO] Twilight Sorceress.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_COCO_Witchiness_SE_.esp-aa100c.json",
+      "name": "NEFARAM | [COCO] Witchiness [SE]",
+      "outfits": 6,
+      "plugins": [
+        "[COCO] Witchiness [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Daymarr_Shadow_Knight.esp-8b49d4.json",
+      "name": "NEFARAM | [Daymarr] Shadow Knight",
+      "outfits": 14,
+      "plugins": [
+        "[Daymarr] Shadow Knight.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Daymarr_Yokuda.esp-ad5731.json",
+      "name": "NEFARAM | [Daymarr] Yokuda",
+      "outfits": 4,
+      "plugins": [
+        "[Daymarr] Yokuda.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_ELLE_Attractive_Underwear_Collection.esp-d1637b.json",
+      "name": "NEFARAM | [ELLE] Attractive Underwear Collection",
+      "outfits": 117,
+      "plugins": [
+        "[ELLE] Attractive Underwear Collection.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_ELLE_Dark_Assassin.esp-d5faa6.json",
+      "name": "NEFARAM | [ELLE] Dark Assassin",
+      "outfits": 7,
+      "plugins": [
+        "[ELLE] Dark Assassin.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_ELLE_October_Seer.esp-2d8f5f.json",
+      "name": "NEFARAM | [ELLE] October Seer",
+      "outfits": 6,
+      "plugins": [
+        "[ELLE] October Seer.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_ELLE_Sena.esp-bd8e3c.json",
+      "name": "NEFARAM | [ELLE] Sena",
+      "outfits": 5,
+      "plugins": [
+        "[ELLE] Sena.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_ELLE_Wayfarer_Navi.esp-69f600.json",
+      "name": "NEFARAM | [ELLE] Wayfarer Navi",
+      "outfits": 1,
+      "plugins": [
+        "[ELLE] Wayfarer Navi.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Enovilum_Vampire_Temptress_Armor.esp-db8e29.json",
+      "name": "NEFARAM | [Enovilum] Vampire Temptress Armor",
+      "outfits": 1,
+      "plugins": [
+        "[Enovilum] Vampire Temptress Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_FB_Bishop_Armor.esp-535d64.json",
+      "name": "NEFARAM | [FB] Bishop Armor",
+      "outfits": 4,
+      "plugins": [
+        "[FB] Bishop Armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_FB_Dread_Sovereign_Armor.esp-f0c29c.json",
+      "name": "NEFARAM | [FB] Dread Sovereign Armor",
+      "outfits": 1,
+      "plugins": [
+        "[FB] Dread Sovereign Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_full_inu_Queen_Marika_s_Dress.esp-1ef2c1.json",
+      "name": "NEFARAM | [full_inu] Queen Marika's Dress",
+      "outfits": 2,
+      "plugins": [
+        "[full_inu] Queen Marika's Dress.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_J3_Elegant_Explorer.esp-992784.json",
+      "name": "NEFARAM | [J3] Elegant Explorer",
+      "outfits": 2,
+      "plugins": [
+        "[J3] Elegant Explorer.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Melodic_Bikini_Armor.esp-8023a2.json",
+      "name": "NEFARAM | [Melodic] Bikini Armor",
+      "outfits": 1,
+      "plugins": [
+        "[Melodic] Bikini Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_NINI_Neamhain.esp-e1ec69.json",
+      "name": "NEFARAM | [NINI] Neamhain",
+      "outfits": 2,
+      "plugins": [
+        "[NINI] Neamhain.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Odd_Daemon_Girl_Outfit.esp-401f22.json",
+      "name": "NEFARAM | [Odd] Daemon Girl Outfit",
+      "outfits": 5,
+      "plugins": [
+        "[Odd] Daemon Girl Outfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Odd_Demon_Seducer.esp-02003e.json",
+      "name": "NEFARAM | [Odd] Demon Seducer",
+      "outfits": 4,
+      "plugins": [
+        "[Odd] Demon Seducer.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Odd_MilkMaid.esp-f3665d.json",
+      "name": "NEFARAM | [Odd] MilkMaid",
+      "outfits": 6,
+      "plugins": [
+        "[Odd] MilkMaid.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Odd_Tifa_Lockhart_Remake_Outfit.esp-b491ad.json",
+      "name": "NEFARAM | [Odd] Tifa Lockhart Remake Outfit",
+      "outfits": 3,
+      "plugins": [
+        "[Odd] Tifa Lockhart Remake Outfit.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Predator_Arena_Bikini_Armor.esp-8f2c66.json",
+      "name": "NEFARAM | [Predator] Arena Bikini Armor",
+      "outfits": 1,
+      "plugins": [
+        "[Predator] Arena Bikini Armor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Pumpkin_-TEWOBA-TheExpandedWorldofBikiniArmor.esp-5732ad.json",
+      "name": "NEFARAM | (Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor",
+      "outfits": 14,
+      "plugins": [
+        "(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_QH_XueLing.esp-686a57.json",
+      "name": "NEFARAM | [QH]XueLing",
+      "outfits": 6,
+      "plugins": [
+        "[QH]XueLing.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rayzar_Absolvo_Armor.esp-5a3240.json",
+      "name": "NEFARAM | [Rayzar] Absolvo Armor",
+      "outfits": 1,
+      "plugins": [
+        "[Rayzar] Absolvo Armor.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rayzar_Dark_Elf_Beastmaster.esp-6eb6d3.json",
+      "name": "NEFARAM | [Rayzar] Dark Elf Beastmaster",
+      "outfits": 6,
+      "plugins": [
+        "[Rayzar] Dark Elf Beastmaster.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rektas_Dark_Nun_SE_.esp-eb3ed3.json",
+      "name": "NEFARAM | [Rektas] Dark Nun [SE]",
+      "outfits": 5,
+      "plugins": [
+        "[Rektas] Dark Nun [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rektas_First_Priest_SE_.esp-94918d.json",
+      "name": "NEFARAM | [Rektas] First Priest [SE]",
+      "outfits": 6,
+      "plugins": [
+        "[Rektas] First Priest [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rektas_Nord_Queen_SE_.esp-6d15c1.json",
+      "name": "NEFARAM | [Rektas] Nord Queen [SE]",
+      "outfits": 2,
+      "plugins": [
+        "[Rektas] Nord Queen [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rektas_Sanguine_SE_.esp-e4a429.json",
+      "name": "NEFARAM | [Rektas] Sanguine [SE]",
+      "outfits": 6,
+      "plugins": [
+        "[Rektas] Sanguine [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Rektas_Temptress_SE_.esp-974580.json",
+      "name": "NEFARAM | [Rektas] Temptress [SE]",
+      "outfits": 8,
+      "plugins": [
+        "[Rektas] Temptress [SE].esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_RektBird_1001_Nights_SE_.esp-341aa6.json",
+      "name": "NEFARAM | [RektBird] 1001 Nights [SE]",
+      "outfits": 4,
+      "plugins": [
+        "[RektBird] 1001 Nights [SE].esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_RyanReos_High_Priestess.esp-bba0b4.json",
+      "name": "NEFARAM | [RyanReos] High Priestess",
+      "outfits": 3,
+      "plugins": [
+        "[RyanReos] High Priestess.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Ryan_Reos_Dark_Elf_Blader.esp-2709f5.json",
+      "name": "NEFARAM | [Ryan Reos] Dark Elf Blader",
+      "outfits": 8,
+      "plugins": [
+        "[Ryan Reos] Dark Elf Blader.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_SmolSaltLemon_Wine_Duchess.esp-bdaa94.json",
+      "name": "NEFARAM | (SmolSaltLemon) Wine Duchess",
+      "outfits": 2,
+      "plugins": [
+        "(SmolSaltLemon) Wine Duchess.esp"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_TheMilkDrinker_YoRHa_2B_Attire.esp-f72a1f.json",
+      "name": "NEFARAM | [TheMilkDrinker] YoRHa 2B Attire",
+      "outfits": 8,
+      "plugins": [
+        "[TheMilkDrinker] YoRHa 2B Attire.esp",
+        "Skyrim.esm"
+      ]
+    },
+    {
+      "file": "SKSE/Plugins/OutfitDist/WorkshopOutfits/NEFARAM/_Tinesh_Sun_Dancer.esp-6f356c.json",
+      "name": "NEFARAM | [Tinesh] Sun Dancer",
+      "outfits": 2,
+      "plugins": [
+        "[Tinesh] Sun Dancer.esp",
+        "Skyrim.esm"
+      ]
+    }
+  ],
+  "rulesAndExclusionFormPlugins": [
+    "AX ValSerano.esp",
+    "BaboInteractiveDia.esp",
+    "BSAssets.esm",
+    "Fertility Mode 3 Fixes and Updates.esp",
+    "Fertility Mode.esm",
+    "Glenmoril.esm",
+    "GORE.esp",
+    "SexLab.esm",
+    "Skyrim.esm",
+    "Unslaad.esm",
+    "Vigilant.esm",
+    "ZaZAnimationPack.esm"
+  ],
+  "preserveItemPlugins": [
+    "SexLab.esm",
+    "SexLabAroused.esm",
+    "ZaZAnimationPack.esm",
+    "Devious Devices - Assets.esm",
+    "Devious Devices - Integration.esm",
+    "Devious Devices - Expansion.esm",
+    "Devious Devices - Contraptions.esm",
+    "KLBZazFixerSEClean.esl",
+    "SexLab_DibellaCult.esp",
+    "SexLab_DibellaCult_Sisters.esp",
+    "PAH_HomeSweetHome.esp",
+    "PAH_HomeSweetAdditions.esp",
+    "PAH_AndYouGetASlave.esp",
+    "MilkModNEW ZaZ.esp",
+    "Misty_Sexlab_Addon.esp",
+    "deirdre_sexlab.esp",
+    "BPUFXelzazFollower.esp",
+    "BPUFXelzazFollowerAE.esp",
+    "BPUFXelzazFollowerWyrmstooth.esp",
+    "BPUFXelzazFollowerSirenroot.esp",
+    "Gourmet - BPUFXelzaz.esp",
+    "Apothecary - BPUFXelzaz.esp",
+    "citizens_sexlab_patch.esp",
+    "submissivelola_est.esp",
+    "DeviousFollowers.esp",
+    "Devious Lore.esp",
+    "Devious Devices - NG - Armbinder replacer.esp",
+    "Devious Devices - NG - Piercing replacer.esp",
+    "Devious Devices - NG - Catsuit replacer.esp",
+    "SexLabHorribleHarassment.esp",
+    "SexLab_Solutions.esp",
+    "SexLab Confabulation.esp",
+    "SexLab-AmorousAdventures.esp",
+    "SexLab Confabulation - Solutions Patch.esp",
+    "SGT - Xelzaz Bard Addon.esp",
+    "Deviously Vanilla.esp",
+    "SexLab Inflation Framework.esp",
+    "DwarvenDeviousCuirass.esp",
+    "Devious Chastity Piercing.esp",
+    "Devious Curses.esp",
+    "FDE Aela Xelzaz.esp",
+    "Lux Orbis - Xelzaz patch.esp",
+    "_NEFARAM_PEGI16_DeviousFollower.esp",
+    "_NEFARAM_PEGI18_DeviousVanilla.esp",
+    "UnforgivingDevices.esp",
+    "UnforgivingDevices - LBS Patch.esp",
+    "UnforgivingDevices - DD Patch.esp",
+    "UnforgivingDevices - Security Overhaul Patch.esp",
+    "UnforgivingDevices - Chastity Piercing Patch.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose0.esp",
+    "Submissive Lola The Resubmission 2.1.6 Voice Lines loose1.esp",
+    "SkyrimNet_SexLab.esp",
+    "SkyrimNet_SexLab_Handler_UDNG.esp"
+  ]
+}

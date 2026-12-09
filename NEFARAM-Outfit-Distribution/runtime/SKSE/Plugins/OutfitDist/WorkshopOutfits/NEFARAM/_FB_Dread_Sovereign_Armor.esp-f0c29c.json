@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | [FB] Dread Sovereign Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_00bc7adbbf04aaa63f26",
+      "name": "Dread Sovereign Bodysuit",
+      "items": [
+        {
+          "reference": "0x000E9E~[FB] Dread Sovereign Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9A~[FB] Dread Sovereign Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EA3~[FB] Dread Sovereign Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9C~[FB] Dread Sovereign Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

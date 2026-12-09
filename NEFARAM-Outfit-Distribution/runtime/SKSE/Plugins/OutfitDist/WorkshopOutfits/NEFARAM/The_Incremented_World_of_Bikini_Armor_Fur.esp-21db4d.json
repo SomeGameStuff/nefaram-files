@@ -1,0 +1,90 @@
+{
+  "packName": "NEFARAM | The Incremented World of Bikini Armor Fur",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f53870bdb2b229a18e67",
+      "name": "Fur Top III [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083F~The Incremented World of Bikini Armor Fur.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~The Incremented World of Bikini Armor Fur.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~The Incremented World of Bikini Armor Fur.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000833~The Incremented World of Bikini Armor Fur.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fe1ad66f454d384cd5dc",
+      "name": "Fur Top II [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083E~The Incremented World of Bikini Armor Fur.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000824~The Incremented World of Bikini Armor Fur.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082A~The Incremented World of Bikini Armor Fur.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~The Incremented World of Bikini Armor Fur.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ddc3f705ecf3231a582b",
+      "name": "Fur Top I [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083D~The Incremented World of Bikini Armor Fur.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000823~The Incremented World of Bikini Armor Fur.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~The Incremented World of Bikini Armor Fur.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

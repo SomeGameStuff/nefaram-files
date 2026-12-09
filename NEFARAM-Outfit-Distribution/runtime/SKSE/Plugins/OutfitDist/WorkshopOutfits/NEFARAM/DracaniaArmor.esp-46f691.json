@@ -1,0 +1,96 @@
+{
+  "packName": "NEFARAM | DracaniaArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_3c1334644833bd6aeea6",
+      "name": "Silver Dracania Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008EA~DracaniaArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~DracaniaArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E1~DracaniaArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1098a0c2daee9643d198",
+      "name": "Golden Dracania Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000912~DracaniaArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000917~DracaniaArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000914~DracaniaArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d997e9e28d5c0a1513d8",
+      "name": "Ebony Dracania Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000913~DracaniaArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000920~DracaniaArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00091D~DracaniaArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

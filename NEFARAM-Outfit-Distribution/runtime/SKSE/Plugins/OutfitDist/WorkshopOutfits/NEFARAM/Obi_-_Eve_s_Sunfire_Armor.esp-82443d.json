@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Obi - Eve's Sunfire Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_77e4d0401699b55fb125",
+      "name": "  Eve's Sunfire Armor Top",
+      "items": [
+        {
+          "reference": "0x000D63~Obi - Eve's Sunfire Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D70~Obi - Eve's Sunfire Armor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D69~Obi - Eve's Sunfire Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D65~Obi - Eve's Sunfire Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

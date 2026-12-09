@@ -1,0 +1,114 @@
+{
+  "packName": "NEFARAM | [Rayzar] Dark Elf Beastmaster",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_3f909c547ce8c4c4b3a5",
+      "name": "Dark Elf Beastmaster - Top (Original) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000805~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96c79a49f7ac28db2f2c",
+      "name": "Dark Elf Beastmaster - Top (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000813~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5c63d3ea536874b7a6ae",
+      "name": "Dark Elf Beastmaster - Top (Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000833~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cd1c25760696834790f0",
+      "name": "Dark Elf Beastmaster - Top (Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000837~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_72687c9b8e46975d6180",
+      "name": "Dark Elf Beastmaster - Top (Green) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083B~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5493589481cbcca15322",
+      "name": "Dark Elf Beastmaster - Top (Purple) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083F~[Rayzar] Dark Elf Beastmaster.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

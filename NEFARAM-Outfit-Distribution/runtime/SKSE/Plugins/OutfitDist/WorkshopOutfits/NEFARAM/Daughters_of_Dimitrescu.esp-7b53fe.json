@@ -1,0 +1,174 @@
+{
+  "packName": "NEFARAM | Daughters of Dimitrescu",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f21b54e562df4098a515",
+      "name": "[OddX] Daughters of Dimitrescu Top Alt [pairing review]",
+      "items": [
+        {
+          "reference": "0x000804~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bc858b29c2c8166dceab",
+      "name": "[OddX] Daughters of Dimitrescu Black Top",
+      "items": [
+        {
+          "reference": "0x000835~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Daughters of Dimitrescu.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082F~Daughters of Dimitrescu.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082E~Daughters of Dimitrescu.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1cd4a001ff4363a9fe0",
+      "name": "[OddX] Daughters of Dimitrescu Black Top Alt [pairing review]",
+      "items": [
+        {
+          "reference": "0x000836~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fecca146b4ab11580a91",
+      "name": "[OddX] Daughters of Dimitrescu Top Hoodless [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086B~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_842df8a2e047afec4c63",
+      "name": "[OddX] Daughters of Dimitrescu Black Top Hoodless [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086C~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ba294fa47a3fbb0c0bb6",
+      "name": "[OddX] Daughters of Dimitrescu Top Alt Hoodless [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086D~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7577341b2169fb87f918",
+      "name": "[OddX] Daughters of Dimitrescu Black Top Alt Hoodless [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086E~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_646fe7068a5a2a3acd17",
+      "name": "[OddX] Daughters of Dimitrescu Top",
+      "items": [
+        {
+          "reference": "0x000D69~Daughters of Dimitrescu.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Daughters of Dimitrescu.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082F~Daughters of Dimitrescu.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082E~Daughters of Dimitrescu.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

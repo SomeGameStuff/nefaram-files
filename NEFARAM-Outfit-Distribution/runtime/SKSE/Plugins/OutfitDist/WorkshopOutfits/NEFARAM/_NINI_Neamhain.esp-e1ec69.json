@@ -1,0 +1,54 @@
+{
+  "packName": "NEFARAM | [NINI] Neamhain",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_09728958df0947eaae16",
+      "name": "Neamhain Outfit",
+      "items": [
+        {
+          "reference": "0x000808~[NINI] Neamhain.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~[NINI] Neamhain.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~[NINI] Neamhain.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~[NINI] Neamhain.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9ea9bdeb007cf6196f5c",
+      "name": "Neamhain Outfit Slutty [pairing review]",
+      "items": [
+        {
+          "reference": "0x000809~[NINI] Neamhain.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

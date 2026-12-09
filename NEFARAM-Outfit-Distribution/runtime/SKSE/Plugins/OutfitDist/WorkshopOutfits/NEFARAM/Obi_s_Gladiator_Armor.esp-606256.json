@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Obi's Gladiator Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_01b6f4a751d427648e44",
+      "name": "Gladiator Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D68~Obi's Gladiator Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Obi's Gladiator Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D69~Obi's Gladiator Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6A~Obi's Gladiator Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | Dark Dreams",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_2b4a741604bcc6f8ae5a",
+      "name": "Dark Dreams Full",
+      "items": [
+        {
+          "reference": "0x000D6E~Dark Dreams.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6F~Dark Dreams.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D77~Dark Dreams.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D78~Dark Dreams.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D73~Dark Dreams.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_410c75809591d1ddcf69",
+      "name": "Dark Dreams Bra",
+      "items": [
+        {
+          "reference": "0x000D6D~Dark Dreams.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D6F~Dark Dreams.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D77~Dark Dreams.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D78~Dark Dreams.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D73~Dark Dreams.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

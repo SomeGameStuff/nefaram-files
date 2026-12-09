@@ -1,0 +1,54 @@
+{
+  "packName": "NEFARAM | DCR_KingCrusaderMegaPack_SSE",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_cacbf3e4e192072b4161",
+      "name": "Male Crusader Light Robes [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008BC~DCR_KingCrusaderMegaPack_SSE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AE~DCR_KingCrusaderMegaPack_SSE.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6dce24cb84d2aa266742",
+      "name": "Male Crusader Heavy Robes [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008BB~DCR_KingCrusaderMegaPack_SSE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000882~DCR_KingCrusaderMegaPack_SSE.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

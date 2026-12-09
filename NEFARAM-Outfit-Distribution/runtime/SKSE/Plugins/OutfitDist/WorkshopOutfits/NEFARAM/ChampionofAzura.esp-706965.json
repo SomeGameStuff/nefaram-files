@@ -1,0 +1,156 @@
+{
+  "packName": "NEFARAM | ChampionofAzura",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_cf065f1ba078bc92df27",
+      "name": "Champion of Azura Dress [pairing review]",
+      "items": [
+        {
+          "reference": "0x000802~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000803~ChampionofAzura.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_896232e541f13a255ca3",
+      "name": "Champion of Azura MonoKini [pairing review]",
+      "items": [
+        {
+          "reference": "0x000816~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bde8389def45f2710ea9",
+      "name": "Champion of Azura Red MonoKini [pairing review]",
+      "items": [
+        {
+          "reference": "0x000819~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5a4bb16a725847a5901e",
+      "name": "Champion of Azura Red Dress [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081E~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~ChampionofAzura.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7022b35e28bea470af37",
+      "name": "Champion of Azura Black Dress [pairing review]",
+      "items": [
+        {
+          "reference": "0x000821~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~ChampionofAzura.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5afcb8bf4e693048b931",
+      "name": "Champion of Azura Black MonoKini [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082F~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_03f86555e6b4084c9f5e",
+      "name": "Champion of Azura Dress [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D69~ChampionofAzura.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~ChampionofAzura.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

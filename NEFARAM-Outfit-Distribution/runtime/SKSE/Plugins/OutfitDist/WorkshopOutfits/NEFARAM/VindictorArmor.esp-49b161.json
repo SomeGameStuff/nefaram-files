@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | VindictorArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ecdc5badd4b24c2f5dc8",
+      "name": "Vindicator Leotard [pairing review]",
+      "items": [
+        {
+          "reference": "0x000861~VindictorArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

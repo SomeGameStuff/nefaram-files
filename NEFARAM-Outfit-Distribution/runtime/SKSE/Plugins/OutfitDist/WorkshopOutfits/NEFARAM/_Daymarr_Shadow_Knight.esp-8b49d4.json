@@ -1,0 +1,582 @@
+{
+  "packName": "NEFARAM | [Daymarr] Shadow Knight",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_afed9d1f9dc64c19d8c8",
+      "name": "[Daymarr] Shadow Knight Top",
+      "items": [
+        {
+          "reference": "0x000800~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081F~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000819~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000821~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1a85cc742089e2afdaf",
+      "name": "[Daymarr] Shadow Knight Top (Blue)",
+      "items": [
+        {
+          "reference": "0x0008B8~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E7~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008ED~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BE~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D6~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E1~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96162fd292ea745db8b3",
+      "name": "[Daymarr] Shadow Knight Top (Cosmic)",
+      "items": [
+        {
+          "reference": "0x0008B9~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EE~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BF~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D5~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E2~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~[Daymarr] Shadow Knight.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_239cd97d53bf549f9bf4",
+      "name": "[Daymarr] Shadow Knight Top (Green)",
+      "items": [
+        {
+          "reference": "0x0008BA~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E9~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EF~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C0~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E3~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_062b5bee329d7dfabdd8",
+      "name": "[Daymarr] Shadow Knight Top (Purple)",
+      "items": [
+        {
+          "reference": "0x0008BB~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EA~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F0~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C1~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D8~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E4~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7f5ab94663baf5d2522c",
+      "name": "[Daymarr] Shadow Knight Top (Red)",
+      "items": [
+        {
+          "reference": "0x0008BC~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EB~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F1~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C2~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D9~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E5~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_44be33db5b738aadcc9f",
+      "name": "[Daymarr] Shadow Knight Top (White)",
+      "items": [
+        {
+          "reference": "0x0008BD~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EC~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F2~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008DA~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E6~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_403edb473b0319b11320",
+      "name": "[Daymarr] Shadow Knight Top Alt [pairing review]",
+      "items": [
+        {
+          "reference": "0x000927~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000935~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000920~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_abf18b6c60040c2e5097",
+      "name": "[Daymarr] Shadow Knight Top Alt (Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000928~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000936~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000921~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf04c306dc5bc865ce57",
+      "name": "[Daymarr] Shadow Knight Top Alt (Cosmic)",
+      "items": [
+        {
+          "reference": "0x000929~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008EE~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BF~[Daymarr] Shadow Knight.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D5~[Daymarr] Shadow Knight.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E2~[Daymarr] Shadow Knight.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[Daymarr] Shadow Knight.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~[Daymarr] Shadow Knight.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5882e24807f059fd6bd2",
+      "name": "[Daymarr] Shadow Knight Top Alt (Green) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00092A~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000938~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000923~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_73d25ae71dbe1a7dc827",
+      "name": "[Daymarr] Shadow Knight Top Alt (Purple) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00092B~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000939~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c5053162d38676ce0647",
+      "name": "[Daymarr] Shadow Knight Top Alt (Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00092C~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00093A~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000925~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ddb38e758acbc574b419",
+      "name": "[Daymarr] Shadow Knight Top Alt (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00092D~[Daymarr] Shadow Knight.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00093B~[Daymarr] Shadow Knight.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000926~[Daymarr] Shadow Knight.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

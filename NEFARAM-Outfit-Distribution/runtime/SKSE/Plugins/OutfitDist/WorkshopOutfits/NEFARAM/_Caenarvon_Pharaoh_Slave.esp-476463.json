@@ -1,0 +1,66 @@
+{
+  "packName": "NEFARAM | [Caenarvon] Pharaoh Slave",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_c2f77012a5f8f98cd1b7",
+      "name": "Pharaoh's Slave Bra",
+      "items": [
+        {
+          "reference": "0x000803~[Caenarvon] Pharaoh Slave.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~[Caenarvon] Pharaoh Slave.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[Caenarvon] Pharaoh Slave.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8584e72c328040e6215b",
+      "name": "Pharaoh's General Bra",
+      "items": [
+        {
+          "reference": "0x00086A~[Caenarvon] Pharaoh Slave.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000873~[Caenarvon] Pharaoh Slave.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086F~[Caenarvon] Pharaoh Slave.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

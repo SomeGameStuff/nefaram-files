@@ -1,0 +1,246 @@
+{
+  "packName": "NEFARAM | [Rektas] Temptress [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_0cd77c5d00bcac52a466",
+      "name": "Temptress - Bodysuit 01",
+      "items": [
+        {
+          "reference": "0x000803~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000822~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000824~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000826~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_98d7f67114a010a6ed52",
+      "name": "Temptress - Top 01",
+      "items": [
+        {
+          "reference": "0x000820~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000822~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000824~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000826~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a1b14e828f82a8f9e4c8",
+      "name": "Temptress - Bodysuit 02",
+      "items": [
+        {
+          "reference": "0x00082E~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b1398622af0a3b744965",
+      "name": "Temptress - Top 02",
+      "items": [
+        {
+          "reference": "0x000832~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000830~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9c60b05c69a6615d9812",
+      "name": "Temptress - Bodysuit 03",
+      "items": [
+        {
+          "reference": "0x000840~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000847~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0a8620ef1908f6f57a63",
+      "name": "Temptress - Bodysuit 04",
+      "items": [
+        {
+          "reference": "0x000843~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084A~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6c9ff2cecd534a786a46",
+      "name": "Temptress - Top 03",
+      "items": [
+        {
+          "reference": "0x000857~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000847~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_86e39cfc870c748599d5",
+      "name": "Temptress - Top 04",
+      "items": [
+        {
+          "reference": "0x000858~[Rektas] Temptress [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~[Rektas] Temptress [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084A~[Rektas] Temptress [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[Rektas] Temptress [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

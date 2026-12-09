@@ -1,0 +1,156 @@
+{
+  "packName": "NEFARAM | [COCO] Mulan",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_5818260b30a95455c283",
+      "name": "[COCO] Mulan Dress 01 [SMP]",
+      "items": [
+        {
+          "reference": "0x00086B~[COCO] Mulan.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~[COCO] Mulan.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~[COCO] Mulan.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~[COCO] Mulan.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~[COCO] Mulan.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~[COCO] Mulan.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_429e20ebe7f682893084",
+      "name": "[COCO] Mulan Dress 03 [SMP]",
+      "items": [
+        {
+          "reference": "0x000879~[COCO] Mulan.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000877~[COCO] Mulan.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000883~[COCO] Mulan.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000885~[COCO] Mulan.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[COCO] Mulan.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf79d0e21df0bf92a495",
+      "name": "[COCO] Mulan Dress 04 [SMP] [pairing review]",
+      "items": [
+        {
+          "reference": "0x000889~[COCO] Mulan.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000887~[COCO] Mulan.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088B~[COCO] Mulan.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c45da952295b5bd0ff69",
+      "name": "[COCO] Mulan Dress 02 [SMP]",
+      "items": [
+        {
+          "reference": "0x00089D~[COCO] Mulan.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089B~[COCO] Mulan.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000895~[COCO] Mulan.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000898~[COCO] Mulan.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089F~[COCO] Mulan.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000899~[COCO] Mulan.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

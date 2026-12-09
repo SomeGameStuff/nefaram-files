@@ -1,0 +1,84 @@
+{
+  "packName": "NEFARAM | [Daymarr] Yokuda",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_017252bc022a5b6af522",
+      "name": "[Daymarr] Yokuda Top I [pairing review]",
+      "items": [
+        {
+          "reference": "0x000800~[Daymarr] Yokuda.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BD9~[Daymarr] Yokuda.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fcdd66042555893ab52b",
+      "name": "[Daymarr] Yokuda Top II [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BE4~[Daymarr] Yokuda.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cca29210d59bcc843076",
+      "name": "[Daymarr] Yokuda Top III [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BE5~[Daymarr] Yokuda.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e32f91933a71c885fdc4",
+      "name": "[Daymarr] Yokuda Top IV [pairing review]",
+      "items": [
+        {
+          "reference": "0x000BE6~[Daymarr] Yokuda.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

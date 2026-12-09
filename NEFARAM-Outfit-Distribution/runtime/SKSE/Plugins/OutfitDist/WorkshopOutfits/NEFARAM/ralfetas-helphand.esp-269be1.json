@@ -1,0 +1,42 @@
+{
+  "packName": "NEFARAM | ralfetas-helphand",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_27ea7e93e7bfedf9b221",
+      "name": "{Light:Body} Helping Hand [pairing review]",
+      "items": [
+        {
+          "reference": "0x000800~ralfetas-helphand.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9a93954a841452ee6b92",
+      "name": "{Heavy:Body} Helping Hand [pairing review]",
+      "items": [
+        {
+          "reference": "0x000802~ralfetas-helphand.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

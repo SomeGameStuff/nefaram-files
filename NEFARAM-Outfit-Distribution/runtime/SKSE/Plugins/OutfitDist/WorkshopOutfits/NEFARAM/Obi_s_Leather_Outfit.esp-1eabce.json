@@ -1,0 +1,126 @@
+{
+  "packName": "NEFARAM | Obi's Leather Outfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_53389029b35fdfb5b344",
+      "name": "Obi's LO Bra [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D65~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D7B~Obi's Leather Outfit.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cbad01c7d1c55e3c23c8",
+      "name": "Obi's LO Bra & Jacket [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D69~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3fc53e4adac0c6c39f30",
+      "name": "Obi's LO Jacket [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6B~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_519953c6fe78f03fe211",
+      "name": "Obi's LO Bra & Jacket [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D89~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f3ebae66886c676ac6ec",
+      "name": "Obi's LO Bra [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D8A~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D86~Obi's Leather Outfit.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_78197f4e2d32b24205c0",
+      "name": "Obi's LO Jacket [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D8B~Obi's Leather Outfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

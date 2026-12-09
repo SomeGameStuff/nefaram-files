@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | [Predator] Arena Bikini Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_9a5178da459624b658bc",
+      "name": "Arena Bikini Armor Black Top",
+      "items": [
+        {
+          "reference": "0x000D63~[Predator] Arena Bikini Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~[Predator] Arena Bikini Armor.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~[Predator] Arena Bikini Armor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~[Predator] Arena Bikini Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

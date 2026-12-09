@@ -1,0 +1,2910 @@
+{
+  "packName": "NEFARAM | [Caenarvon] Cosplay Pack",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_41f6fa7cef425eaac2c0",
+      "name": "Cosplay Cheerleader Bra - Pink (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000803~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_de90a1b1d941720652af",
+      "name": "Cosplay Cheerleader Bra - Golden [pairing review]",
+      "items": [
+        {
+          "reference": "0x000804~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3a3633709f85d12df27c",
+      "name": "Cosplay Cheerleader Bra - Golden (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000805~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fe6bb7789316c929983a",
+      "name": "Cosplay Cheerleader Top - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000806~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bdc5dbe65ef4a286a9a2",
+      "name": "Cosplay Cheerleader Top - Pink (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000807~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f85ebfe23be632c7654c",
+      "name": "Cosplay Cheerleader Top - Golden [pairing review]",
+      "items": [
+        {
+          "reference": "0x000808~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9dc7bd895ea5a5917b4f",
+      "name": "Cosplay Cheerleader Top - Golden (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000809~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6f44de29df3a23217d41",
+      "name": "Cosplay Volleyball Shirt - Kansai",
+      "items": [
+        {
+          "reference": "0x00082F~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1eda9276f9f45b1a2f5c",
+      "name": "Cosplay Volleyball Shirt - Kansai (Lewd)",
+      "items": [
+        {
+          "reference": "0x000830~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e6eb22a0d8a30e2f3087",
+      "name": "Cosplay Bunny Leotard - Peekaboo (Lewd)",
+      "items": [
+        {
+          "reference": "0x00084C~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dff7a3ee4464b411d793",
+      "name": "Cosplay Bunny Leotard - Queen of Heart (Lewd)",
+      "items": [
+        {
+          "reference": "0x000874~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_00f663a25b9e67a3b81d",
+      "name": "Cosplay Bunny Leotard - Velvet (Lewd)",
+      "items": [
+        {
+          "reference": "0x000876~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000878~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1c31919655193dfb9a20",
+      "name": "Cosplay Sailor Blouse Winter - Kanto",
+      "items": [
+        {
+          "reference": "0x000897~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b83c1f08adaea0af7b23",
+      "name": "Cosplay Sailor Blouse Winter - Kanto (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008A4~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_927a1e533042f91dadef",
+      "name": "Cosplay Sailor Blouse Summer - Kanto (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008A5~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c86cadd744ba36f47bba",
+      "name": "Cosplay Sailor Blouse Winter - Kansai",
+      "items": [
+        {
+          "reference": "0x0008C2~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3df721c9607008f8b00d",
+      "name": "Cosplay Sailor Blouse Summer - Kansai",
+      "items": [
+        {
+          "reference": "0x0008C8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0792d7a4b4d9fcdaf1ac",
+      "name": "Cosplay Sailor Blouse Winter - Kansai (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008D0~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ee0bc4ca41bf07352939",
+      "name": "Cosplay Sailor Blouse Summer - Kansai (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008D1~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ea46e2bf905a5ec4b0c1",
+      "name": "Cosplay Sailor Blouse Winter - Nagoya",
+      "items": [
+        {
+          "reference": "0x0008D2~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_60261be26cfdac7c150c",
+      "name": "Cosplay Sailor Blouse Summer - Nagoya",
+      "items": [
+        {
+          "reference": "0x0008D5~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d9a16de85a5936721075",
+      "name": "Cosplay Sailor Blouse Winter - Nagoya (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008D7~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cc632afb5477a59dfea6",
+      "name": "Cosplay Sailor Blouse Summer - Nagoya (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008D8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d9895c21c13c62f4061d",
+      "name": "Cosplay Sailor Blouse Winter - Kanto Blue Scarf",
+      "items": [
+        {
+          "reference": "0x0008E7~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6a3ad147e06789e578ce",
+      "name": "Cosplay Sailor Blouse Summer - Kanto Blue Scarf",
+      "items": [
+        {
+          "reference": "0x0008E8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cdc79051f0de8d0b8ca7",
+      "name": "Cosplay Sailor Blouse Winter - Kanto Blue Scarf (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b120b06c17a5005362ba",
+      "name": "Cosplay Sailor Blouse Summer - Kanto Blue Scarf (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008EA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5704400ab593aa62d6af",
+      "name": "Cosplay Sailor Blouse Winter - Nagoya Red Scarf",
+      "items": [
+        {
+          "reference": "0x0008F8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a68198e9851c6d6db268",
+      "name": "Cosplay Sailor Blouse Summer - Nagoya Red Scarf",
+      "items": [
+        {
+          "reference": "0x0008F9~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7ade6ec2cf295ccb1e99",
+      "name": "Cosplay Sailor Blouse Winter - Nagoya Red Scarf (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008FA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9c9ae9450cc6802c823d",
+      "name": "Cosplay Sailor Blouse Summer - Nagoya Red Scarf (Lewd)",
+      "items": [
+        {
+          "reference": "0x0008FB~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a7c7b4f58ecaa2003a60",
+      "name": "Cosplay Shirt",
+      "items": [
+        {
+          "reference": "0x000907~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_37f05de4b8dc656f3184",
+      "name": "Cosplay Cardigan - Wool",
+      "items": [
+        {
+          "reference": "0x000908~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EE7~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71d6b44684f69c153f8c",
+      "name": "Cosplay Blazer Navy",
+      "items": [
+        {
+          "reference": "0x000909~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0e7912724cc4e845b418",
+      "name": "Cosplay Blazer Navy with Cardigan - Wool",
+      "items": [
+        {
+          "reference": "0x00090A~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EE7~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0fb27882bf42c179a30f",
+      "name": "Cosplay Blazer Navy (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000935~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_85b7e8153e05022677a9",
+      "name": "Cosplay Blazer Navy - Striped (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000936~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_904b04857d82e718a098",
+      "name": "Cosplay Tshirt V-Neck - Dark",
+      "items": [
+        {
+          "reference": "0x000938~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_db04b04eda5b53a655ca",
+      "name": "Cosplay Tshirt V-Neck - Dark (Lewd)",
+      "items": [
+        {
+          "reference": "0x00095A~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d6f528b73a7418c389e9",
+      "name": "Cosplay Tshirt Round-Neck - Classic (Lewd)",
+      "items": [
+        {
+          "reference": "0x00095B~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eb8769d40b23e09b3833",
+      "name": "Cosplay Cheerleader Bra - Aquamarine [pairing review]",
+      "items": [
+        {
+          "reference": "0x00095D~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3e1f69cb683ac6c8df9",
+      "name": "Cosplay Volleyball Shirt - Kanto",
+      "items": [
+        {
+          "reference": "0x000970~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fdd5743f9910b84a47a9",
+      "name": "Cosplay Volleyball Shirt - Kanto (Lewd)",
+      "items": [
+        {
+          "reference": "0x000973~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3beb78cb0361344a2f46",
+      "name": "Cosplay Cheerleader Bra - Aquamarine (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000975~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8e4c69b7e2a0a5f5818a",
+      "name": "Cosplay Cheerleader Top - Aquamarine [pairing review]",
+      "items": [
+        {
+          "reference": "0x000987~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_baea4b362f8616a06ce6",
+      "name": "Cosplay Cheerleader Top - Aquamarine (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000988~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_22cf437bd4a58ac6d902",
+      "name": "Cosplay Bikini - Chrome",
+      "items": [
+        {
+          "reference": "0x000A10~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_76d06ec18c987dd3b163",
+      "name": "Cosplay Bikini - Chrome (Lewd)",
+      "items": [
+        {
+          "reference": "0x000A11~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ca4e4b9b47aee30b4a1c",
+      "name": "Cosplay Bikini - Latex",
+      "items": [
+        {
+          "reference": "0x000A1A~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_53d274c506a8951a25c0",
+      "name": "Cosplay Bikini - Ghosted",
+      "items": [
+        {
+          "reference": "0x000A29~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_03c40191e5dd0fe544fa",
+      "name": "Cosplay Bikini - Latex (Lewd)",
+      "items": [
+        {
+          "reference": "0x000A31~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_94309e98dc201320a1a1",
+      "name": "Cosplay Bikini - Ghosted (Lewd)",
+      "items": [
+        {
+          "reference": "0x000A32~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4dcac2907f569737a29c",
+      "name": "Cosplay Bikini - Golden",
+      "items": [
+        {
+          "reference": "0x000A38~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0019400210db468e69fc",
+      "name": "Cosplay Bikini - Golden (Lewd)",
+      "items": [
+        {
+          "reference": "0x000A39~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a1f3a62a5ba3d248e68b",
+      "name": "Cosplay Bunny Leotard - Aquamarine (Lewd)",
+      "items": [
+        {
+          "reference": "0x000A55~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_32326d058bd0d4d7304d",
+      "name": "Cosplay Bunny Leotard - Classic (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E03~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f847ce9895d20ba6efa5",
+      "name": "Cosplay Maid Cafe Blouse - Classic",
+      "items": [
+        {
+          "reference": "0x000E08~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E3E~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cfc6014cec82f95a97d9",
+      "name": "Cosplay Sailor Blouse Summer - Kanto",
+      "items": [
+        {
+          "reference": "0x000E0A~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D98~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d84afa8c43be08e6032",
+      "name": "Cosplay Maid Coser Blouse - Classic",
+      "items": [
+        {
+          "reference": "0x000E40~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E41~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_436552fa774280369a7a",
+      "name": "Cosplay Bikini - Frill",
+      "items": [
+        {
+          "reference": "0x000E44~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E6F~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f632a32c3a712ebcfc02",
+      "name": "Cosplay Bunny Leotard - Iridescent (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E5D~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E66~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000889~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_45e440ab8c03cf75d8dd",
+      "name": "Cosplay Bunny Leotard - Snow (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E5F~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a1e5821b892d378dd767",
+      "name": "Cosplay Maid Cafe Blouse - Classic (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E71~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E3E~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_871b24871a41bc7ba966",
+      "name": "Cosplay Maid Coser Blouse - Classic (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E72~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E41~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_db6476b988a95550cf43",
+      "name": "Cosplay Bikini - Frill (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E74~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E6F~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d022096f1af7ac6248bf",
+      "name": "Cosplay Maid Cafe Blouse - Pure",
+      "items": [
+        {
+          "reference": "0x000EA1~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EA3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ac6e112cecef98ae8515",
+      "name": "Cosplay Maid Cafe Blouse - Pure (Lewd)",
+      "items": [
+        {
+          "reference": "0x000EA2~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EA3~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d05f875ac6dc26fe673b",
+      "name": "Cosplay Maid Coser Blouse - Dirndl",
+      "items": [
+        {
+          "reference": "0x000EA6~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EA8~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_91ee622d7c1fe50ff405",
+      "name": "Cosplay Maid Coser Blouse - Dirndl (Lewd)",
+      "items": [
+        {
+          "reference": "0x000EA7~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EA8~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_65ea27fb74c5e9b178e1",
+      "name": "Cosplay Bikini - Lace",
+      "items": [
+        {
+          "reference": "0x000EAC~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EC1~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_85e4687fa4ce6ffe98bc",
+      "name": "Cosplay Bikini - Lace (Lewd)",
+      "items": [
+        {
+          "reference": "0x000EAD~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EC1~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1d5cf7bd6a540ef01d85",
+      "name": "Cosplay Shirt - Striped",
+      "items": [
+        {
+          "reference": "0x000ECC~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8a20cfc173ca12341696",
+      "name": "Cosplay Shirt - Lace",
+      "items": [
+        {
+          "reference": "0x000ECD~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EC1~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4fb1e75c2e8af79a8e40",
+      "name": "Cosplay Cardigan - Knitted",
+      "items": [
+        {
+          "reference": "0x000ED0~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_66efc12f95c1909c3882",
+      "name": "Cosplay Blazer Navy - Striped",
+      "items": [
+        {
+          "reference": "0x000ED3~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2950d9b235dc0d7afd5a",
+      "name": "Cosplay Blazer Navy - Lace",
+      "items": [
+        {
+          "reference": "0x000ED4~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3358309e791941084206",
+      "name": "Cosplay Blazer Khaki",
+      "items": [
+        {
+          "reference": "0x000ED5~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1fc27daa3537ca7299d8",
+      "name": "Cosplay Blazer Khaki - Striped",
+      "items": [
+        {
+          "reference": "0x000ED6~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7ecbf43843989a93c550",
+      "name": "Cosplay Blazer Khaki - Lace",
+      "items": [
+        {
+          "reference": "0x000ED7~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_934252240af51103d4c0",
+      "name": "Cosplay Blazer Khaki with Cardigan - Wool",
+      "items": [
+        {
+          "reference": "0x000EDA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EE7~[Caenarvon] Cosplay Pack.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0f3926c7a26a14ff3873",
+      "name": "Cosplay Blazer Khaki with Cardigan - Knitted",
+      "items": [
+        {
+          "reference": "0x000EDD~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_80ab6d831fec44d5d73a",
+      "name": "Cosplay Shirt (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000EF6~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_08a4d8f9932fa6bf48ef",
+      "name": "Cosplay Shirt - Striped (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000EF7~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5fbc3b5e5c72ee475468",
+      "name": "Cosplay Shirt - Lace (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000EF8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9a901b096eaecfa7ed27",
+      "name": "Cosplay Shirt (Opened)",
+      "items": [
+        {
+          "reference": "0x000EF9~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c5396ebcaf635d834b60",
+      "name": "Cosplay Shirt - Striped (Opened)",
+      "items": [
+        {
+          "reference": "0x000EFA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_731e834713131501e535",
+      "name": "Cosplay Shirt - Lace (Opened)",
+      "items": [
+        {
+          "reference": "0x000EFB~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0077f5ff477828f62329",
+      "name": "Cosplay Blazer Navy with Cardigan - Knitted",
+      "items": [
+        {
+          "reference": "0x000EFF~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e9cec14ee5901da19af9",
+      "name": "Cosplay Blazer Navy - Lace (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000F0E~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_86f3d7cb5255ed6df19a",
+      "name": "Cosplay Blazer Khaki (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000F0F~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a19b1a56bd8d444b800c",
+      "name": "Cosplay Blazer Khaki - Striped (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000F10~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8ab35873d8f0483b3bf1",
+      "name": "Cosplay Blazer Khaki - Lace (Unbuttoned)",
+      "items": [
+        {
+          "reference": "0x000F11~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_53818e71b877c2316e18",
+      "name": "Cosplay Blazer Navy (Opened)",
+      "items": [
+        {
+          "reference": "0x000F12~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b84d226305fed991c659",
+      "name": "Cosplay Blazer Navy - Striped (Opened)",
+      "items": [
+        {
+          "reference": "0x000F13~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1f309cb2b8044fb3f468",
+      "name": "Cosplay Blazer Navy - Lace (Opened)",
+      "items": [
+        {
+          "reference": "0x000F14~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000965~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6e253269b7491e49f575",
+      "name": "Cosplay Blazer Khaki (Opened)",
+      "items": [
+        {
+          "reference": "0x000F15~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_48e0f3180d803225e6a2",
+      "name": "Cosplay Blazer Khaki - Striped (Opened)",
+      "items": [
+        {
+          "reference": "0x000F16~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9cdcf5191ba5ebfdb89a",
+      "name": "Cosplay Blazer Khaki - Lace (Opened)",
+      "items": [
+        {
+          "reference": "0x000F17~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1279dbcfeb74c60153f5",
+      "name": "Cosplay Shirt (Loose)",
+      "items": [
+        {
+          "reference": "0x000F1B~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_26ae48839477aefe1a4b",
+      "name": "Cosplay Shirt - Striped (Loose)",
+      "items": [
+        {
+          "reference": "0x000F1C~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_72e289d5a5e9833c57f2",
+      "name": "Cosplay Shirt - Lace (Loose)",
+      "items": [
+        {
+          "reference": "0x000F1D~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009DF~[Caenarvon] Cosplay Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009E9~[Caenarvon] Cosplay Pack.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f2ae52dff02f31211c16",
+      "name": "Cosplay Tshirt V-Neck - Dark (Tuck-in)",
+      "items": [
+        {
+          "reference": "0x000F3D~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_808751acd902533922b0",
+      "name": "Cosplay Tshirt Round-Neck - Classic",
+      "items": [
+        {
+          "reference": "0x000F3E~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d5bba80c7c247912b3af",
+      "name": "Cosplay Tshirt V-Neck - Dark (Translucent)",
+      "items": [
+        {
+          "reference": "0x000F69~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1baa7325b720fba7088",
+      "name": "Cosplay Tshirt V-Neck - Dark (Tuck-in Translucent)",
+      "items": [
+        {
+          "reference": "0x000F6A~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5a774c4da99292a40406",
+      "name": "Cosplay Tshirt Round-Neck - Classic (Translucent)",
+      "items": [
+        {
+          "reference": "0x000F6B~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e5aac5e987fcb35e35e4",
+      "name": "Cosplay Tshirt V-Neck - CCCP",
+      "items": [
+        {
+          "reference": "0x000FE9~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eacdccf8b16c8e335d71",
+      "name": "Cosplay Tshirt V-Neck - CCCP (Lewd)",
+      "items": [
+        {
+          "reference": "0x000FEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1e9b7f6344f4db2ee1e0",
+      "name": "Cosplay Tshirt V-Neck - CCCP (Tuck-in)",
+      "items": [
+        {
+          "reference": "0x000FEB~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d671e8f11a7ffd9e4afc",
+      "name": "Cosplay Tshirt V-Neck - CCCP (Translucent)",
+      "items": [
+        {
+          "reference": "0x000FED~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3cb5abc877c8d40f359f",
+      "name": "Cosplay Tshirt V-Neck - CCCP (Tuck-in Translucent)",
+      "items": [
+        {
+          "reference": "0x000FEE~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dc1f8df3543194cf8582",
+      "name": "Cosplay Tshirt V-Neck - Ribcage",
+      "items": [
+        {
+          "reference": "0x000FEF~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_174bf7c97641022697c4",
+      "name": "Cosplay Tshirt V-Neck - Ribcage (Lewd)",
+      "items": [
+        {
+          "reference": "0x000FF0~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1173061d740ce81ae76",
+      "name": "Cosplay Tshirt V-Neck - Ribcage (Tuck-in)",
+      "items": [
+        {
+          "reference": "0x000FF1~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4862191f92b79ce3aa8d",
+      "name": "Cosplay Tshirt V-Neck - Ribcage (Translucent)",
+      "items": [
+        {
+          "reference": "0x000FF3~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_45c4c70a74f7fa05bbc7",
+      "name": "Cosplay Tshirt V-Neck - Ribcage (Tuck-in Translucent)",
+      "items": [
+        {
+          "reference": "0x000FF4~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_66cc37a98e332c3cb13b",
+      "name": "Cosplay Tshirt Round-Neck - Red",
+      "items": [
+        {
+          "reference": "0x000FF5~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12094b73075d4290c30b",
+      "name": "Cosplay Tshirt Round-Neck - Red (Lewd)",
+      "items": [
+        {
+          "reference": "0x000FF6~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b92c41864728583f9cc3",
+      "name": "Cosplay Tshirt Round-Neck - Red (Translucent)",
+      "items": [
+        {
+          "reference": "0x000FF8~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12ff2894ff63c753eb5a",
+      "name": "Cosplay Tshirt Round-Neck - Black",
+      "items": [
+        {
+          "reference": "0x000FF9~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9190b1207b70d114381d",
+      "name": "Cosplay Tshirt Round-Neck - Black (Lewd)",
+      "items": [
+        {
+          "reference": "0x000FFA~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_09f4928c1c76bfc3d88d",
+      "name": "Cosplay Tshirt Round-Neck - Black (Translucent)",
+      "items": [
+        {
+          "reference": "0x000FFC~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_608a39f882f22b98b1f9",
+      "name": "Cosplay Cheerleader Bra - Pink [pairing review]",
+      "items": [
+        {
+          "reference": "0x000FFF~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c6d82d3bd24cb5f83ff7",
+      "name": "Cosplay Swimsuit Competitive - Mizuno",
+      "items": [
+        {
+          "reference": "0x000811~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9dcb7512f78ddaa23cd3",
+      "name": "Cosplay Bunny Leotard - Classic",
+      "items": [
+        {
+          "reference": "0x000818~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DEA~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_87c78783cc0ae0fa1605",
+      "name": "Cosplay Bunny Leotard - Peekaboo",
+      "items": [
+        {
+          "reference": "0x00084B~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2427e1215e319f3e30d2",
+      "name": "Cosplay Bunny Leotard - Queen of Heart",
+      "items": [
+        {
+          "reference": "0x000873~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000884~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2E~[Caenarvon] Cosplay Pack.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DED~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000880~[Caenarvon] Cosplay Pack.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A1~[Caenarvon] Cosplay Pack.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008DE~KSWigsSMP.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b0ee9129ccb96e983b2",
+      "name": "Cosplay Bunny Leotard - Velvet",
+      "items": [
+        {
+          "reference": "0x000875~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000878~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5a0895e168fd936369b4",
+      "name": "Cosplay Swimsuit Competitive - Asics",
+      "items": [
+        {
+          "reference": "0x000962~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_99688bfdbf40b7ac3999",
+      "name": "Cosplay Swimsuit Oldschool",
+      "items": [
+        {
+          "reference": "0x000963~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_26086693f9621bf56090",
+      "name": "Cosplay Swimsuit Newschool",
+      "items": [
+        {
+          "reference": "0x000964~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9211da304ea0bc09fd47",
+      "name": "Cosplay Bunny Leotard - Aquamarine",
+      "items": [
+        {
+          "reference": "0x000A54~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_70cac4eedad76f703a04",
+      "name": "Cosplay Bunny Leotard - Iridescent",
+      "items": [
+        {
+          "reference": "0x000E5C~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E66~[Caenarvon] Cosplay Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000889~[Caenarvon] Cosplay Pack.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_15f3230265d207c175d5",
+      "name": "Cosplay Bunny Leotard - Snow",
+      "items": [
+        {
+          "reference": "0x000E5E~[Caenarvon] Cosplay Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

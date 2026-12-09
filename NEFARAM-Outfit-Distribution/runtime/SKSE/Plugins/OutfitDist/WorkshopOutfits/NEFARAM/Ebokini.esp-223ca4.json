@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Ebokini",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_6e7c8ce3a36fdbd9445e",
+      "name": "Ebokini - Bikini",
+      "items": [
+        {
+          "reference": "0x000D63~Ebokini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~Ebokini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~Ebokini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~Ebokini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

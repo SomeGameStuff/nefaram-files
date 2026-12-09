@@ -1,0 +1,198 @@
+{
+  "packName": "NEFARAM | [TheMilkDrinker] YoRHa 2B Attire",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_40d355aa08a8b66b7c07",
+      "name": "YoRHa 2B Top 2",
+      "items": [
+        {
+          "reference": "0x00084E~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000855~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0ca3cd1290ad26928ecc",
+      "name": "YoRHa 2B Top",
+      "items": [
+        {
+          "reference": "0x00084D~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000855~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1fdee7404fb3a6c8eb9",
+      "name": "YoRHa 2B Top Alt [pairing review]",
+      "items": [
+        {
+          "reference": "0x00084F~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9ffef7ce9d30fbc2709e",
+      "name": "YoRHa 2B Top Alt 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000850~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dc6097221c720e064ea5",
+      "name": "YoRHa 2B White Top",
+      "items": [
+        {
+          "reference": "0x000851~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_903a0a7201cf7c245445",
+      "name": "YoRHa 2B White Top 2",
+      "items": [
+        {
+          "reference": "0x000852~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b0486aa0f2a04ba3b085",
+      "name": "YoRHa 2B White Top Alt [pairing review]",
+      "items": [
+        {
+          "reference": "0x000853~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d07c57f88b708844d828",
+      "name": "YoRHa 2B White Top Alt 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000854~[TheMilkDrinker] YoRHa 2B Attire.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

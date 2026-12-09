@@ -1,0 +1,678 @@
+{
+  "packName": "NEFARAM | TAWOBA_impe",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_5f362f6c0a4ed6e31dc4",
+      "name": "Imperial Light Bikini Top A",
+      "items": [
+        {
+          "reference": "0x00080F~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ea8d036ed76142e2ea78",
+      "name": "Imperial Heavy Bikini Top  A",
+      "items": [
+        {
+          "reference": "0x000823~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f6125553f9971a5d74f9",
+      "name": "Imperial Light Bikini Top B",
+      "items": [
+        {
+          "reference": "0x000825~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5c7617b740f06c18d6a3",
+      "name": "Imperial Heavy Bikini Top  B",
+      "items": [
+        {
+          "reference": "0x000827~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_038cf763aeba4f4f8137",
+      "name": "Imperial Heavy Bikini Top  C",
+      "items": [
+        {
+          "reference": "0x000829~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c96b40fa51073208bf0b",
+      "name": "Imperial Light Bikini Top C",
+      "items": [
+        {
+          "reference": "0x00082B~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8a49f5bcd2cc9e9aa2e9",
+      "name": "Imperial Heavy Bikini Top  D",
+      "items": [
+        {
+          "reference": "0x00082D~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_835a44fedbf071fa49bc",
+      "name": "Imperial Heavy Bikini Top  E",
+      "items": [
+        {
+          "reference": "0x00089E~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8927d38736b9f2220e72",
+      "name": "Imperial Heavy Bikini Top  F",
+      "items": [
+        {
+          "reference": "0x00089F~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6e9b67bdaae3431df079",
+      "name": "Imperial Heavy Bikini Top  G",
+      "items": [
+        {
+          "reference": "0x0008A0~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5529dea0a6fe87334927",
+      "name": "Imperial Light Bikini Top D",
+      "items": [
+        {
+          "reference": "0x0008A1~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6da951a1b29f91907006",
+      "name": "Imperial Light Bikini Top E",
+      "items": [
+        {
+          "reference": "0x0008A2~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_52788163f627f0203584",
+      "name": "Imperial Heavy Bikini Top  H",
+      "items": [
+        {
+          "reference": "0x0008A3~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4b92bd56af832bda998e",
+      "name": "Imperial Heavy Bikini Top  I",
+      "items": [
+        {
+          "reference": "0x0008A9~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2dbbf0a91f449be6fc39",
+      "name": "Imperial Light Bikini Top F",
+      "items": [
+        {
+          "reference": "0x0008FF~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_546014308548bb61aa43",
+      "name": "Imperial Heavy Bikini Top  J",
+      "items": [
+        {
+          "reference": "0x000900~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_126a7ddeb2ee67509040",
+      "name": "Imperial Heavy Bikini Top  K",
+      "items": [
+        {
+          "reference": "0x000901~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~TAWOBA_impe.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_29f75dab03a059d976bc",
+      "name": "Imperial Heavy Bikini Top  L",
+      "items": [
+        {
+          "reference": "0x000A71~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000875~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e14604416e4a1ba88504",
+      "name": "Imperial Light Bikini Top G",
+      "items": [
+        {
+          "reference": "0x000A72~TAWOBA_impe.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000810~TAWOBA_impe.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~TAWOBA_impe.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~TAWOBA_impe.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

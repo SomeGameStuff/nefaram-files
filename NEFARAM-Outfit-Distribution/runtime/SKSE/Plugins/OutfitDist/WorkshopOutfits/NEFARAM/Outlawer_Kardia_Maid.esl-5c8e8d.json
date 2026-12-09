@@ -1,0 +1,120 @@
+{
+  "packName": "NEFARAM | Outlawer Kardia Maid",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f3763a147ca9ccc6f17f",
+      "name": "Kardia Maid Upper",
+      "items": [
+        {
+          "reference": "0x00080F~Outlawer Kardia Maid.esl",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~Outlawer Kardia Maid.esl",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~Outlawer Kardia Maid.esl",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1e9103ff097091532ca8",
+      "name": "Kardia Maid TraningUp",
+      "items": [
+        {
+          "reference": "0x000810~Outlawer Kardia Maid.esl",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0d5bf2d6f9d8d1c22933",
+      "name": "Kardia Maid Upper Bare [pairing review]",
+      "items": [
+        {
+          "reference": "0x000811~Outlawer Kardia Maid.esl",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d0030da7956681a7d348",
+      "name": "Kardia Maid Upper String [pairing review]",
+      "items": [
+        {
+          "reference": "0x000814~Outlawer Kardia Maid.esl",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_271cc119a17d1a333801",
+      "name": "Kardia Maid Upper Armor",
+      "items": [
+        {
+          "reference": "0x000815~Outlawer Kardia Maid.esl",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~Outlawer Kardia Maid.esl",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~Outlawer Kardia Maid.esl",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

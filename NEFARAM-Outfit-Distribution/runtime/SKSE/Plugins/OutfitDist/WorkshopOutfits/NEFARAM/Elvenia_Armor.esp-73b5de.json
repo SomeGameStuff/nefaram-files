@@ -1,0 +1,60 @@
+{
+  "packName": "NEFARAM | Elvenia Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_2e27d37f0614d5f4bb89",
+      "name": "Elvenia - Bra",
+      "items": [
+        {
+          "reference": "0x000803~Elvenia Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000838~Elvenia Armor.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~Elvenia Armor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~Elvenia Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D63~Elvenia Armor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e58e47d3e9ebf959f516",
+      "name": "Elvenia - Bra with Bodysuit [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082F~Elvenia Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

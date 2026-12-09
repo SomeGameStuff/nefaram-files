@@ -1,0 +1,198 @@
+{
+  "packName": "NEFARAM | [Caenarvon] Thorn Princess",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_c0d60fd516cdd926282b",
+      "name": "Thorn Princess Dress (Ottoman) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080B~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fe212d54a093a988e238",
+      "name": "Thorn Princess Dress (YoRHa) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080C~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1198741d3492f6f77c8c",
+      "name": "Thorn Princess Dress (Scarlet Flora) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080D~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_98fb8976e684e3d5e05b",
+      "name": "Thorn Princess Dress (Emeral) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080E~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_87ccae8006f6e0a19ca2",
+      "name": "Thorn Princess Dress Lewd [pairing review]",
+      "items": [
+        {
+          "reference": "0x000815~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_483246392acf6afa8ef7",
+      "name": "Thorn Princess Dress Lewd (Emeral) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000816~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf5c49da6c58ae8e1043",
+      "name": "Thorn Princess Dress Lewd (Scarlet Flora) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000817~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8291db1fe1f240564eff",
+      "name": "Thorn Princess Dress",
+      "items": [
+        {
+          "reference": "0x000818~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DE0~[Caenarvon] Thorn Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DA5~[Caenarvon] Thorn Princess.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000DC7~[Caenarvon] Thorn Princess.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_229f73fe28ccac425838",
+      "name": "Thorn Princess Dress Lewd (YoRHa) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000819~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5486ded652fd4af66098",
+      "name": "Thorn Princess Dress Lewd (Ottoman) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081A~[Caenarvon] Thorn Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

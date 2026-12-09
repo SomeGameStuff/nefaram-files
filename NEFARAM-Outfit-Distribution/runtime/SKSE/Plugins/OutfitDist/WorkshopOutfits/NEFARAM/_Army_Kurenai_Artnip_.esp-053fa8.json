@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | [Army]Kurenai (Artnip)",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a5eaf34fce207a64b0fc",
+      "name": "[Army]Kurenai Top Red",
+      "items": [
+        {
+          "reference": "0x000808~[Army]Kurenai (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~[Army]Kurenai (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a75e651817d52c944e52",
+      "name": "[Army]Kurenai Top Mix",
+      "items": [
+        {
+          "reference": "0x000811~[Army]Kurenai (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000815~[Army]Kurenai (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~[Army]Kurenai (Artnip).esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a010b18b832e5ff58585",
+      "name": "[Army]Kurenai Top Black",
+      "items": [
+        {
+          "reference": "0x000D62~[Army]Kurenai (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~[Army]Kurenai (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

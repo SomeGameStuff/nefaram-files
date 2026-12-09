@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | C5Kevs_Yumiko_Light_Tank_Armor_CBBE",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_c2797178065e3f6acb72",
+      "name": "C5Kev's Light Tank Armor",
+      "items": [
+        {
+          "reference": "0x002FB2~C5Kevs_Yumiko_Light_Tank_Armor_CBBE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x002FAC~C5Kevs_Yumiko_Light_Tank_Armor_CBBE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x002FB0~C5Kevs_Yumiko_Light_Tank_Armor_CBBE.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

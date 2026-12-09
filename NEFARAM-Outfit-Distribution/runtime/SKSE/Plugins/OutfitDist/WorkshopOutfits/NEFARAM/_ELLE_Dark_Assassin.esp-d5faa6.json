@@ -1,0 +1,132 @@
+{
+  "packName": "NEFARAM | [ELLE] Dark Assassin",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_87a2d7c35b677e88965a",
+      "name": "[E] Dark Assassin Breastplate 6 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000848~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_17874dab4b3c8ddb023f",
+      "name": "[E] Dark Assassin Breastplate 7 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000849~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55f65d1a1523ffee6a8a",
+      "name": "[E] Dark Assassin Breastplate 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000844~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_78c758ab0785065864fd",
+      "name": "[E] Dark Assassin Breastplate 3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000845~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f787332ee31319230f31",
+      "name": "[E] Dark Assassin Breastplate 4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000846~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c2863399467091b01675",
+      "name": "[E] Dark Assassin Breastplate 5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000847~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_715654cb5a249cc995c1",
+      "name": "[E] Dark Assassin Breastplate 1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6A~[ELLE] Dark Assassin.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

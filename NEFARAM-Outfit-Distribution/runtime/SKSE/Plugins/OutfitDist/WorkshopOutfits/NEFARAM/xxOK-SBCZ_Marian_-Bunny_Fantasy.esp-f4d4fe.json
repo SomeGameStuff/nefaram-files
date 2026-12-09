@@ -1,0 +1,42 @@
+{
+  "packName": "NEFARAM | xxOK-SBCZ(Marian)-Bunny Fantasy",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_4ae35a70b31fc934a3bf",
+      "name": "xxOK-尘白(茉莉安)-绒尾迷梦-上衣 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6D~xxOK-SBCZ(Marian)-Bunny Fantasy.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3927a76f8b905e449493",
+      "name": "xxOK-尘白(茉莉安)-绒尾迷梦-上衣2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6F~xxOK-SBCZ(Marian)-Bunny Fantasy.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

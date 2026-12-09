@@ -1,0 +1,216 @@
+{
+  "packName": "NEFARAM | [Rektas] Dark Nun [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_592d848b40cfaa5641f4",
+      "name": "Dark Nun - Dress 01",
+      "items": [
+        {
+          "reference": "0x000EED~[Rektas] Dark Nun [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EEB~[Rektas] Dark Nun [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EF5~[Rektas] Dark Nun [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EF1~[Rektas] Dark Nun [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EEF~[Rektas] Dark Nun [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000EFB~[Rektas] Dark Nun [SE].esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_58f4ae7a98b5372e80fb",
+      "name": "Dark Nun - Dress 02",
+      "items": [
+        {
+          "reference": "0x000F0B~[Rektas] Dark Nun [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F08~[Rektas] Dark Nun [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F15~[Rektas] Dark Nun [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F11~[Rektas] Dark Nun [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F0E~[Rektas] Dark Nun [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F1F~[Rektas] Dark Nun [SE].esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82adb624c1a14c8da0ed",
+      "name": "Dark Nun - Dress 03",
+      "items": [
+        {
+          "reference": "0x000F2E~[Rektas] Dark Nun [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F2B~[Rektas] Dark Nun [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F3B~[Rektas] Dark Nun [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F36~[Rektas] Dark Nun [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F32~[Rektas] Dark Nun [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F48~[Rektas] Dark Nun [SE].esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_04f1121a326b1a376d30",
+      "name": "Dark Nun - Dress 04",
+      "items": [
+        {
+          "reference": "0x000F59~[Rektas] Dark Nun [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F56~[Rektas] Dark Nun [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F66~[Rektas] Dark Nun [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F62~[Rektas] Dark Nun [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F5D~[Rektas] Dark Nun [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F72~[Rektas] Dark Nun [SE].esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2e95711e28bc1166d40d",
+      "name": "Dark Nun - Dress 05",
+      "items": [
+        {
+          "reference": "0x000F7F~[Rektas] Dark Nun [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F7C~[Rektas] Dark Nun [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F8A~[Rektas] Dark Nun [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F87~[Rektas] Dark Nun [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F83~[Rektas] Dark Nun [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F93~[Rektas] Dark Nun [SE].esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

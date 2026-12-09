@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | RoyalVanguardArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_930416b283d676d754bb",
+      "name": "Royal Vanguard Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D62~RoyalVanguardArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000013~RoyalVanguardArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D63~RoyalVanguardArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

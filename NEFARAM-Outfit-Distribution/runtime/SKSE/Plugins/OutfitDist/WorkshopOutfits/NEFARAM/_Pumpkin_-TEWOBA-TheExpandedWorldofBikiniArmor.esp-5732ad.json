@@ -1,0 +1,558 @@
+{
+  "packName": "NEFARAM | (Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_3f3f701e336d2913adf6",
+      "name": "Dwarven Bikini Breastplate [pairing review]",
+      "items": [
+        {
+          "reference": "0x000804~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000821~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fcdee52d2762ff749d91",
+      "name": "Ancient Nord Bikini Top A",
+      "items": [
+        {
+          "reference": "0x000836~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000838~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000846~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_40db3d7bc5a3f423be07",
+      "name": "Ancient Nord Bikini Top B",
+      "items": [
+        {
+          "reference": "0x00084A~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000838~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000846~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d64f954fa17dc80b9314",
+      "name": "Ancient Nord Bikini Breastplate",
+      "items": [
+        {
+          "reference": "0x000861~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000838~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000846~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_459d92cf571bb6f2a8a5",
+      "name": "Glass Bikini Top A",
+      "items": [
+        {
+          "reference": "0x00086F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000879~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000873~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000872~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000874~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ef131271e6bc7b0ef750",
+      "name": "Glass Bikini Top B",
+      "items": [
+        {
+          "reference": "0x000870~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000879~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000873~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000872~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000874~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1ee2f369354ddb053d7a",
+      "name": "Glass Bikini Top C",
+      "items": [
+        {
+          "reference": "0x000871~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000879~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000873~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000872~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000874~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5e300e1e4dfd48958e50",
+      "name": "Glass Bikini Breastplate",
+      "items": [
+        {
+          "reference": "0x00088B~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000879~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000873~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000872~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000874~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_393063743812573b84b8",
+      "name": "Daedric Bikini Top",
+      "items": [
+        {
+          "reference": "0x0008AB~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B2~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AD~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AC~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AA~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B5~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bc2b744e104279eba6d3",
+      "name": "Dragonscale Bikini Top",
+      "items": [
+        {
+          "reference": "0x0008C6~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CE~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C9~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C8~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D1~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a80b4b23576b8f0ba546",
+      "name": "Dragonscale Bikini Breastplate",
+      "items": [
+        {
+          "reference": "0x0008C7~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CE~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C9~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C8~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D1~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1e190cf0e4db9fa67772",
+      "name": "Imperial Heavy Bikini Top M [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F3~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F5~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F4~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F9~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FF~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9fb28d82fe20c275fb79",
+      "name": "Imperial Light Bikini Top H [pairing review]",
+      "items": [
+        {
+          "reference": "0x000913~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000915~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000914~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000919~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00091F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_36bf23be92965967239e",
+      "name": "Scaled Bikini Top",
+      "items": [
+        {
+          "reference": "0x000964~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00096F~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000967~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000966~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000976~(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "packName": "NEFARAM | RogueOutfit",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ec78426c529f30ffed86",
+      "name": "Rogue Top [Dark]",
+      "items": [
+        {
+          "reference": "0x000819~RogueOutfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~RogueOutfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000818~RogueOutfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_220ae6039e9687f2b5b5",
+      "name": "Rogue Top",
+      "items": [
+        {
+          "reference": "0x00082C~RogueOutfit.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~RogueOutfit.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~RogueOutfit.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

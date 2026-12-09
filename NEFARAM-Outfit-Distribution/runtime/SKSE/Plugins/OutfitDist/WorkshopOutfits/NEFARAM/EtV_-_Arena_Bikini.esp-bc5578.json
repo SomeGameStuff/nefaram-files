@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | EtV - Arena Bikini",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_287ba0a3382a5f80fc96",
+      "name": "Arena Bikini Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000800~EtV - Arena Bikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~EtV - Arena Bikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

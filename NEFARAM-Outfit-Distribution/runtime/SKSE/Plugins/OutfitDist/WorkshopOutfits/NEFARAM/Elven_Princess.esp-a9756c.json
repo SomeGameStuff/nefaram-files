@@ -1,0 +1,198 @@
+{
+  "packName": "NEFARAM | Elven Princess",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_dd7764acfcfdef5a2c01",
+      "name": "Elven Princess Top Gold - Sapphire",
+      "items": [
+        {
+          "reference": "0x000814~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000842~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fbca68f2f62691de2f20",
+      "name": "Elven Princess Top Gold - Emerald",
+      "items": [
+        {
+          "reference": "0x000815~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_618c98808477fddcaf2d",
+      "name": "Elven Princess Top Gold - Aqua",
+      "items": [
+        {
+          "reference": "0x000816~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000844~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf8eca34611b5548fbaa",
+      "name": "Elven Princess Top Silver - Aqua",
+      "items": [
+        {
+          "reference": "0x000817~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000844~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_af1a66ec2694529181d3",
+      "name": "Elven Princess Top Silver - Emerald",
+      "items": [
+        {
+          "reference": "0x000818~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000843~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_df1ac4aed00ae3f47bcf",
+      "name": "Elven Princess Top Silver - Rubi",
+      "items": [
+        {
+          "reference": "0x000819~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b114407c4c813356d5d9",
+      "name": "Elven Princess Top Silver - Sapphire",
+      "items": [
+        {
+          "reference": "0x00081A~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000842~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e9b9b6f7d84e13aa6f99",
+      "name": "Elven Princess Top Gold - Rubi",
+      "items": [
+        {
+          "reference": "0x000D63~Elven Princess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~Elven Princess.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

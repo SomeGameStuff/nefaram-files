@@ -1,0 +1,510 @@
+{
+  "packName": "NEFARAM | TAWOBA_guards_addon",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f8e1089e2e6798dba2d4",
+      "name": "Stormcloak Bikini Top A",
+      "items": [
+        {
+          "reference": "0x000800~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6bbc22653b8a0b01ffa9",
+      "name": "Stormcloak Bikini Top B",
+      "items": [
+        {
+          "reference": "0x000808~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_876e8119a9507c04f50a",
+      "name": "Stormcloak Bikini Top C",
+      "items": [
+        {
+          "reference": "0x00080A~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dbbcb9e8e0c058e603b8",
+      "name": "Stormcloak Bikini Top D",
+      "items": [
+        {
+          "reference": "0x000820~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3dd3b74e35a7a3a01285",
+      "name": "Stormcloak Bikini Top E",
+      "items": [
+        {
+          "reference": "0x000867~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d902a883bcfb7084441e",
+      "name": "Stormcloak Bikini Top F",
+      "items": [
+        {
+          "reference": "0x000868~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_01af1f9f77523b5cd189",
+      "name": "Stormcloak Bikini Top G",
+      "items": [
+        {
+          "reference": "0x000869~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9658d198eb4008cf3193",
+      "name": "Stormcloak Bikini Top H",
+      "items": [
+        {
+          "reference": "0x00086A~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4686bb7bbcea4743b32c",
+      "name": "Stormcloak Bikini Top I",
+      "items": [
+        {
+          "reference": "0x00086B~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4b201afb18a66af5e809",
+      "name": "Stormcloak Bikini Top J",
+      "items": [
+        {
+          "reference": "0x00086C~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1f874381d3687769d873",
+      "name": "Stormcloak Bikini Top K",
+      "items": [
+        {
+          "reference": "0x00086D~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55ea62c0b9f326c3b960",
+      "name": "Stormcloak Bikini Top L",
+      "items": [
+        {
+          "reference": "0x000880~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79db1d5ca3f1b5166ec4",
+      "name": "Stormcloak Bikini Top M",
+      "items": [
+        {
+          "reference": "0x000881~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_615c967cdc9cde494946",
+      "name": "Stormcloak Bikini Top N",
+      "items": [
+        {
+          "reference": "0x000882~TAWOBA_guards_addon.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081E~TAWOBA_guards_addon.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~TAWOBA_guards_addon.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081C~TAWOBA_guards_addon.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088F~TAWOBA_guards_addon.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

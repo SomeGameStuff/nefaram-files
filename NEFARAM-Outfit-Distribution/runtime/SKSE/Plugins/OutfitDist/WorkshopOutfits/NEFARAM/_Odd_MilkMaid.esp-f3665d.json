@@ -1,0 +1,114 @@
+{
+  "packName": "NEFARAM | [Odd] MilkMaid",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ab2e4636ab768cfaefff",
+      "name": "[Odd] MilkMaid Black Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080C~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[Odd] MilkMaid.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d81b129838e4d7fd6138",
+      "name": "[Odd] MilkMaid Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000819~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[Odd] MilkMaid.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d2ce09edba49c9f044ea",
+      "name": "[Odd] MilkMaid Black Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000825~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[Odd] MilkMaid.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_78fad46e59b31b1f7e5b",
+      "name": "[Odd] MilkMaid One Piece Bikini",
+      "items": [
+        {
+          "reference": "0x000866~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f43659801341595029c4",
+      "name": "[Odd] MilkMaid One Piece Bikini",
+      "items": [
+        {
+          "reference": "0x00086F~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5aad9c30093c166655e8",
+      "name": "[Odd] MilkMaid Top [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D6A~[Odd] MilkMaid.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[Odd] MilkMaid.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

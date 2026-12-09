@@ -1,0 +1,162 @@
+{
+  "packName": "NEFARAM | [COCO] Mysterious Mage [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ca3f0aa8a6a22a475ed8",
+      "name": "Mysterious Mage Corset Dark Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008A8~[COCO] Mysterious Mage [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c27a54eda20bd240ccf2",
+      "name": "Mysterious Mage Corset Dark",
+      "items": [
+        {
+          "reference": "0x00089C~[COCO] Mysterious Mage [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089E~[COCO] Mysterious Mage [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008A6~[COCO] Mysterious Mage [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AA~[COCO] Mysterious Mage [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AF~[COCO] Mysterious Mage [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B4~[COCO] Mysterious Mage [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C4~[COCO] Mysterious Mage [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C6~[COCO] Mysterious Mage [SE].esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D9~[COCO] Mysterious Mage [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_65599e517199bbbb237e",
+      "name": "Mysterious Mage Corset White Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008FC~[COCO] Mysterious Mage [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9f20ec04b946cdd60247",
+      "name": "Mysterious Mage Corset White [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008FE~[COCO] Mysterious Mage [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~[COCO] Mysterious Mage [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000910~[COCO] Mysterious Mage [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00090A~[COCO] Mysterious Mage [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3bda6cc2830b62b1fe99",
+      "name": "Mysterious Mage Corset Light [pairing review]",
+      "items": [
+        {
+          "reference": "0x000926~[COCO] Mysterious Mage [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~[COCO] Mysterious Mage [SE].esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000936~[COCO] Mysterious Mage [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000930~[COCO] Mysterious Mage [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

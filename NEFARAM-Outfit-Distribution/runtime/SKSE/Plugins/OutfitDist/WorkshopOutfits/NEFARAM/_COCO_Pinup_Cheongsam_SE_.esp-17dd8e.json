@@ -1,0 +1,318 @@
+{
+  "packName": "NEFARAM | [COCO] Pinup Cheongsam [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_820b3ad8791eb8f06321",
+      "name": "Cheongsam Bra Gray [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085E~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1189807a05233d04d7b8",
+      "name": "Cheongsam Bra White",
+      "items": [
+        {
+          "reference": "0x00085F~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c648a8b118ec3580b8fb",
+      "name": "Cheongsam Bra Cyan",
+      "items": [
+        {
+          "reference": "0x000860~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000854~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_392042983039343aaca0",
+      "name": "Cheongsam Bra Red",
+      "items": [
+        {
+          "reference": "0x000861~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000855~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_366978edb7e220e02445",
+      "name": "Cheongsam Bra Black (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000873~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_07f5b2f6feb677345618",
+      "name": "Cheongsam Bra Gray (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000874~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_faa0c1300fe5b6214867",
+      "name": "Cheongsam Bra White (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000875~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a56f04e11ef19817db13",
+      "name": "Cheongsam Bra Cyan (Slutty)",
+      "items": [
+        {
+          "reference": "0x000876~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000854~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_61876376cb3a0beee30e",
+      "name": "Cheongsam Bra Red (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000877~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f7040c3b1a2727582256",
+      "name": "Cheongsam Bra Black",
+      "items": [
+        {
+          "reference": "0x0008C1~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C3~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C8~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C9~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CC~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008CD~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_62c2d6987bf20d74a3bf",
+      "name": "Cheongsam Bra Blue",
+      "items": [
+        {
+          "reference": "0x0008F1~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FD~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F6~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_554c22d4dbb0e8201a27",
+      "name": "Cheongsam Bra Blue (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F3~[COCO] Pinup Cheongsam [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

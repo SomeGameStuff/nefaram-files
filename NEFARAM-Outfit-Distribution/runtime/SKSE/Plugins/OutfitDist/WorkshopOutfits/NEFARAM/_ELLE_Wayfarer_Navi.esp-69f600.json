@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | [ELLE] Wayfarer Navi",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_7c966924333ab71b140d",
+      "name": "[E] Wayfarer Navi Bodysuit",
+      "items": [
+        {
+          "reference": "0x000809~[ELLE] Wayfarer Navi.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~[ELLE] Wayfarer Navi.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[ELLE] Wayfarer Navi.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

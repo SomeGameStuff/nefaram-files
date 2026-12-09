@@ -1,0 +1,42 @@
+{
+  "packName": "NEFARAM | [Caenarvon] RAT",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_52839021e8f56e33b6d9",
+      "name": "RAT Slipsuit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A1A~[Caenarvon] RAT.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8842c3e56d5ba3405844",
+      "name": "RAT Slipsuit (Lewd) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000B38~[Caenarvon] RAT.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

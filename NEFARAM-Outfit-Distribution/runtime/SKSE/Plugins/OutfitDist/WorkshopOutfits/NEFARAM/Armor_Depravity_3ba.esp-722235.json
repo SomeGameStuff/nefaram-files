@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Armor Depravity 3ba",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_b8eaeb6ec66c83d13349",
+      "name": "Depravity Armor",
+      "items": [
+        {
+          "reference": "0x000D63~Armor Depravity 3ba.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~Armor Depravity 3ba.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D62~Armor Depravity 3ba.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D64~Armor Depravity 3ba.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "packName": "NEFARAM | [J3] Elegant Explorer",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_51f5f127fbff990a2b38",
+      "name": "Elegant Explorer Leotard",
+      "items": [
+        {
+          "reference": "0x00080A~[J3] Elegant Explorer.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~[J3] Elegant Explorer.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[J3] Elegant Explorer.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[J3] Elegant Explorer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[J3] Elegant Explorer.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~[J3] Elegant Explorer.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~[J3] Elegant Explorer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e5dd839fd9b23b6fee8c",
+      "name": "Elegant Explorer Leotard Lewd",
+      "items": [
+        {
+          "reference": "0x000817~[J3] Elegant Explorer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

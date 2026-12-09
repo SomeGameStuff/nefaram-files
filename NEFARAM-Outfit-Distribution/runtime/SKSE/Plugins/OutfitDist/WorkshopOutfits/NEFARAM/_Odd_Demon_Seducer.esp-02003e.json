@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | [Odd] Demon Seducer",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_0b39e7c0f39cacfe1c5c",
+      "name": "[Odd] Demon Seducer Suit (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000809~[Odd] Demon Seducer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_26a41a31361b18e548da",
+      "name": "[Odd] Demon Seducer Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080A~[Odd] Demon Seducer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ec45e935a2d8680d521b",
+      "name": "[Odd] Demon Seducer Suit (Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081F~[Odd] Demon Seducer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c720d50d016dba95fcea",
+      "name": "[Odd] Demon Seducer Suit (Pink) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000820~[Odd] Demon Seducer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "packName": "NEFARAM | [COCO] Demon Shade",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_5e118430c8ae689c9353",
+      "name": "COCO Demon Eve Body Full C5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000811~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fc2aa6ad16d39a2ddbcd",
+      "name": "COCO Demon Eve Body Full 5",
+      "items": [
+        {
+          "reference": "0x000823~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO] Demon Shade.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Demon Shade.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000890~[COCO] Demon Shade.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_603ec2ce2d0f20cfb459",
+      "name": "COCO Demon Eve Body Full C4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000839~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0291ddb79fba81a368c4",
+      "name": "COCO Demon Eve Body Full 4",
+      "items": [
+        {
+          "reference": "0x00083F~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO] Demon Shade.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Demon Shade.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000890~[COCO] Demon Shade.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dd048eaccc75e33768fd",
+      "name": "COCO Demon Eve Body Full C3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000853~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_38a857a727d2418e5d63",
+      "name": "COCO Demon Eve Body Full 3",
+      "items": [
+        {
+          "reference": "0x000859~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO] Demon Shade.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Demon Shade.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000890~[COCO] Demon Shade.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5b52fa35f6e7dd40792b",
+      "name": "COCO Demon Eve Body Full C2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086D~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_47388aa859a034eabaa1",
+      "name": "COCO Demon Eve Body Full 2",
+      "items": [
+        {
+          "reference": "0x000873~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO] Demon Shade.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Demon Shade.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000890~[COCO] Demon Shade.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_00ecd1c6a941b1f81f71",
+      "name": "COCO Demon Eve Body Full C1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000893~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12e3110992848bc27c0d",
+      "name": "COCO Demon Eve Body Full 1",
+      "items": [
+        {
+          "reference": "0x00089C~[COCO] Demon Shade.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO] Demon Shade.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Demon Shade.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000890~[COCO] Demon Shade.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

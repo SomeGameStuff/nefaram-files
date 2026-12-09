@@ -1,0 +1,66 @@
+{
+  "packName": "NEFARAM | (SmolSaltLemon) Wine Duchess",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_438dfb1ca994e993456a",
+      "name": "Wine Duchess - Corset",
+      "items": [
+        {
+          "reference": "0x00080C~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080F~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_238540450ecff3d4e444",
+      "name": "Wine Duchess - Corset",
+      "items": [
+        {
+          "reference": "0x000831~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000837~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000834~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000833~(SmolSaltLemon) Wine Duchess.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "packName": "NEFARAM | [Rektas] Sanguine [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_d48e3386580367b68d89",
+      "name": "Sanguine - Dress 01",
+      "items": [
+        {
+          "reference": "0x000B7F~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE0~[Rektas] Sanguine [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE3~[Rektas] Sanguine [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BFC~[Rektas] Sanguine [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4c540d5b1a7e58f5314c",
+      "name": "Sanguine - Dress 02",
+      "items": [
+        {
+          "reference": "0x000BE5~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF5~[Rektas] Sanguine [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~[Rektas] Sanguine [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0ebaf60a8927c17897eb",
+      "name": "Sanguine - Dress 03",
+      "items": [
+        {
+          "reference": "0x000BF9~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f5efd84553fcb7e4a160",
+      "name": "Sanguine - Dress 04",
+      "items": [
+        {
+          "reference": "0x000BFA~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bac86425e46a32398641",
+      "name": "Sanguine - Top 01",
+      "items": [
+        {
+          "reference": "0x000C09~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE0~[Rektas] Sanguine [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE3~[Rektas] Sanguine [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BFC~[Rektas] Sanguine [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d2a9f6f87323bd6c239c",
+      "name": "Sanguine - Top 02",
+      "items": [
+        {
+          "reference": "0x000C0A~[Rektas] Sanguine [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF5~[Rektas] Sanguine [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BF2~[Rektas] Sanguine [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

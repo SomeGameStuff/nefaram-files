@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | Nordic Wanderer",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_083a9986e3becdfeb290",
+      "name": "Nordic Wanderer Armor",
+      "items": [
+        {
+          "reference": "0x000D63~Nordic Wanderer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000802~Nordic Wanderer.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000800~Nordic Wanderer.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~Nordic Wanderer.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "packName": "NEFARAM | [COCO] Ahri Uniforms",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_894065aa925f13144781",
+      "name": "[COCO] Ahri Top V",
+      "items": [
+        {
+          "reference": "0x000817~[COCO] Ahri Uniforms.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000897~[COCO] Ahri Uniforms.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088D~[COCO] Ahri Uniforms.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089B~[COCO] Ahri Uniforms.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_53ca8c51b1d5f7b76cf1",
+      "name": "[COCO] Ahri Top IV",
+      "items": [
+        {
+          "reference": "0x000829~[COCO] Ahri Uniforms.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000835~[COCO] Ahri Uniforms.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000833~[COCO] Ahri Uniforms.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000839~[COCO] Ahri Uniforms.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b92a23c43d515e3b545",
+      "name": "[COCO] Ahri Top III",
+      "items": [
+        {
+          "reference": "0x00083D~[COCO] Ahri Uniforms.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~[COCO] Ahri Uniforms.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000847~[COCO] Ahri Uniforms.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~[COCO] Ahri Uniforms.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c0d014c9bca7c6b47eea",
+      "name": "[COCO] Ahri Top II",
+      "items": [
+        {
+          "reference": "0x000851~[COCO] Ahri Uniforms.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~[COCO] Ahri Uniforms.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~[COCO] Ahri Uniforms.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~[COCO] Ahri Uniforms.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4c77f313ab06a1990023",
+      "name": "[COCO] Ahri Top I",
+      "items": [
+        {
+          "reference": "0x000873~[COCO] Ahri Uniforms.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000897~[COCO] Ahri Uniforms.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088D~[COCO] Ahri Uniforms.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00089B~[COCO] Ahri Uniforms.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

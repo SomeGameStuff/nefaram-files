@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | Obi's SkimpyDemonArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_7cff4efedaf8d161815f",
+      "name": "SkimpyDemonTop",
+      "items": [
+        {
+          "reference": "0x000005~Obi's SkimpyDemonArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

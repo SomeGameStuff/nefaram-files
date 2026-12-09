@@ -1,0 +1,288 @@
+{
+  "packName": "NEFARAM | [COCO] Fairy Queen",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ed2139e10cae0c9b753d",
+      "name": "[COCO] FQ Cloth Top 01",
+      "items": [
+        {
+          "reference": "0x000809~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082D~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_205a96b6d4369b411193",
+      "name": "[COCO] FQ Bra Metal 01",
+      "items": [
+        {
+          "reference": "0x000828~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000827~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082D~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bee25e631ee3a6602e99",
+      "name": "[COCO] FQ Cloth Top 04",
+      "items": [
+        {
+          "reference": "0x00083C~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000840~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000848~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0c43d6a71e728420b6be",
+      "name": "[COCO] FQ Bra Metal 04",
+      "items": [
+        {
+          "reference": "0x000849~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000840~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000848~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8084a8754850f8e19449",
+      "name": "[COCO] FQ Cloth Top 03",
+      "items": [
+        {
+          "reference": "0x00085C~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0aaad2f436bb516e9ffc",
+      "name": "[COCO] FQ Bra Metal 03",
+      "items": [
+        {
+          "reference": "0x000869~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_802c6ed1ede8a32af734",
+      "name": "[COCO] FQ Cloth Top 02",
+      "items": [
+        {
+          "reference": "0x00087C~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000880~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000892~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_356976361115fd2541ef",
+      "name": "[COCO] FQ Bra Metal 02",
+      "items": [
+        {
+          "reference": "0x000889~[COCO] Fairy Queen.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000880~[COCO] Fairy Queen.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000888~[COCO] Fairy Queen.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~[COCO] Fairy Queen.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000892~[COCO] Fairy Queen.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

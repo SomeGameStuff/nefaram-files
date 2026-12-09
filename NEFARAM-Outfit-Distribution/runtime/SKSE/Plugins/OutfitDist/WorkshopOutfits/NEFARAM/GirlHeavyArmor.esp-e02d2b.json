@@ -1,0 +1,228 @@
+{
+  "packName": "NEFARAM | GirlHeavyArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a2998553a1578a296a3d",
+      "name": "Iron Armor - Dress",
+      "items": [
+        {
+          "reference": "0x00081C~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b75028fb0b2db0d04c27",
+      "name": "Banded Iron Armor - Dress",
+      "items": [
+        {
+          "reference": "0x00081E~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081B~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081D~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f214393427ef75304ade",
+      "name": "Steel Armor - Blue Dress",
+      "items": [
+        {
+          "reference": "0x000820~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081F~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000821~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_968bc0dd84de77d4531a",
+      "name": "Steel Armor - Red Dress",
+      "items": [
+        {
+          "reference": "0x000822~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00081F~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000821~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4dd9620f2ca55ebdca08",
+      "name": "Blades Armor - Dress",
+      "items": [
+        {
+          "reference": "0x000824~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000823~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000825~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_29e573e33342970447dc",
+      "name": "Ebony Armor - Dress",
+      "items": [
+        {
+          "reference": "0x000827~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000826~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000828~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28f37405a1b2c9ae7cd9",
+      "name": "Wolf Armor - Dress",
+      "items": [
+        {
+          "reference": "0x00085D~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085E~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_85c9e3288fd97b6a305b",
+      "name": "Orcish Armor - Dress",
+      "items": [
+        {
+          "reference": "0x00086B~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086A~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086C~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2aeedfe5a20ad8994687",
+      "name": "Dwarven Armor - Dress",
+      "items": [
+        {
+          "reference": "0x00087E~GirlHeavyArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087D~GirlHeavyArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087F~GirlHeavyArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000880~GirlHeavyArmor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

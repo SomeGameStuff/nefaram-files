@@ -1,0 +1,2532 @@
+{
+  "packName": "NEFARAM | [Caenarvon] Cosplay Pack Gala",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_70155248375e63fc9a64",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Bloody Rose",
+      "items": [
+        {
+          "reference": "0x000A1A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_53d0cc0b18a64df6d921",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Celestine",
+      "items": [
+        {
+          "reference": "0x000C0E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_955de3e1dc3ef15d87c7",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Celestine (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C13~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_52796fd81a7cb1ed9c04",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Bloody Rose (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C17~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1fd405250589d23f307",
+      "name": "Cosplay Gala Gown 'Rosalina' - Strawberry (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C25~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5cd38f617f51f00d7776",
+      "name": "Cosplay Gala Gown 'Magnolia' - Dubai",
+      "items": [
+        {
+          "reference": "0x000C2A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aab8f91f29417405a8b4",
+      "name": "Cosplay Gala Gown 'Patricia' - Velvet (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C2C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e40a525651ed4a9262fe",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Seafoam",
+      "items": [
+        {
+          "reference": "0x000C32~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7a0c45cd6d1c14f1c6f8",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Seafoam (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C33~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7a4a98560b1074e85097",
+      "name": "Cosplay Gala Gown 'Signora' - Dior",
+      "items": [
+        {
+          "reference": "0x000C3A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_592dd51324653ab5bb47",
+      "name": "Cosplay Gala Gown 'Belladona' - Motherpearl (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C3C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f69ec700e3c8c467017d",
+      "name": "Cosplay Gala Gown 'Buckingham' - Clearsky",
+      "items": [
+        {
+          "reference": "0x000C42~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_40ad79c618a03e0c90fc",
+      "name": "Cosplay Gala Gown 'Manhattan' - Onyx Stars",
+      "items": [
+        {
+          "reference": "0x000C43~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c19182681afa399aec07",
+      "name": "Cosplay Gala Gown 'Manhattan' - Onyx Stars (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C44~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_162bfea8daefe0edb785",
+      "name": "Cosplay Gala Gown 'Mandarin' - Blackforest (Lewd)",
+      "items": [
+        {
+          "reference": "0x000C4B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6df2890bdc39d0ebce69",
+      "name": "Cosplay Gala Gown 'Hellene' - Athenian",
+      "items": [
+        {
+          "reference": "0x000C4C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8b46922a8d3fc853508e",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Onyx Stars",
+      "items": [
+        {
+          "reference": "0x000D5C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_61667ce9302476eb7549",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Dior",
+      "items": [
+        {
+          "reference": "0x000D5D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_86cbb583b697ccca009a",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Golden Order",
+      "items": [
+        {
+          "reference": "0x000D5E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_40f57dc98e358e417bca",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Amber",
+      "items": [
+        {
+          "reference": "0x000D5F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ccb9b162ad2acd1d8acc",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Athenian",
+      "items": [
+        {
+          "reference": "0x000D60~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_94b9b022cbe00113d243",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Onyx Stars (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D61~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2fd5a2f40faeabc0dfc8",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Dior (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D62~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_95811e6f1985663f617f",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Golden Order (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D63~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bd6318afff3822dcdba6",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Amber (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D64~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3470011f2cd915048377",
+      "name": "Cosplay Gala Gown 'Saturnalia' - Athenian (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D65~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2c4a607da9333b37bb61",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Sylvervine",
+      "items": [
+        {
+          "reference": "0x000D66~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_36cb274d88ccc14e24a8",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Vermilion Garden",
+      "items": [
+        {
+          "reference": "0x000D67~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dd8f1f1e6a19a625f0bc",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - YorHa",
+      "items": [
+        {
+          "reference": "0x000D68~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e392f27e17c69dc3a42f",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Neokitsch",
+      "items": [
+        {
+          "reference": "0x000D69~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_93d7855cee31b802525c",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Golden Order",
+      "items": [
+        {
+          "reference": "0x000D6A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f53d213043a895631f07",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Sylvervine (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D6B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3f07688520397be6bf2c",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Vermilion Garden (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D6C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_134b4d5c512893e82059",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - YorHa (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D6D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96091f187d61109eba91",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Neokitsch (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D6E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_036c442f49d0478d0da7",
+      "name": "Cosplay Gala Gown 'Thorn Princess' - Golden Order (Lewd)",
+      "items": [
+        {
+          "reference": "0x000D6F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C51~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_83ac98561e77adfe496b",
+      "name": "Cosplay Gala Gown 'Rosalina' - Bloody Rose (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DAB~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5e0a5b482e7e339f31ab",
+      "name": "Cosplay Gala Gown 'Rosalina' - Seafoam (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DAC~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c67ceaa004cdc5f0cc1b",
+      "name": "Cosplay Gala Gown 'Rosalina' - Rosemarry (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DAD~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_600471b3f23fd0eaaf59",
+      "name": "Cosplay Gala Gown 'Rosalina' - Faraday (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DAE~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ddd15831fbe043fcb4f8",
+      "name": "Cosplay Gala Gown 'Rosalina' - Dreamcore (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DAF~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D24~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d06de584778bc3cc292a",
+      "name": "Cosplay Gala Gown 'Magnolia' - Blackforest",
+      "items": [
+        {
+          "reference": "0x000DB0~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8fd3cf8803d569ebfb84",
+      "name": "Cosplay Gala Gown 'Magnolia' - Ivory",
+      "items": [
+        {
+          "reference": "0x000DB1~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b3e42cf281b3c010674c",
+      "name": "Cosplay Gala Gown 'Magnolia' - Allsunday",
+      "items": [
+        {
+          "reference": "0x000DB2~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b2e41ef40c01e724e317",
+      "name": "Cosplay Gala Gown 'Magnolia' - YorHa",
+      "items": [
+        {
+          "reference": "0x000DB3~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4dbe085605e26e34ba7d",
+      "name": "Cosplay Gala Gown 'Magnolia' - Dreamcore",
+      "items": [
+        {
+          "reference": "0x000DB4~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D24~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e2e21799c55bbcc5ec4d",
+      "name": "Cosplay Gala Gown 'Patricia' - Niore (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DE2~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_85fbdcd226b1eef796a8",
+      "name": "Cosplay Gala Gown 'Patricia' - Cerulean (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DE3~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e661364c0cb048a6e160",
+      "name": "Cosplay Gala Gown 'Patricia' - Allsunday (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DE4~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9ba2bda5556bd65f1ebb",
+      "name": "Cosplay Gala Gown 'Patricia' - Faraday (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DE5~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_52c8ea203d4cebb6fe9f",
+      "name": "Cosplay Gala Gown 'Patricia' - Golden Order (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DE6~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0eba2092b181662d1287",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Cinnabar",
+      "items": [
+        {
+          "reference": "0x000DEC~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ecf00b55c84008e6cbcc",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Emerald",
+      "items": [
+        {
+          "reference": "0x000DED~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_add29742db36e42237e1",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Nightveil",
+      "items": [
+        {
+          "reference": "0x000DEE~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12689bcf401babba9622",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Royal Icing",
+      "items": [
+        {
+          "reference": "0x000DEF~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8fe6d56fb1b4062b44f3",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Soiedoree",
+      "items": [
+        {
+          "reference": "0x000DF0~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79ac95ecbc78ed2596e2",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Cinnabar (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DF1~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_478dce75033a9e625d0c",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Emerald (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DF2~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cdda94b19f9aa29bb6cc",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Nightveil (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DF3~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2a86d82772821c7e3ae4",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Royal Icing (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DF4~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67857b36c5dfe5fe8fb3",
+      "name": "Cosplay Gala Gown 'Meeresbrise' - Soiedoree (Lewd)",
+      "items": [
+        {
+          "reference": "0x000DF5~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2005d2c666ab13a18eef",
+      "name": "Cosplay Gala Gown 'Signora' - Faraday",
+      "items": [
+        {
+          "reference": "0x000E55~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e389dba741a3fd1fdc76",
+      "name": "Cosplay Gala Gown 'Signora' - Celestine",
+      "items": [
+        {
+          "reference": "0x000E56~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7a07b46bc623a1937f5f",
+      "name": "Cosplay Gala Gown 'Signora' - Snapdragon",
+      "items": [
+        {
+          "reference": "0x000E57~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_180de0da20daa8b3061c",
+      "name": "Cosplay Gala Gown 'Signora' - Star Sea",
+      "items": [
+        {
+          "reference": "0x000E58~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96d3e103e6ee32008d26",
+      "name": "Cosplay Gala Gown 'Signora' - Sacramento",
+      "items": [
+        {
+          "reference": "0x000E59~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c1cb3714c013344ab59e",
+      "name": "Cosplay Gala Gown 'Belladona' - Sangria (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E65~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f93b9a23f8d1470f5b51",
+      "name": "Cosplay Gala Gown 'Belladona' - Neokitsch (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E66~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_29bf2c36a5c0cae830fa",
+      "name": "Cosplay Gala Gown 'Belladona' - Sarcelle (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E67~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c426c3a24ba05154202a",
+      "name": "Cosplay Gala Gown 'Belladona' - Mariee (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E68~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c87273a6d0dd525d57cb",
+      "name": "Cosplay Gala Gown 'Belladona' - Safari (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E69~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d519c345f41d9f42467e",
+      "name": "Cosplay Gala Gown 'Buckingham' - Chateau Maid",
+      "items": [
+        {
+          "reference": "0x000E6A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3c60101764d40f2c7019",
+      "name": "Cosplay Gala Gown 'Buckingham' - Bloody Maiden",
+      "items": [
+        {
+          "reference": "0x000E6B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_20933f8bbc9bfca12187",
+      "name": "Cosplay Gala Gown 'Buckingham' - Slava",
+      "items": [
+        {
+          "reference": "0x000E6C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5b9974adf590229b2f07",
+      "name": "Cosplay Gala Gown 'Buckingham' - Bavarian",
+      "items": [
+        {
+          "reference": "0x000E6D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4e1951728941a15d0724",
+      "name": "Cosplay Gala Gown 'Buckingham' - Elizabeth",
+      "items": [
+        {
+          "reference": "0x000E6E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ebf44d40e5529dc5114a",
+      "name": "Cosplay Gala Gown 'Manhattan' - Dubai",
+      "items": [
+        {
+          "reference": "0x000E6F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1cad3a4f1c6f5eced708",
+      "name": "Cosplay Gala Gown 'Manhattan' - Pomegranate",
+      "items": [
+        {
+          "reference": "0x000E70~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55a2e6e00f03625bb29e",
+      "name": "Cosplay Gala Gown 'Manhattan' - Sarcelle",
+      "items": [
+        {
+          "reference": "0x000E71~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7318f76eb5460566cfc8",
+      "name": "Cosplay Gala Gown 'Manhattan' - Dentelle",
+      "items": [
+        {
+          "reference": "0x000E72~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5875523e450c153384eb",
+      "name": "Cosplay Gala Gown 'Manhattan' - Golden Order",
+      "items": [
+        {
+          "reference": "0x000E73~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c6a1d09e1aaf4ae40e70",
+      "name": "Cosplay Gala Gown 'Manhattan' - Dubai (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E74~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8f8927d19dad8b42aa4d",
+      "name": "Cosplay Gala Gown 'Manhattan' - Pomegranate (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E75~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d299d43fe3b3e3b65ab5",
+      "name": "Cosplay Gala Gown 'Manhattan' - Sarcelle (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E76~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_48ae315105d04e7b3c61",
+      "name": "Cosplay Gala Gown 'Manhattan' - Dentelle (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E77~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_04fa2190e378f44b9cb7",
+      "name": "Cosplay Gala Gown 'Manhattan' - Golden Order (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E78~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82f6065f15350df8b44a",
+      "name": "Cosplay Gala Gown 'Mandarin' - Thundercloud (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E7E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d55e9d1f357366b4c85",
+      "name": "Cosplay Gala Gown 'Mandarin' - Vermillion (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E7F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_32825b7ff7f8459ecdd8",
+      "name": "Cosplay Gala Gown 'Mandarin' - Thousand Dews (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E80~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7bb89048ff7d473128c3",
+      "name": "Cosplay Gala Gown 'Mandarin' - Silverleaf (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E81~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67eb9ea9b8e7b25e4567",
+      "name": "Cosplay Gala Gown 'Mandarin' - Golden Order (Lewd)",
+      "items": [
+        {
+          "reference": "0x000E82~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_58f832625a0c4e66b94f",
+      "name": "Cosplay Gala Gown 'Hellene' - Asgardian",
+      "items": [
+        {
+          "reference": "0x000E84~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_276db0892ab351968317",
+      "name": "Cosplay Gala Gown 'Hellene' - Arabian",
+      "items": [
+        {
+          "reference": "0x000E85~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2639fea5e304f23b8c84",
+      "name": "Cosplay Gala Gown 'Hellene' - Phoenician",
+      "items": [
+        {
+          "reference": "0x000E86~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ed9a9fe971970eb63d47",
+      "name": "Cosplay Gala Gown 'Hellene' - Golden Order",
+      "items": [
+        {
+          "reference": "0x0166FD~Skyrim.esm",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E87~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E8C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B6E~pantiesofskyrim.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080F~Vanilla Chokers and Earrings [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000BE2~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~KSWigsSMP.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~[full_inu] Queen Marika's Dress.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_99fbc5e7db38a835b8c6",
+      "name": "Cosplay Gala Gown 'Hellene' - Faraday",
+      "items": [
+        {
+          "reference": "0x000E88~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d6f8c41725a507154543",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Blanche",
+      "items": [
+        {
+          "reference": "0x000EAE~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D23~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2e97b7270d00a13dc2ca",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Stripe",
+      "items": [
+        {
+          "reference": "0x000EFB~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F0A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F14~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9d80bfd6ea9290c18b04",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Noire",
+      "items": [
+        {
+          "reference": "0x000EFC~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000B54~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a4b8814a59c27c925d9d",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Black Forest",
+      "items": [
+        {
+          "reference": "0x000EFD~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_06bfae979f5d030f55ff",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Crimson",
+      "items": [
+        {
+          "reference": "0x000EFE~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F0E~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000F18~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_77af7a894ec56fcf8e8c",
+      "name": "Cosplay Gala Tuxedo Dress Shirt - Dior",
+      "items": [
+        {
+          "reference": "0x000EFF~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_608045ae47790b975802",
+      "name": "Cosplay Gala Gown 'Rosalina' - Strawberry",
+      "items": [
+        {
+          "reference": "0x000C24~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_146f0582b3d167cd2aa9",
+      "name": "Cosplay Gala Gown 'Patricia' - Velvet",
+      "items": [
+        {
+          "reference": "0x000C2B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a8850f114ece6ff131b9",
+      "name": "Cosplay Gala Gown 'Belladona' - Motherpearl",
+      "items": [
+        {
+          "reference": "0x000C3B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_267f3d2c82b6309699a3",
+      "name": "Cosplay Gala Gown 'Mandarin' - Blackforest",
+      "items": [
+        {
+          "reference": "0x000C4A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e85c105f49ad896202a2",
+      "name": "Cosplay Gala Gown 'Rosalina' - Bloody Rose",
+      "items": [
+        {
+          "reference": "0x000DA6~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82433e2a258ec9d99672",
+      "name": "Cosplay Gala Gown 'Rosalina' - Seafoam",
+      "items": [
+        {
+          "reference": "0x000DA7~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1ba276449755f65eaa0d",
+      "name": "Cosplay Gala Gown 'Rosalina' - Rosemarry",
+      "items": [
+        {
+          "reference": "0x000DA8~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6497f51b2681068a16e1",
+      "name": "Cosplay Gala Gown 'Rosalina' - Faraday",
+      "items": [
+        {
+          "reference": "0x000DA9~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_01b876f52d7cfa8ecde4",
+      "name": "Cosplay Gala Gown 'Rosalina' - Dreamcore",
+      "items": [
+        {
+          "reference": "0x000DAA~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D24~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cccc90c14e503d7eec70",
+      "name": "Cosplay Gala Gown 'Patricia' - Niore",
+      "items": [
+        {
+          "reference": "0x000DDD~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d538f2d349f2ccf152ac",
+      "name": "Cosplay Gala Gown 'Patricia' - Cerulean",
+      "items": [
+        {
+          "reference": "0x000DDE~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fcca9bb0ba65ae011216",
+      "name": "Cosplay Gala Gown 'Patricia' - Allsunday",
+      "items": [
+        {
+          "reference": "0x000DDF~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3f15b231049d72fb613a",
+      "name": "Cosplay Gala Gown 'Patricia' - Faraday",
+      "items": [
+        {
+          "reference": "0x000DE0~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6036e971a24752a8e472",
+      "name": "Cosplay Gala Gown 'Patricia' - Golden Order",
+      "items": [
+        {
+          "reference": "0x000DE1~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a4ee1b9ae595174e23f9",
+      "name": "Cosplay Gala Gown 'Belladona' - Sangria",
+      "items": [
+        {
+          "reference": "0x000E5F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_743bc15c4b7686b88fa9",
+      "name": "Cosplay Gala Gown 'Belladona' - Neokitsch",
+      "items": [
+        {
+          "reference": "0x000E60~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_631da57540cde7aa2edd",
+      "name": "Cosplay Gala Gown 'Belladona' - Sarcelle",
+      "items": [
+        {
+          "reference": "0x000E61~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ede9cd9a564803f11e47",
+      "name": "Cosplay Gala Gown 'Belladona' - Mariee",
+      "items": [
+        {
+          "reference": "0x000E62~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ae41061929ad8d7c51d5",
+      "name": "Cosplay Gala Gown 'Belladona' - Safari",
+      "items": [
+        {
+          "reference": "0x000E63~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_60093388c8b58228af9b",
+      "name": "Cosplay Gala Gown 'Mandarin' - Thundercloud",
+      "items": [
+        {
+          "reference": "0x000E79~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d07a85f67812e2bae372",
+      "name": "Cosplay Gala Gown 'Mandarin' - Vermillion",
+      "items": [
+        {
+          "reference": "0x000E7A~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_82dae81136908b6c5444",
+      "name": "Cosplay Gala Gown 'Mandarin' - Thousand Dews",
+      "items": [
+        {
+          "reference": "0x000E7B~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_510651fc08ac43bccfd4",
+      "name": "Cosplay Gala Gown 'Mandarin' - Silverleaf",
+      "items": [
+        {
+          "reference": "0x000E7C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_14c3230200ee52d7ffe3",
+      "name": "Cosplay Gala Gown 'Mandarin' - Golden Order",
+      "items": [
+        {
+          "reference": "0x000E8C~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E7D~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000CEA~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C53~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C1F~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000C21~[Caenarvon] Cosplay Pack Gala.esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

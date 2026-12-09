@@ -1,0 +1,438 @@
+{
+  "packName": "NEFARAM | [COCO] Scarlet Rose",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_d1a26a51153b79ddd465",
+      "name": "[COCO] Scarlet Rose Bra 1B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008A9~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AB~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4bb0028e1740313f8fa9",
+      "name": "[COCO] Scarlet Rose Bra V2 1B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AD~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AB~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b563f1a754f5c056c368",
+      "name": "[COCO] Scarlet Rose Bra 2B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B3~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B5~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9c5a5e1d70fae3f87541",
+      "name": "[COCO] Scarlet Rose Bra V2 2B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B7~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008B5~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2e395de5da64d7706da5",
+      "name": "[COCO] Scarlet Rose Bra 3B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008BD~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C1~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C7~[COCO] Scarlet Rose.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bf79c5ba2380e781a77b",
+      "name": "[COCO] Scarlet Rose Bra V2 3B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008C9~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C1~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C5~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C7~[COCO] Scarlet Rose.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_70efc77bd279f458e1b6",
+      "name": "[COCO] Scarlet Rose Bra 4B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008D5~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_595f2e272ecac8bd8e14",
+      "name": "[COCO] Scarlet Rose Bra V2 4B [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008D9~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f08e7380e44467597e5e",
+      "name": "[COCO] Scarlet Rose Bra 1",
+      "items": [
+        {
+          "reference": "0x0008E2~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F3~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F7~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[COCO] Scarlet Rose.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_63c7d56307a227e01a63",
+      "name": "[COCO] Scarlet Rose Bra V2 1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000905~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000909~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3a75bd072fa26e27a0a1",
+      "name": "[COCO] Scarlet Rose Bra 2",
+      "items": [
+        {
+          "reference": "0x000911~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F3~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F7~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[COCO] Scarlet Rose.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_76062bb5434012ac42be",
+      "name": "[COCO] Scarlet Rose Bra V2 2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000923~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000909~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c5e8e7b9f4013df14166",
+      "name": "[COCO] Scarlet Rose Bra 3",
+      "items": [
+        {
+          "reference": "0x00092F~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F3~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F7~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[COCO] Scarlet Rose.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_48fa75261757ba687620",
+      "name": "[COCO] Scarlet Rose Bra V2 3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00093D~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000909~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_868dd97e77bede3751ec",
+      "name": "[COCO] Scarlet Rose Bra 4",
+      "items": [
+        {
+          "reference": "0x000949~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F3~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008F7~[COCO] Scarlet Rose.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008E8~[COCO] Scarlet Rose.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7e91e7a6c79e751247f5",
+      "name": "[COCO] Scarlet Rose Bra V2 4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000957~[COCO] Scarlet Rose.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000909~[COCO] Scarlet Rose.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

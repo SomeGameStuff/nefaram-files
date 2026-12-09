@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | H4NK's Quenched Leathers 3BA",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_4dfe75803167bad5523f",
+      "name": "H4NK's Quenched Leathers [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D64~H4NK's Quenched Leathers 3BA.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

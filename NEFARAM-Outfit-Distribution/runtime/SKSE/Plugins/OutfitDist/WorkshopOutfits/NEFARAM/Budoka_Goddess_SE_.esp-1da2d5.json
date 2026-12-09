@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | Budoka Goddess [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_114062e73c0716e8d7f6",
+      "name": "Budoka Bodice [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D69~Budoka Goddess [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

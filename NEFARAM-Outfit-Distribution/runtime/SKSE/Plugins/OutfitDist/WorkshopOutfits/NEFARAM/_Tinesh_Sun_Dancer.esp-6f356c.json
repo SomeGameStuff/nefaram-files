@@ -1,0 +1,48 @@
+{
+  "packName": "NEFARAM | [Tinesh] Sun Dancer",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_f5c0beb44fda09fee2be",
+      "name": "Sun Dancer Wrap [pairing review]",
+      "items": [
+        {
+          "reference": "0x000800~[Tinesh] Sun Dancer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f4c1e693af7fedf4f91e",
+      "name": "Sun Dancer Sheer Wrap [pairing review]",
+      "items": [
+        {
+          "reference": "0x00080C~[Tinesh] Sun Dancer.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[Tinesh] Sun Dancer.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6558 @@
+{
+  "packName": "NEFARAM | VtawWardrobe5",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_7d8cbaf1184941791698",
+      "name": "Vtaw WD5 Adventurer - Top",
+      "items": [
+        {
+          "reference": "0x000818~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ca43f0f6b1fe52565d1",
+      "name": "Vtaw WD5 Adventurer - Top (Black)",
+      "items": [
+        {
+          "reference": "0x000819~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c57e995aac28b424ed7f",
+      "name": "Vtaw WD5 Adventurer - Top (Brown)",
+      "items": [
+        {
+          "reference": "0x00081A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2deea0c06d54c44cff27",
+      "name": "Vtaw WD5 Adventurer - Top (Latex)",
+      "items": [
+        {
+          "reference": "0x00081B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8b392d3869c255cdb19f",
+      "name": "Vtaw WD5 Adventurer - Top (Red)",
+      "items": [
+        {
+          "reference": "0x00081C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000815~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a8032662ad4babea5c4b",
+      "name": "Vtaw WD5 Adventurer - Top (Vault)",
+      "items": [
+        {
+          "reference": "0x00081D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000812~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b6b80a3c03f8ced74c30",
+      "name": "Vtaw WD5 Blouse [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9adf4289e9caa3e1664e",
+      "name": "Vtaw WD5 Blouse (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f5b8bc4454e39b65adb0",
+      "name": "Vtaw WD5 Blouse (Flannel) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000820~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C6~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7717a8620ae78fa1f956",
+      "name": "Vtaw WD5 Blouse (Floral) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000821~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dad43a7def20da264916",
+      "name": "Vtaw WD5 Blouse (Knit) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000822~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_46520aa38923410f245c",
+      "name": "Vtaw WD5 Blouse (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000823~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_62d9b52a46a89f015d8f",
+      "name": "Vtaw WD5 Blouse (Latex)",
+      "items": [
+        {
+          "reference": "0x000824~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a53944c8cecdbbb16c86",
+      "name": "Vtaw WD5 Blouse (Leather Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000825~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C8~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f3de89d91159e6dbee31",
+      "name": "Vtaw WD5 Blouse (Leather Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000826~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C9~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6716d03528e94c356651",
+      "name": "Vtaw WD5 Blouse (Stripes) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000827~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e66a7c4d5eb818b02cf",
+      "name": "Vtaw WD5 Blouse (Torn) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000828~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ad84adb5e6b0c98b994d",
+      "name": "Vtaw WD5 Blouse Open [pairing review]",
+      "items": [
+        {
+          "reference": "0x000829~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_30dd2b82983531690101",
+      "name": "Vtaw WD5 Blouse Open (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d6559f1324a7567595f1",
+      "name": "Vtaw WD5 Blouse Open (Flannel) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C6~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_13bacefc542cfcd0b456",
+      "name": "Vtaw WD5 Blouse Open (Floral) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fe1bfb88e53f2a55480a",
+      "name": "Vtaw WD5 Blouse Open (Knit) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4b0a2013fc631698ae81",
+      "name": "Vtaw WD5 Blouse Open (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5bd2069fd64e4ec600a2",
+      "name": "Vtaw WD5 Blouse Open (Latex)",
+      "items": [
+        {
+          "reference": "0x00082F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_86dce2a553c5bc403fc9",
+      "name": "Vtaw WD5 Blouse Open (Leather Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000830~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C8~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f671d1824f7eb25a1fb8",
+      "name": "Vtaw WD5 Blouse Open (Leather Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000831~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C9~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3d41a922234f6acdd965",
+      "name": "Vtaw WD5 Blouse Open (Stripes) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000832~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ba5779cc5777368b4358",
+      "name": "Vtaw WD5 Blouse Open (Torn) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000833~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4ce055f77589a1754b06",
+      "name": "Vtaw WD5 Blouse Open Translucent [pairing review]",
+      "items": [
+        {
+          "reference": "0x000834~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f5c43d277aa6ff149957",
+      "name": "Vtaw WD5 Blouse Open Translucent (Damage) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000835~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4410fc605ab202ea55bd",
+      "name": "Vtaw WD5 Blouse Open Translucent (Lace 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000836~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d6e1be8d7736a239beb8",
+      "name": "Vtaw WD5 Blouse Open Translucent (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000837~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96f129c2be9d1cb17f31",
+      "name": "Vtaw WD5 Blouse Open Translucent (Wet) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000838~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3e7472b3e04c291dfd31",
+      "name": "Vtaw WD5 Blouse Translucent [pairing review]",
+      "items": [
+        {
+          "reference": "0x000839~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5e47f5381fe3619a671f",
+      "name": "Vtaw WD5 Blouse Translucent (Damage) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d3629319fbbe52588fc",
+      "name": "Vtaw WD5 Blouse Translucent (Lace 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6c557b60c8999018bcad",
+      "name": "Vtaw WD5 Blouse Translucent (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_45dc6c7916be5d78cd78",
+      "name": "Vtaw WD5 Blouse Translucent (Wet) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000963~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_22d2bd3fbc33ea449b2b",
+      "name": "Vtaw WD5 Bodysuit",
+      "items": [
+        {
+          "reference": "0x00083E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_075b035d79f6a789de7c",
+      "name": "Vtaw WD5 Bodysuit (Brown)",
+      "items": [
+        {
+          "reference": "0x00083F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084A~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4fc794670f7dc98c6f34",
+      "name": "Vtaw WD5 Bodysuit (Cyber)",
+      "items": [
+        {
+          "reference": "0x000840~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e540d35cacb01d380126",
+      "name": "Vtaw WD5 Bodysuit (Fabric)",
+      "items": [
+        {
+          "reference": "0x000841~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b93b202ecf31ae8bbc7",
+      "name": "Vtaw WD5 Bodysuit (Institute)",
+      "items": [
+        {
+          "reference": "0x000842~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_760bd3c03fd972ad8571",
+      "name": "Vtaw WD5 Bodysuit (Latex)",
+      "items": [
+        {
+          "reference": "0x000843~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_81483a706fed7e7b14a9",
+      "name": "Vtaw WD5 Bodysuit (Metal)",
+      "items": [
+        {
+          "reference": "0x000844~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cc847c2789f4a55adfbf",
+      "name": "Vtaw WD5 Bodysuit (Nano)",
+      "items": [
+        {
+          "reference": "0x000845~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_45a01417b7e7ccd71d81",
+      "name": "Vtaw WD5 Bodysuit (Stripe)",
+      "items": [
+        {
+          "reference": "0x000846~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28de8d11e69a93a70acf",
+      "name": "Vtaw WD5 Bodysuit (Vault)",
+      "items": [
+        {
+          "reference": "0x000847~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2340f522709cc41e2ff1",
+      "name": "Vtaw WD5 Bodysuit (White)",
+      "items": [
+        {
+          "reference": "0x000848~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a618e1c7e279f1ad069f",
+      "name": "Vtaw WD5 Bodysuit No Arm [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67717a82292b35b0e37f",
+      "name": "Vtaw WD5 Bodysuit No Arm (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00086B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eafffaceaa6838a92f19",
+      "name": "Vtaw WD5 Bodysuit No Arm (Cyber)",
+      "items": [
+        {
+          "reference": "0x00086C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4f35d14731fd2f0788e4",
+      "name": "Vtaw WD5 Bodysuit No Arm (Fabric)",
+      "items": [
+        {
+          "reference": "0x00086D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5411a03a55aa57bbca7c",
+      "name": "Vtaw WD5 Bodysuit No Arm (Institute)",
+      "items": [
+        {
+          "reference": "0x00086E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_db4f683342caacef7cc5",
+      "name": "Vtaw WD5 Bodysuit No Arm (Latex)",
+      "items": [
+        {
+          "reference": "0x00086F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d7f51741b4d80218e33",
+      "name": "Vtaw WD5 Bodysuit No Arm (Metal)",
+      "items": [
+        {
+          "reference": "0x000870~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d84656ca194c57629d99",
+      "name": "Vtaw WD5 Bodysuit No Arm (Nano)",
+      "items": [
+        {
+          "reference": "0x000871~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4888c2505abb4fd7698b",
+      "name": "Vtaw WD5 Bodysuit No Arm (Stripe)",
+      "items": [
+        {
+          "reference": "0x000872~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_70544b420bd39385a1f1",
+      "name": "Vtaw WD5 Bodysuit No Arm (Vault)",
+      "items": [
+        {
+          "reference": "0x000873~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3197eabd2900a4a9dadf",
+      "name": "Vtaw WD5 Bodysuit No Arm (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000874~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fa5d03740d777ba16f4f",
+      "name": "Vtaw WD5 Bodysuit V1 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000875~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_705a7948794f957e5e73",
+      "name": "Vtaw WD5 Bodysuit V1 (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000876~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a96b3fe5783f7d5ae29b",
+      "name": "Vtaw WD5 Bodysuit V1 (Cyber)",
+      "items": [
+        {
+          "reference": "0x000877~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_97b5f06b14144543bdd5",
+      "name": "Vtaw WD5 Bodysuit V1 (Fabric)",
+      "items": [
+        {
+          "reference": "0x000878~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_546f565afb3b5d1ca532",
+      "name": "Vtaw WD5 Bodysuit V1 (Institute)",
+      "items": [
+        {
+          "reference": "0x000879~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b12ae6f9562d0f974bc7",
+      "name": "Vtaw WD5 Bodysuit V1 (Latex)",
+      "items": [
+        {
+          "reference": "0x00087A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2ec42709dbfb021c5408",
+      "name": "Vtaw WD5 Bodysuit V1 (Metal)",
+      "items": [
+        {
+          "reference": "0x00087B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e309754ea2e01ca71c4c",
+      "name": "Vtaw WD5 Bodysuit V1 (Nano)",
+      "items": [
+        {
+          "reference": "0x00087C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7eba2447c8a1d658c80d",
+      "name": "Vtaw WD5 Bodysuit V1 (Stripe)",
+      "items": [
+        {
+          "reference": "0x00087D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9134ed8475a3d795311d",
+      "name": "Vtaw WD5 Bodysuit V1 (Vault)",
+      "items": [
+        {
+          "reference": "0x00087E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cbef730202c6c4e92f25",
+      "name": "Vtaw WD5 Bodysuit V1 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00087F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4b80f01ff731e319529e",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm [pairing review]",
+      "items": [
+        {
+          "reference": "0x000880~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_54d44e2591ba18297050",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000881~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6c3672258383f9c0ef73",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Cyber)",
+      "items": [
+        {
+          "reference": "0x000882~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b6bb67ca549f01bc7a9c",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Fabric)",
+      "items": [
+        {
+          "reference": "0x000883~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_014a27658afa7901a83d",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Institute)",
+      "items": [
+        {
+          "reference": "0x000884~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eeef92403ed176019f07",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Latex)",
+      "items": [
+        {
+          "reference": "0x000885~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d5ad39400ec1484ba9e3",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Metal)",
+      "items": [
+        {
+          "reference": "0x000886~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3395ecab68853f480783",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Nano)",
+      "items": [
+        {
+          "reference": "0x000887~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf627a64f846b4b93d83",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Stripe)",
+      "items": [
+        {
+          "reference": "0x000888~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_59c3cb35c80a4f233f4a",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (Vault)",
+      "items": [
+        {
+          "reference": "0x000889~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_787cd75abd70c9e7234e",
+      "name": "Vtaw WD5 Bodysuit V1 No Arm (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00088A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f218fccd1c085e25eaea",
+      "name": "Vtaw WD5 Bodysuit V3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x00088B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_46e5828df5a279373482",
+      "name": "Vtaw WD5 Bodysuit V3 (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00088C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bb3cff168cec53dee083",
+      "name": "Vtaw WD5 Bodysuit V3 (Cyber)",
+      "items": [
+        {
+          "reference": "0x00088D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f00e8d5f3d73c1b91843",
+      "name": "Vtaw WD5 Bodysuit V3 (Fabric)",
+      "items": [
+        {
+          "reference": "0x00088E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9282599c0b1b985cbe8f",
+      "name": "Vtaw WD5 Bodysuit V3 (Institute)",
+      "items": [
+        {
+          "reference": "0x00088F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0bfb23d8dd6a52e78ec8",
+      "name": "Vtaw WD5 Bodysuit V3 (Latex)",
+      "items": [
+        {
+          "reference": "0x000890~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_01d5c0ad296350b0f1f1",
+      "name": "Vtaw WD5 Bodysuit V3 (Metal)",
+      "items": [
+        {
+          "reference": "0x000891~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c5f7e6ecd3637fc6388e",
+      "name": "Vtaw WD5 Bodysuit V3 (Nano)",
+      "items": [
+        {
+          "reference": "0x000892~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5bf389be54cf3327809d",
+      "name": "Vtaw WD5 Bodysuit V3 (Stripe)",
+      "items": [
+        {
+          "reference": "0x000893~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_43be6e9ed00d59b8a8c1",
+      "name": "Vtaw WD5 Bodysuit V3 (Vault)",
+      "items": [
+        {
+          "reference": "0x000894~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_975eb39307bb7c4f800a",
+      "name": "Vtaw WD5 Bodysuit V3 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000895~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0976f12ff30916542bbe",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm [pairing review]",
+      "items": [
+        {
+          "reference": "0x000896~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_249346790bbc7b7e4c6b",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000897~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1c961ef1801742694766",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Cyber)",
+      "items": [
+        {
+          "reference": "0x000898~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eab0533af12610ba61b0",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Fabric)",
+      "items": [
+        {
+          "reference": "0x000899~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2750c2228eae6cfe86ac",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Institute)",
+      "items": [
+        {
+          "reference": "0x00089A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b8ce05079bc16e46bb59",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Latex)",
+      "items": [
+        {
+          "reference": "0x00089B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_691d2041f1f5b55875a4",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Metal)",
+      "items": [
+        {
+          "reference": "0x00089C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_36c81bde8dfd70357463",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Nano)",
+      "items": [
+        {
+          "reference": "0x00089D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b4d55a317e98045bad7e",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Stripe)",
+      "items": [
+        {
+          "reference": "0x00089E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8c7788e70404f5f78a30",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (Vault)",
+      "items": [
+        {
+          "reference": "0x00089F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5849adc517bc590c5272",
+      "name": "Vtaw WD5 Bodysuit V3 No Arm (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008A0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_daa997a45dd3bc0e70ea",
+      "name": "Vtaw WD5 Bodysuit V4 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008A1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f918053fe9d6450be2a8",
+      "name": "Vtaw WD5 Bodysuit V4 (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008A2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_424865cb77de06f16f6f",
+      "name": "Vtaw WD5 Bodysuit V4 (Cyber)",
+      "items": [
+        {
+          "reference": "0x0008A3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0f604257f3f2df9ad7b5",
+      "name": "Vtaw WD5 Bodysuit V4 (Fabric)",
+      "items": [
+        {
+          "reference": "0x0008A4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c878348d152109f1fe24",
+      "name": "Vtaw WD5 Bodysuit V4 (Institute)",
+      "items": [
+        {
+          "reference": "0x0008A5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2aeb9268f1a15d459bc6",
+      "name": "Vtaw WD5 Bodysuit V4 (Latex)",
+      "items": [
+        {
+          "reference": "0x0008A6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4da0f9dd7dfcd806841a",
+      "name": "Vtaw WD5 Bodysuit V4 (Metal)",
+      "items": [
+        {
+          "reference": "0x0008A7~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8032d5a4d2f2ba11ba8d",
+      "name": "Vtaw WD5 Bodysuit V4 (Nano)",
+      "items": [
+        {
+          "reference": "0x0008A8~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_91a1f2458229fda75f65",
+      "name": "Vtaw WD5 Bodysuit V4 (Stripe)",
+      "items": [
+        {
+          "reference": "0x0008A9~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ca866effea114ce3f0ba",
+      "name": "Vtaw WD5 Bodysuit V4 (Vault)",
+      "items": [
+        {
+          "reference": "0x0008AA~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1b69757337b319589e56",
+      "name": "Vtaw WD5 Bodysuit V4 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AB~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_47519840a42c57c7b8eb",
+      "name": "Vtaw WD5 Bodysuit V5 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AC~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a54d0963a8ca3e9613bb",
+      "name": "Vtaw WD5 Bodysuit V5 (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008AD~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4e33c6aa578603575557",
+      "name": "Vtaw WD5 Bodysuit V5 (Cyber)",
+      "items": [
+        {
+          "reference": "0x0008AE~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000861~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084B~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12eea2acd92198f2e8b1",
+      "name": "Vtaw WD5 Bodysuit V5 (Fabric)",
+      "items": [
+        {
+          "reference": "0x0008AF~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084C~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000857~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_238bacb86d4f2dbf445f",
+      "name": "Vtaw WD5 Bodysuit V5 (Institute)",
+      "items": [
+        {
+          "reference": "0x0008B0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000863~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084D~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6cd389d976ea7be09ac6",
+      "name": "Vtaw WD5 Bodysuit V5 (Latex)",
+      "items": [
+        {
+          "reference": "0x0008B1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c3f3370473098e515045",
+      "name": "Vtaw WD5 Bodysuit V5 (Metal)",
+      "items": [
+        {
+          "reference": "0x0008B2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b7b0a29e07a38f21b50",
+      "name": "Vtaw WD5 Bodysuit V5 (Nano)",
+      "items": [
+        {
+          "reference": "0x0008B3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000850~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085B~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_18aaaf00a322c0a7973a",
+      "name": "Vtaw WD5 Bodysuit V5 (Stripe)",
+      "items": [
+        {
+          "reference": "0x0008B4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000867~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000851~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_884a053e408adb85355d",
+      "name": "Vtaw WD5 Bodysuit V5 (Vault)",
+      "items": [
+        {
+          "reference": "0x0008B5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000852~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085D~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5cc201e1faef540d2431",
+      "name": "Vtaw WD5 Bodysuit V5 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008B6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f89c0403194cc59be715",
+      "name": "Vtaw WD5 DoS - Main",
+      "items": [
+        {
+          "reference": "0x0008E0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BC~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D5~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0ae29a51e159997ad7b5",
+      "name": "Vtaw WD5 DoS - Main (Black)",
+      "items": [
+        {
+          "reference": "0x0008E1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BD~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D6~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ee1cb57e13bd480f609a",
+      "name": "Vtaw WD5 DoS - Main (Brown)",
+      "items": [
+        {
+          "reference": "0x0008E2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BE~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4537357983fdb864b75d",
+      "name": "Vtaw WD5 DoS - Main (Metal)",
+      "items": [
+        {
+          "reference": "0x0008E3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a77c1b7fd1f56b28cef8",
+      "name": "Vtaw WD5 DoS - Main (Red)",
+      "items": [
+        {
+          "reference": "0x0008E4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C0~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D9~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ee9dbf6e31b14d79891",
+      "name": "Vtaw WD5 DoS - Main V2",
+      "items": [
+        {
+          "reference": "0x0008E5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BC~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D5~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7d7ec3608a1169b41024",
+      "name": "Vtaw WD5 DoS - Main V2 (Black)",
+      "items": [
+        {
+          "reference": "0x0008E6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BD~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D6~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7e103e077b09a36f2852",
+      "name": "Vtaw WD5 DoS - Main V2 (Brown)",
+      "items": [
+        {
+          "reference": "0x0008E7~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008BE~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D7~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_891af15e00c609827821",
+      "name": "Vtaw WD5 DoS - Main V2 (Metal)",
+      "items": [
+        {
+          "reference": "0x0008E8~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000865~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084F~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5572734f5c7aedc6add3",
+      "name": "Vtaw WD5 DoS - Main V2 (Red)",
+      "items": [
+        {
+          "reference": "0x0008E9~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008C0~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008D9~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7cfaa0ec5fc45311f049",
+      "name": "Vtaw WD5 Dress",
+      "items": [
+        {
+          "reference": "0x0008EF~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e78323d5b40a7a2d3b75",
+      "name": "Vtaw WD5 Dress (Black Gloss) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_96919751713020b7a2de",
+      "name": "Vtaw WD5 Dress (Blue)",
+      "items": [
+        {
+          "reference": "0x0008F1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f6bd78adc2d43795211b",
+      "name": "Vtaw WD5 Dress (Checker) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_03108d86b22b1e76b16d",
+      "name": "Vtaw WD5 Dress (Disco) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_09911ba61e1efa8162ce",
+      "name": "Vtaw WD5 Dress (Dragon) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000923~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_08032a4dfbf955c4eec2",
+      "name": "Vtaw WD5 Dress (Lace Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_42087fa43a8b0e0ea7bc",
+      "name": "Vtaw WD5 Dress (Lace Purple) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b82736ff971fbe2fb76f",
+      "name": "Vtaw WD5 Dress (Lace Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F7~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_71b418f6d45ed9d33248",
+      "name": "Vtaw WD5 Dress (Lace White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F8~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_88e2f45c0a802f2fa5e4",
+      "name": "Vtaw WD5 Dress (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008F9~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ad668b5affdb91fc926f",
+      "name": "Vtaw WD5 Dress (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008FA~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000926~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9d8a3d9689d3c42fe3bd",
+      "name": "Vtaw WD5 Dress (Purple)",
+      "items": [
+        {
+          "reference": "0x0008FB~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_335c6dff81b18ab1ea8c",
+      "name": "Vtaw WD5 Dress (Red)",
+      "items": [
+        {
+          "reference": "0x0008FC~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_237c3ab8ff34e488667b",
+      "name": "Vtaw WD5 Dress (White)",
+      "items": [
+        {
+          "reference": "0x0008FD~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8f5354ad547d1826bd69",
+      "name": "Vtaw WD5 Dress V2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008FE~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_591509d2c08dbd146413",
+      "name": "Vtaw WD5 Dress V2 (Black Gloss) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0008FF~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_337ded3ba5b9ba8232f2",
+      "name": "Vtaw WD5 Dress V2 (Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000900~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_debcb9fa9941787049ab",
+      "name": "Vtaw WD5 Dress V2 (Checker) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000901~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f5f9d506824fa4e79117",
+      "name": "Vtaw WD5 Dress V2 (Disco) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000902~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_19f01d116a3ce46443f0",
+      "name": "Vtaw WD5 Dress V2 (Dragon) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000903~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000923~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_23c815bd420442cacdf1",
+      "name": "Vtaw WD5 Dress V2 (Lace Blue) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000904~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_104b922334a3fafcae7c",
+      "name": "Vtaw WD5 Dress V2 (Lace Purple) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000905~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cdb13beeaf0c4a0136db",
+      "name": "Vtaw WD5 Dress V2 (Lace Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000906~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_62b24d18cb4aea570624",
+      "name": "Vtaw WD5 Dress V2 (Lace White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000907~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_08f7c7195ee4aee9c45a",
+      "name": "Vtaw WD5 Dress V2 (Lace) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000908~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C7~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_86598fab1b6e9e113852",
+      "name": "Vtaw WD5 Dress V2 (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000909~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C8~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_78260ead30cc82c5727c",
+      "name": "Vtaw WD5 Dress V2 (Purple) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00090A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4051596328580d803224",
+      "name": "Vtaw WD5 Dress V2 (Red) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00090B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1683989dfe161d9ca465",
+      "name": "Vtaw WD5 Dress V2 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00090C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9aba4076510d2bdce2ea",
+      "name": "Vtaw WD5 Lingerie - Bra",
+      "items": [
+        {
+          "reference": "0x000933~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094B~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e5eeeb2de98530378893",
+      "name": "Vtaw WD5 Lingerie - Bra (Black)",
+      "items": [
+        {
+          "reference": "0x000934~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094C~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_56a4b009669e235c114e",
+      "name": "Vtaw WD5 Lingerie - Bra (White)",
+      "items": [
+        {
+          "reference": "0x000935~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094F~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5bc27c834d8d3e6a9a09",
+      "name": "Vtaw WD5 Lingerie - Bra V4",
+      "items": [
+        {
+          "reference": "0x000936~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094B~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5e6ff28a96039e2249e9",
+      "name": "Vtaw WD5 Lingerie - Bra V4 (Black)",
+      "items": [
+        {
+          "reference": "0x000937~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094D~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_849d886c1784429f3f66",
+      "name": "Vtaw WD5 Lingerie - Bra V4 (White)",
+      "items": [
+        {
+          "reference": "0x000938~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000950~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3205e63eb82a02ba5dab",
+      "name": "Vtaw WD5 Top",
+      "items": [
+        {
+          "reference": "0x00096E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e2e311845ad06355f2d4",
+      "name": "Vtaw WD5 Top (Base V2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00096F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8c951f10a5dec0778bb7",
+      "name": "Vtaw WD5 Top (Brown)",
+      "items": [
+        {
+          "reference": "0x000970~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084A~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_866158d21ef6d43fd0a0",
+      "name": "Vtaw WD5 Top (Carbon) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000971~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000921~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fd7a8792e526da5ce2e5",
+      "name": "Vtaw WD5 Top (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000972~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000926~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_643fefe051ea68550b21",
+      "name": "Vtaw WD5 Top (Palm) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000973~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000928~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_41e6651454bcc041c6e2",
+      "name": "Vtaw WD5 Top (Scifi 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000974~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092C~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67d512dad0f025b2449b",
+      "name": "Vtaw WD5 Top (Scifi) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000975~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092C~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28d3f12ef37ffa59a0ce",
+      "name": "Vtaw WD5 Top (White)",
+      "items": [
+        {
+          "reference": "0x000976~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4a80bf268cd13f6010d7",
+      "name": "Vtaw WD5 Top 2",
+      "items": [
+        {
+          "reference": "0x000977~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79242f284d8aaca4dc73",
+      "name": "Vtaw WD5 Top 2 (America) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000978~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d7b64842626e0954ecb5",
+      "name": "Vtaw WD5 Top 2 (Black)",
+      "items": [
+        {
+          "reference": "0x000979~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_37bf21ee3476c5b7981a",
+      "name": "Vtaw WD5 Top 2 (Cyberpunk) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00097A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7568279c437c6019d6d8",
+      "name": "Vtaw WD5 Top 2 (Flannel) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00097B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C6~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a6f33ec36228c6ed80c4",
+      "name": "Vtaw WD5 Top 2 (Girl) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00097C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_23b90ce64e4eb80153e1",
+      "name": "Vtaw WD5 Top 2 (Knit) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00097D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6bbad7b92ab66325c5e9",
+      "name": "Vtaw WD5 Top 2 (Latex)",
+      "items": [
+        {
+          "reference": "0x00097E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a5acfce5b4d35ad9ed3",
+      "name": "Vtaw WD5 Top 2 (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00097F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000926~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a3b36b4b9b6d343acece",
+      "name": "Vtaw WD5 Top 2 (Palm) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000980~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000928~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_26db03ad42279b3c234e",
+      "name": "Vtaw WD5 Top 2 (Pink Emoji) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000981~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000929~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9604a37b9a5c07bc2d59",
+      "name": "Vtaw WD5 Top 2 (Pink)",
+      "items": [
+        {
+          "reference": "0x000982~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_59517f38de4b94894717",
+      "name": "Vtaw WD5 Top 2 (Scifi) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000983~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092C~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_beb09415e9848c941808",
+      "name": "Vtaw WD5 Top 2 (Transparent 1) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000984~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_10ed76cf7dbe9fa9f900",
+      "name": "Vtaw WD5 Top 2 (Transparent 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000985~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3d64d2e66ea05d8b26b5",
+      "name": "Vtaw WD5 Top 2 (White)",
+      "items": [
+        {
+          "reference": "0x000986~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6478bccbf79a2e5d72ae",
+      "name": "Vtaw WD5 Top 2 V2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000987~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_65949e516324a01902cf",
+      "name": "Vtaw WD5 Top 2 V2 (America) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000988~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_44da832fbb1783abab64",
+      "name": "Vtaw WD5 Top 2 V2 (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000989~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_da1c6ba799be016c4744",
+      "name": "Vtaw WD5 Top 2 V2 (Cyberpunk) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00098A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f500ac7b9a91daad8692",
+      "name": "Vtaw WD5 Top 2 V2 (Flannel) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00098B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C6~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d699ea4b98d51f0666f6",
+      "name": "Vtaw WD5 Top 2 V2 (Girl) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00098C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a40f877dba6f9911f27",
+      "name": "Vtaw WD5 Top 2 V2 (Knit) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00098D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d856a95d2323e3c1409d",
+      "name": "Vtaw WD5 Top 2 V2 (Latex)",
+      "items": [
+        {
+          "reference": "0x00098E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9620602c41c88cbceace",
+      "name": "Vtaw WD5 Top 2 V2 (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00098F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C8~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_89325bfd6f779cedba8a",
+      "name": "Vtaw WD5 Top 2 V2 (Palm) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000990~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000928~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5832edb2ca32bd2e774b",
+      "name": "Vtaw WD5 Top 2 V2 (Pink Emoji) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000991~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000929~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7b7dec6815450878e08c",
+      "name": "Vtaw WD5 Top 2 V2 (Pink) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000992~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7d38e101651b33257cac",
+      "name": "Vtaw WD5 Top 2 V2 (Scifi) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000993~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092C~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_74fd647916d802672c37",
+      "name": "Vtaw WD5 Top 2 V2 (Transparent 1) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000994~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bcbc91e533b7ea746100",
+      "name": "Vtaw WD5 Top 2 V2 (Transparent 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000995~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_00496120f2086260744e",
+      "name": "Vtaw WD5 Top 2 V2 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000996~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_54af8ecbe5e3e96fbd45",
+      "name": "Vtaw WD5 Top 2 V3 [pairing review]",
+      "items": [
+        {
+          "reference": "0x000997~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7fceb14f1141c210bb14",
+      "name": "Vtaw WD5 Top 2 V3 (America) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000998~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ae213c7de8ea3573e85",
+      "name": "Vtaw WD5 Top 2 V3 (Black) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000999~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dce4636116dc81d39c2b",
+      "name": "Vtaw WD5 Top 2 V3 (Cyberpunk) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00099A~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c3a2ae638831048eb5dd",
+      "name": "Vtaw WD5 Top 2 V3 (Flannel) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00099B~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C6~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d63a42f7349afa9d1d71",
+      "name": "Vtaw WD5 Top 2 V3 (Girl) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00099C~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2a0565b5e295beac44c4",
+      "name": "Vtaw WD5 Top 2 V3 (Knit) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00099D~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1d62f83028b7d909c318",
+      "name": "Vtaw WD5 Top 2 V3 (Latex)",
+      "items": [
+        {
+          "reference": "0x00099E~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_43751b46a8941031c617",
+      "name": "Vtaw WD5 Top 2 V3 (Leather) [pairing review]",
+      "items": [
+        {
+          "reference": "0x00099F~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C8~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_38e0e107ee7a766c8e7e",
+      "name": "Vtaw WD5 Top 2 V3 (Palm) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000928~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79c430fb25a0f667a1ab",
+      "name": "Vtaw WD5 Top 2 V3 (Pink Emoji) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000929~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_711516a3e797078651e4",
+      "name": "Vtaw WD5 Top 2 V3 (Pink) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_667dec23967f3b516fc8",
+      "name": "Vtaw WD5 Top 2 V3 (Scifi) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092C~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2f6a28fcda5e20ac3520",
+      "name": "Vtaw WD5 Top 2 V3 (Transparent 1) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aa3b432a0eaec0e98130",
+      "name": "Vtaw WD5 Top 2 V3 (Transparent 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_48343eca9ff0361ecd5d",
+      "name": "Vtaw WD5 Top 2 V3 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d905c4d728d725eb7ec0",
+      "name": "Vtaw WD5 Top 3",
+      "items": [
+        {
+          "reference": "0x0009A7~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9185fcedd9489f1849ea",
+      "name": "Vtaw WD5 Top 3 (Blue)",
+      "items": [
+        {
+          "reference": "0x0009A8~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_41ed360fee26a05e2795",
+      "name": "Vtaw WD5 Top 3 (Cyberpunk) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A9~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_74de918f6c873e31e57d",
+      "name": "Vtaw WD5 Top 3 (Latex)",
+      "items": [
+        {
+          "reference": "0x0009AA~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4a2e46c8aabb1fefffa5",
+      "name": "Vtaw WD5 Top 3 (Red)",
+      "items": [
+        {
+          "reference": "0x0009AB~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_788ba7bdba330bc1406b",
+      "name": "Vtaw WD5 Top 3 (Snake) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009AC~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000930~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_465a87bdcc67fb54c809",
+      "name": "Vtaw WD5 Top 3 (White)",
+      "items": [
+        {
+          "reference": "0x0009AD~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d676a0271a1543d7c6e3",
+      "name": "Vtaw WD5 Top 4",
+      "items": [
+        {
+          "reference": "0x0009AE~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085F~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000849~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_53f9696d3e50379ba6a7",
+      "name": "Vtaw WD5 Top 4 (America) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009AF~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b7e8e5de6b04d3c7c708",
+      "name": "Vtaw WD5 Top 4 (Brown)",
+      "items": [
+        {
+          "reference": "0x0009B0~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009C4~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000961~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084A~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_58e8cf524212e0909336",
+      "name": "Vtaw WD5 Top 4 (Girl) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B1~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_651fb8236b7f4f59c134",
+      "name": "Vtaw WD5 Top 4 (Latex)",
+      "items": [
+        {
+          "reference": "0x0009B2~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b6d8ed88c16b2823f2af",
+      "name": "Vtaw WD5 Top 4 (Transparent 1) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B3~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_92032155f05146a651c0",
+      "name": "Vtaw WD5 Top 4 (Transparent 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B4~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_33fdb17bac756ea5f130",
+      "name": "Vtaw WD5 Top 4 (White)",
+      "items": [
+        {
+          "reference": "0x0009B5~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009CA~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000964~VtawWardrobe5.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000869~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000853~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9fe6f782511273b8eb0a",
+      "name": "Vtaw WD5 Top 4 V2 [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B6~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e190ad1dc4922feae7df",
+      "name": "Vtaw WD5 Top 4 V2 (America) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B7~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_32338d15def10c38dfa8",
+      "name": "Vtaw WD5 Top 4 V2 (Brown) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B8~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ce3d98a240832f5480c8",
+      "name": "Vtaw WD5 Top 4 V2 (Girl) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B9~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000924~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d17d6738646c55808543",
+      "name": "Vtaw WD5 Top 4 V2 (Latex)",
+      "items": [
+        {
+          "reference": "0x0009BA~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~VtawWardrobe5.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~VtawWardrobe5.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~VtawWardrobe5.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~VtawWardrobe5.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28b161039877fb0226fa",
+      "name": "Vtaw WD5 Top 4 V2 (Transparent 1) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009BB~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b5e3a53119806fd12fb1",
+      "name": "Vtaw WD5 Top 4 V2 (Transparent 2) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009BC~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_08bd2562d7575c7da4ea",
+      "name": "Vtaw WD5 Top 4 V2 (White) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009BD~VtawWardrobe5.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

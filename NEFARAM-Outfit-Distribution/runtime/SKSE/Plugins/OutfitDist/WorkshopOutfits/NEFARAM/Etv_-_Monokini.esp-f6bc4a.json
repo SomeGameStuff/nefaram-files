@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | Etv - Monokini",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_83edbb85ce64369bc93e",
+      "name": "Linen Monokini",
+      "items": [
+        {
+          "reference": "0x000800~Etv - Monokini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

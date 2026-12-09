@@ -1,0 +1,24 @@
+{
+  "packName": "NEFARAM | DX StLouis SE",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_6157f20714379b512895",
+      "name": "DX StLouis Dress",
+      "items": [
+        {
+          "reference": "0x000800~DX StLouis SE.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~DX StLouis SE.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "packName": "NEFARAM | HB_archmage",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_38a731e02d7e81821cad",
+      "name": "Daggerfall Archmage Bustier",
+      "items": [
+        {
+          "reference": "0x000802~HB_archmage.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1402ca9ab06df57067aa",
+      "name": "Daggerfall Archmage Body Straps",
+      "items": [
+        {
+          "reference": "0x000813~HB_archmage.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

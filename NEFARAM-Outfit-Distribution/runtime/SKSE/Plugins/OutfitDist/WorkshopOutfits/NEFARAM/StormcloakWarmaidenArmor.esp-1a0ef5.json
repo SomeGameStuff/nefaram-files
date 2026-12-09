@@ -1,0 +1,48 @@
+{
+  "packName": "NEFARAM | StormcloakWarmaidenArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a8422d447f37dc138644",
+      "name": "Stormcloak Warmaiden Cuirass",
+      "items": [
+        {
+          "reference": "0x000800~StormcloakWarmaidenArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D66~StormcloakWarmaidenArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000D67~StormcloakWarmaidenArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a2eed0502ea55f2505c5",
+      "name": "Stormcloak Chainmail Cuirass [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D74~StormcloakWarmaidenArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "packName": "NEFARAM | [QH]XueLing",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_44ea269e015a95682857",
+      "name": "[QH] WINTER BELL Cloth Red",
+      "items": [
+        {
+          "reference": "0x000802~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000815~[QH]XueLing.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[QH]XueLing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000804~[QH]XueLing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_62c1887d06d467f63994",
+      "name": "[QH] WINTER BELL Cloth Black",
+      "items": [
+        {
+          "reference": "0x00080F~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~[QH]XueLing.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~[QH]XueLing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[QH]XueLing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9df138a6138e0d783859",
+      "name": "[QH] WINTER BELL White",
+      "items": [
+        {
+          "reference": "0x000810~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~[QH]XueLing.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000803~[QH]XueLing.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~[QH]XueLing.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_41f2d55a29c39aeb5582",
+      "name": "[QH] WINTER BELL Red Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081B~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3dbaaedda0edf6e2e2b2",
+      "name": "[QH] WINTER BELL Black Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081C~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_52e49082a744276d018c",
+      "name": "[QH] WINTER BELL White Transparent [pairing review]",
+      "items": [
+        {
+          "reference": "0x00081D~[QH]XueLing.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

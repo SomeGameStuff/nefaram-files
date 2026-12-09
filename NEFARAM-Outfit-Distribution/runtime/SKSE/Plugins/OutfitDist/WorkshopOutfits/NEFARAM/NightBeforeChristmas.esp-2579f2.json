@@ -1,0 +1,342 @@
+{
+  "packName": "NEFARAM | NightBeforeChristmas",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_6d9e2c3f106a4d82e50a",
+      "name": "The Night Before Christmas Top Red",
+      "items": [
+        {
+          "reference": "0x000870~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000854~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ad70a7f9bdfe243dc266",
+      "name": "The Night Before Christmas Top Apple",
+      "items": [
+        {
+          "reference": "0x000872~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0c88324c7cd80d0d7246",
+      "name": "The Night Before Christmas Top Black",
+      "items": [
+        {
+          "reference": "0x000874~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000858~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4afc5ffcb3b7a425f27e",
+      "name": "The Night Before Christmas Top Blue",
+      "items": [
+        {
+          "reference": "0x000876~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085A~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12fcf36024d505e1966d",
+      "name": "The Night Before Christmas Top Burgundy",
+      "items": [
+        {
+          "reference": "0x000878~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_786fae04225b790fa6f2",
+      "name": "The Night Before Christmas Top Chocolate",
+      "items": [
+        {
+          "reference": "0x00087A~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085E~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1819b3ac0a95ffccd482",
+      "name": "The Night Before Christmas Top Evergreen",
+      "items": [
+        {
+          "reference": "0x00087C~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_997e8438663f659491e5",
+      "name": "The Night Before Christmas Top Gold",
+      "items": [
+        {
+          "reference": "0x00087E~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6e5a783265c8fea94ead",
+      "name": "The Night Before Christmas Top Laurel",
+      "items": [
+        {
+          "reference": "0x000880~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000864~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c6afb238482f2f91e821",
+      "name": "The Night Before Christmas Top Rose",
+      "items": [
+        {
+          "reference": "0x000882~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_214abd89e9027bb69436",
+      "name": "The Night Before Christmas Top Salmon",
+      "items": [
+        {
+          "reference": "0x000884~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000868~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_60c770de086963f69ca7",
+      "name": "The Night Before Christmas Top Sienna",
+      "items": [
+        {
+          "reference": "0x000886~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086A~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4ae1d316fa046823984b",
+      "name": "The Night Before Christmas Top Stone",
+      "items": [
+        {
+          "reference": "0x000888~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086C~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0e7fc633e89a2a77e5a4",
+      "name": "The Night Before Christmas Top Violet",
+      "items": [
+        {
+          "reference": "0x00088A~NightBeforeChristmas.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~NightBeforeChristmas.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

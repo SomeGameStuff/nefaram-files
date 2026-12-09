@@ -1,0 +1,222 @@
+{
+  "packName": "NEFARAM | [Ryan Reos] Dark Elf Blader",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_dadc93c0246c7f2b936d",
+      "name": "[RyanReos] Royal Dark Elf Blader's Suit",
+      "items": [
+        {
+          "reference": "0x00083E~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000833~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083C~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083D~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000835~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083B~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00083A~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_12a19b94c0d692769d39",
+      "name": "[RyanReos] Azure Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x00084C~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ded8b013a35825c51f52",
+      "name": "[RyanReos] Crimson Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x00085A~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_013a5d873f7a235b6001",
+      "name": "[RyanReos] Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D74~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x012E4B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d6ae064ee5a6a9f012d2",
+      "name": "[RyanReos] Royal Dark Elf Blader's Suit",
+      "items": [
+        {
+          "reference": "0x000EA0~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E96~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9E~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9F~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E98~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000836~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9D~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000E9C~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "shoulders",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d1903098631c19fb319e",
+      "name": "[RyanReos] Azure Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000EAE~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_defe4ab4436d4971a811",
+      "name": "[RyanReos] Crimson Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000EBC~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3555e692bab10ead35d2",
+      "name": "[RyanReos] Dark Elf Blader's Suit [pairing review]",
+      "items": [
+        {
+          "reference": "0x000EC2~[Ryan Reos] Dark Elf Blader.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

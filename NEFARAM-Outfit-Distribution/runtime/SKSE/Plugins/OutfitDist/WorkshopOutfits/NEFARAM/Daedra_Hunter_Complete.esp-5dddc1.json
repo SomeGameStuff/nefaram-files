@@ -1,0 +1,30 @@
+{
+  "packName": "NEFARAM | Daedra Hunter Complete",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_9e99cb67e82abd454da8",
+      "name": "Daedra Hunter",
+      "items": [
+        {
+          "reference": "0x00080D~Daedra Hunter Complete.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000811~Daedra Hunter Complete.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~Daedra Hunter Complete.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

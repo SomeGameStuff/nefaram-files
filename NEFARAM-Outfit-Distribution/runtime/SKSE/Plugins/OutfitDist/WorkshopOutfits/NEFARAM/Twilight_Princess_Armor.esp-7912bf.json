@@ -1,0 +1,84 @@
+{
+  "packName": "NEFARAM | Twilight Princess Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_be30e533aa2e9c52e296",
+      "name": "Twilight Princess Cuirass",
+      "items": [
+        {
+          "reference": "0x000801~Twilight Princess Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000808~Twilight Princess Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_daf85d5f896432e88695",
+      "name": "Twilight Princess Cuirass - City [pairing review]",
+      "items": [
+        {
+          "reference": "0x000837~Twilight Princess Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3570e6500a3296b013f4",
+      "name": "Twilight Princess Cuirass - Home [pairing review]",
+      "items": [
+        {
+          "reference": "0x00083B~Twilight Princess Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b6e317dae55ff5cd791e",
+      "name": "Twilight Princess Cuirass - Armored",
+      "items": [
+        {
+          "reference": "0x0008AB~Twilight Princess Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000845~Twilight Princess Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008AD~Twilight Princess Armor.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

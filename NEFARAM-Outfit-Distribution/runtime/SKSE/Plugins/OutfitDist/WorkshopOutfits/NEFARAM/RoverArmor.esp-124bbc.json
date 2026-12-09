@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | RoverArmor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_1d4ae2d510117f90acde",
+      "name": "Marine Rover Cuirass",
+      "items": [
+        {
+          "reference": "0x000004~RoverArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000002~RoverArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000006~RoverArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_93d3ec3f5431c6d15d49",
+      "name": "Rugged Rover Cuirass",
+      "items": [
+        {
+          "reference": "0x000003~RoverArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000001~RoverArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000005~RoverArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6d1a573e4780773723ef",
+      "name": "Curious Rover Cuirass",
+      "items": [
+        {
+          "reference": "0x000861~RoverArmor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000862~RoverArmor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~RoverArmor.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

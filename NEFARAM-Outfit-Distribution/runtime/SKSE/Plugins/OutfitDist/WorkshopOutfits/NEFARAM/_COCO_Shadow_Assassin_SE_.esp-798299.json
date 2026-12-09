@@ -1,0 +1,294 @@
+{
+  "packName": "NEFARAM | [COCO] Shadow Assassin [SE]",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_fb5187647aaaf39a6444",
+      "name": "Shadow Assassin Corset Black",
+      "items": [
+        {
+          "reference": "0x0008F8~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000929~[COCO] Shadow Assassin [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092F~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FC~[COCO] Shadow Assassin [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000916~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FA~[COCO] Shadow Assassin [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000933~[COCO] Shadow Assassin [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00092D~[COCO] Shadow Assassin [SE].esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0008FE~[COCO] Shadow Assassin [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_58f49049acff84edd226",
+      "name": "Shadow Assassin Corset Black (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000927~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ddb95496f7f61a9a8c6",
+      "name": "Shadow Assassin Corset White",
+      "items": [
+        {
+          "reference": "0x00093B~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000948~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00094B~[COCO] Shadow Assassin [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000952~[COCO] Shadow Assassin [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2d6021096443d629d9dc",
+      "name": "Shadow Assassin Corset White (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000950~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6f7ba1cccff13b8df322",
+      "name": "Shadow Assassin Corset Pink",
+      "items": [
+        {
+          "reference": "0x000962~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00096A~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00096C~[COCO] Shadow Assassin [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000972~[COCO] Shadow Assassin [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_db0701adad4cc383d32b",
+      "name": "Shadow Assassin Corset Pink (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000970~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_22b4e219e98a4ca58872",
+      "name": "Shadow Assassin Corset Blue",
+      "items": [
+        {
+          "reference": "0x000982~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00098A~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00098C~[COCO] Shadow Assassin [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000992~[COCO] Shadow Assassin [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6b2b624754e7f9623db1",
+      "name": "Shadow Assassin Corset Blue (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000990~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_59a0836d1c809ff465c2",
+      "name": "Shadow Assassin Corset Brown",
+      "items": [
+        {
+          "reference": "0x0009A2~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A8~[COCO] Shadow Assassin [SE].esp",
+          "role": "accessory",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009AA~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009B2~[COCO] Shadow Assassin [SE].esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009B8~[COCO] Shadow Assassin [SE].esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009BC~[COCO] Shadow Assassin [SE].esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00098D~KSWigsSMP.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79b6f6f2dfa895454ea1",
+      "name": "Shadow Assassin Corset Brown (Slutty) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B0~[COCO] Shadow Assassin [SE].esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

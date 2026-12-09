@@ -1,0 +1,54 @@
+{
+  "packName": "NEFARAM | [full_inu] Queen Marika's Dress",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_1296808ab6934a125cd7",
+      "name": "Queen Marika's Dress",
+      "items": [
+        {
+          "reference": "0x000817~[full_inu] Queen Marika's Dress.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000801~[full_inu] Queen Marika's Dress.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~[full_inu] Queen Marika's Dress.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000819~[full_inu] Queen Marika's Dress.esp",
+          "role": "belt",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4ab2fdb12ba7e1b27bc2",
+      "name": "Queen Marika's Dress (Transparent)",
+      "items": [
+        {
+          "reference": "0x00081B~[full_inu] Queen Marika's Dress.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

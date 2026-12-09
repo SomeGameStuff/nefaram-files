@@ -1,0 +1,138 @@
+{
+  "packName": "NEFARAM | [COCO]Goddess War v2",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_ccd084ce4da9ed3db4f9",
+      "name": "[COCO] Goddess War V2 Corset 01",
+      "items": [
+        {
+          "reference": "0x00085E~[COCO]Goddess War v2.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000859~[COCO]Goddess War v2.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000856~[COCO]Goddess War v2.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000855~[COCO]Goddess War v2.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00085C~[COCO]Goddess War v2.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000860~[COCO]Goddess War v2.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00084E~[COCO]Goddess War v2.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_13e1f43b9483b4f6f9f0",
+      "name": "[COCO] Goddess War V2 Corset 02",
+      "items": [
+        {
+          "reference": "0x000876~[COCO]Goddess War v2.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000871~[COCO]Goddess War v2.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086E~[COCO]Goddess War v2.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00086D~[COCO]Goddess War v2.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000874~[COCO]Goddess War v2.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00088E~[COCO]Goddess War v2.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000866~[COCO]Goddess War v2.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c8fac536f65cbb215267",
+      "name": "[COCO] Goddess War V2 Corset 03",
+      "items": [
+        {
+          "reference": "0x000882~[COCO]Goddess War v2.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087E~[COCO]Goddess War v2.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087C~[COCO]Goddess War v2.esp",
+          "role": "lower",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00087B~[COCO]Goddess War v2.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000878~[COCO]Goddess War v2.esp",
+          "role": "cape",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

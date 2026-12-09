@@ -1,0 +1,216 @@
+{
+  "packName": "NEFARAM | StalhrimBikini",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_e3c531f8a061748f3364",
+      "name": "Stalhrim Bikini Light Top A",
+      "items": [
+        {
+          "reference": "0x000800~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_09531e9dd3ed1406972b",
+      "name": "Stalhrim Bikini Light Top B",
+      "items": [
+        {
+          "reference": "0x000801~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9f8909600551b5ed599c",
+      "name": "Stalhrim Bikini Light Top C",
+      "items": [
+        {
+          "reference": "0x000802~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_68964e1edd0946a5832a",
+      "name": "Stalhrim Bikini Light Top D",
+      "items": [
+        {
+          "reference": "0x000803~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000807~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080C~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aa85adf3d287f4c6a400",
+      "name": "Stalhrim Bikini Heavy Top A",
+      "items": [
+        {
+          "reference": "0x000804~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a901e65145eb1c56b107",
+      "name": "Stalhrim Bikini Heavy Top B",
+      "items": [
+        {
+          "reference": "0x000805~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_861d604fa26252012e99",
+      "name": "Stalhrim Bikini Heavy Top C",
+      "items": [
+        {
+          "reference": "0x000806~StalhrimBikini.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082B~StalhrimBikini.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~StalhrimBikini.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080E~StalhrimBikini.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

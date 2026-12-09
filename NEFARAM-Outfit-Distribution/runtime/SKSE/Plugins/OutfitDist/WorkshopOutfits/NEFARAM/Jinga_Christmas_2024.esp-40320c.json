@@ -1,0 +1,120 @@
+{
+  "packName": "NEFARAM | Jinga Christmas 2024",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_51ef90bd06c92449681b",
+      "name": "Jinga Christmas Outfit Red",
+      "items": [
+        {
+          "reference": "0x000800~Jinga Christmas 2024.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000803~Jinga Christmas 2024.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d32df8a06d2ed946964c",
+      "name": "Jinga Christmas Bra Top Red",
+      "items": [
+        {
+          "reference": "0x000802~Jinga Christmas 2024.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000803~Jinga Christmas 2024.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080A~Jinga Christmas 2024.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_edb6ae78c77decf3c839",
+      "name": "Jinga Christmas Bra Top Black",
+      "items": [
+        {
+          "reference": "0x00080D~Jinga Christmas 2024.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000813~Jinga Christmas 2024.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000816~Jinga Christmas 2024.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0281abc9b8bd29d2946d",
+      "name": "Jinga Christmas Bra Top Pink",
+      "items": [
+        {
+          "reference": "0x000826~Jinga Christmas 2024.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000828~Jinga Christmas 2024.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082E~Jinga Christmas 2024.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_73a768bb91a828460e3f",
+      "name": "Jinga Christmas Bra Top White",
+      "items": [
+        {
+          "reference": "0x000827~Jinga Christmas 2024.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000829~Jinga Christmas 2024.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00082F~Jinga Christmas 2024.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

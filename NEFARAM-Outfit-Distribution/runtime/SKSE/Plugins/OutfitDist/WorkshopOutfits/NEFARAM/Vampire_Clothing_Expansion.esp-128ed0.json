@@ -1,0 +1,78 @@
+{
+  "packName": "NEFARAM | Vampire Clothing Expansion",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_644f4095c4e25b77a82e",
+      "name": "Vampire Clothing",
+      "items": [
+        {
+          "reference": "0x000801~Vampire Clothing Expansion.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1304f54eb320cbbc0164",
+      "name": "Vampire Clothing",
+      "items": [
+        {
+          "reference": "0x000803~Vampire Clothing Expansion.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_14e788a5e773a460d5ce",
+      "name": "Vampire Clothing",
+      "items": [
+        {
+          "reference": "0x000805~Vampire Clothing Expansion.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_457a9bb345bd1dc93ce8",
+      "name": "Vampire Clothing",
+      "items": [
+        {
+          "reference": "0x000807~Vampire Clothing Expansion.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

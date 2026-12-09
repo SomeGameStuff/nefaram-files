@@ -1,0 +1,126 @@
+{
+  "packName": "NEFARAM | [Army]Faylana (Artnip)",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_fe73a2dda48f7b34a4a2",
+      "name": "[Army]Faylana Top Black (Artnip)",
+      "items": [
+        {
+          "reference": "0x000807~[Army]Faylana (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~[Army]Faylana (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[Army]Faylana (Artnip).esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[Army]Faylana (Artnip).esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_1a465c534fe68319d9d0",
+      "name": "[Army]Faylana Top Blue (Artnip)",
+      "items": [
+        {
+          "reference": "0x00081E~[Army]Faylana (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~[Army]Faylana (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[Army]Faylana (Artnip).esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[Army]Faylana (Artnip).esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_29c23f6cc27d37fe791e",
+      "name": "[Army]Faylana Top Beige (Artnip)",
+      "items": [
+        {
+          "reference": "0x000828~[Army]Faylana (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000822~[Army]Faylana (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000818~[Army]Faylana (Artnip).esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000820~[Army]Faylana (Artnip).esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_40e7cc23408af6453f68",
+      "name": "[Army]Faylana Top Pink (Artnip)",
+      "items": [
+        {
+          "reference": "0x000D62~[Army]Faylana (Artnip).esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080B~[Army]Faylana (Artnip).esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000814~[Army]Faylana (Artnip).esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x00080D~[Army]Faylana (Artnip).esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

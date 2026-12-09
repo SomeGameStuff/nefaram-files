@@ -1,0 +1,264 @@
+{
+  "packName": "NEFARAM | Knight of The Village Set",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_a5f600d100f6528aa816",
+      "name": "Knight Doublet - Plain (Black Leather)",
+      "items": [
+        {
+          "reference": "0x000826~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_012485ce6d435f9b689c",
+      "name": "Knight Doublet [pairing review]",
+      "items": [
+        {
+          "reference": "0x000827~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000802~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_2d3e181d449b6d480422",
+      "name": "Knight Doublet (Black Leather)",
+      "items": [
+        {
+          "reference": "0x000828~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_762414168df4db0f91c4",
+      "name": "Knight Doublet - Imperial [pairing review]",
+      "items": [
+        {
+          "reference": "0x000829~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_684a389266c8cda428c2",
+      "name": "Knight Doublet - Imperial (Black Leather)",
+      "items": [
+        {
+          "reference": "0x00082A~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_c3d5cc000dd93c39d75f",
+      "name": "Knight Doublet - Stormcloak [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082B~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_03889522d45c8ddad7ae",
+      "name": "Knight Doublet - Stormcloak (Black Leather)",
+      "items": [
+        {
+          "reference": "0x00082C~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3f5c50f51ced753d59c0",
+      "name": "Knight Doublet - Whiterun [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082D~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e448a11527f4f6e2e893",
+      "name": "Knight Doublet - Whiterun (Black Leather)",
+      "items": [
+        {
+          "reference": "0x00082E~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eb2b93570c972ec9ebe5",
+      "name": "Knight Doublet - Snow Lily [pairing review]",
+      "items": [
+        {
+          "reference": "0x00082F~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_9a451b39482f868bc499",
+      "name": "Knight Doublet - Snow Lily (Black Leather)",
+      "items": [
+        {
+          "reference": "0x000830~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000832~Knight of The Village Set.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000831~Knight of The Village Set.esp",
+          "role": "hands",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3289a0b167f185b81330",
+      "name": "Knight Doublet - Plain [pairing review]",
+      "items": [
+        {
+          "reference": "0x000D63~Knight of The Village Set.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x013920~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

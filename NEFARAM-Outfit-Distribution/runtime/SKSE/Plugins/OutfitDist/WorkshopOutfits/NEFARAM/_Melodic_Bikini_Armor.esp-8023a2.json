@@ -1,0 +1,36 @@
+{
+  "packName": "NEFARAM | [Melodic] Bikini Armor",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_d919ac15538c3da6dffd",
+      "name": "Bikini Armor Body",
+      "items": [
+        {
+          "reference": "0x000807~[Melodic] Bikini Armor.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000806~[Melodic] Bikini Armor.esp",
+          "role": "underwear",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000805~[Melodic] Bikini Armor.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000809~[Melodic] Bikini Armor.esp",
+          "role": "head",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}

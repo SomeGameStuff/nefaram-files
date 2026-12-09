@@ -1,0 +1,20 @@
+{
+  "created": "2026-12-08T20:25:29.131Z",
+  "passed": true,
+  "balancedItems": 4544,
+  "craftableItems": 4115,
+  "patternBooks": 127,
+  "patternFamilies": 112,
+  "enchantedStock": 19,
+  "originalRecipesReplaced": 3372,
+  "originalMagicRecipesRetained": 1,
+  "protectedUtilityOrScriptedForms": 13,
+  "maximumRecipesPerBook": 80,
+  "repairedOriginalListEntries": 492,
+  "repairedParentEntries": 9,
+  "maximumRepairListEntries": 79,
+  "eligibilityBandsVerified": 9,
+  "serializedRecipeConditionsVerified": 8230,
+  "nativeStartupPassed": true,
+  "loadedSavePlaytest": false
+}

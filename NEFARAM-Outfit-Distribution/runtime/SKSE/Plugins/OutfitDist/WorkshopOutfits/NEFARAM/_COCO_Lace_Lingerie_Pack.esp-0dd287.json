@@ -1,0 +1,1602 @@
+{
+  "packName": "NEFARAM | [COCO] Lace Lingerie Pack",
+  "workshopManaged": false,
+  "outfits": [
+    {
+      "id": "nefaram_e1c323ab8cc70de67c82",
+      "name": "[COCO] Bikini H II",
+      "items": [
+        {
+          "reference": "0x000914~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f27c122e4f921b98c3e3",
+      "name": "[COCO] Bikini G Top II [pairing review]",
+      "items": [
+        {
+          "reference": "0x000917~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_d9e130163417e53d5f6b",
+      "name": "[COCO] Bikini A II",
+      "items": [
+        {
+          "reference": "0x000923~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_810f143938c550324def",
+      "name": "[COCO] Bikini B II",
+      "items": [
+        {
+          "reference": "0x000924~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_bac71c773a113abe353f",
+      "name": "[COCO] Bikini C II",
+      "items": [
+        {
+          "reference": "0x000925~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f7c3befcea1f29fbf67a",
+      "name": "[COCO] Bikini D II",
+      "items": [
+        {
+          "reference": "0x000926~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a7ac0a6d3c4848864d0b",
+      "name": "[COCO] Bikini E II",
+      "items": [
+        {
+          "reference": "0x000927~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_eaad0a07909e810a4b7a",
+      "name": "[COCO] Bikini I II",
+      "items": [
+        {
+          "reference": "0x000928~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A13~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ee021f50a75df9c30397",
+      "name": "[COCO] Bikini H I",
+      "items": [
+        {
+          "reference": "0x000933~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_811b8b275d155894bb86",
+      "name": "[COCO] Bikini G Top I [pairing review]",
+      "items": [
+        {
+          "reference": "0x000935~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5a90d3db5e8d5522b0ef",
+      "name": "[COCO] Bikini A I",
+      "items": [
+        {
+          "reference": "0x00095C~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6273d527062d2f038354",
+      "name": "[COCO] Bikini B I",
+      "items": [
+        {
+          "reference": "0x00095D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_be7a957f152a4a2ebe83",
+      "name": "[COCO] Bikini C I",
+      "items": [
+        {
+          "reference": "0x00095E~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0fd65f3f663aad3b2c4f",
+      "name": "[COCO] Bikini D I",
+      "items": [
+        {
+          "reference": "0x00095F~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cf9281dd04e95deca9ff",
+      "name": "[COCO] Bikini E I",
+      "items": [
+        {
+          "reference": "0x000960~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_750590816b4216c6aff0",
+      "name": "[COCO] Bikini I I",
+      "items": [
+        {
+          "reference": "0x000961~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1c2d06631fedd7d16bb",
+      "name": "[COCO] Bikini H III",
+      "items": [
+        {
+          "reference": "0x000966~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_68533a175c57572ce967",
+      "name": "[COCO] Bikini G Top III [pairing review]",
+      "items": [
+        {
+          "reference": "0x000967~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7daaa800fc3b2922df9b",
+      "name": "[COCO] Bikini A III",
+      "items": [
+        {
+          "reference": "0x00096D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b7a8c8f36bee1fe4d27d",
+      "name": "[COCO] Bikini B III",
+      "items": [
+        {
+          "reference": "0x00096E~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a1fa7c249945a769d462",
+      "name": "[COCO] Bikini C III",
+      "items": [
+        {
+          "reference": "0x00096F~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3be626c14d86350d1ac",
+      "name": "[COCO] Bikini D III",
+      "items": [
+        {
+          "reference": "0x000970~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e21aafba84659be291a4",
+      "name": "[COCO] Bikini I III",
+      "items": [
+        {
+          "reference": "0x000971~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A2D~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_28b4d2e84044d0a7cbf4",
+      "name": "[COCO] Bikini H IV",
+      "items": [
+        {
+          "reference": "0x000976~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009FE~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8514c8fc09f40fabb402",
+      "name": "[COCO] Bikini G Top IV [pairing review]",
+      "items": [
+        {
+          "reference": "0x000977~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009FE~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f65841fa389d3ac3e424",
+      "name": "[COCO] Bikini A IV",
+      "items": [
+        {
+          "reference": "0x00097B~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009FE~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e3bd3ca7f916e6824777",
+      "name": "[COCO] Bikini B IV",
+      "items": [
+        {
+          "reference": "0x00097C~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009FE~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_21f92c5a120d03addee3",
+      "name": "[COCO] Bikini D IV",
+      "items": [
+        {
+          "reference": "0x00097D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009FE~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_55960e867f8c54149442",
+      "name": "[COCO] Bikini H V",
+      "items": [
+        {
+          "reference": "0x000981~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_beca7ba18ddd55563254",
+      "name": "[COCO] Bikini A V",
+      "items": [
+        {
+          "reference": "0x000984~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e97b892b62114d1455f4",
+      "name": "[COCO] Bikini B V",
+      "items": [
+        {
+          "reference": "0x000985~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_3b4339525f59c5edf61c",
+      "name": "[COCO] Bikini H VI",
+      "items": [
+        {
+          "reference": "0x000988~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A42~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_35953421ca9a94df7772",
+      "name": "[COCO] Bikini G Top V [pairing review]",
+      "items": [
+        {
+          "reference": "0x000989~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x01BE1B~Skyrim.esm",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_e1b78cfbfaac1601bd3a",
+      "name": "[COCO] Bikini A VI",
+      "items": [
+        {
+          "reference": "0x00098C~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A42~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_af8f5fda253b38e25968",
+      "name": "[COCO] Bikini B VI",
+      "items": [
+        {
+          "reference": "0x00098D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000A42~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_cfe76f23ff93d26bf7c3",
+      "name": "[COCO] Lace Body F I",
+      "items": [
+        {
+          "reference": "0x0009A7~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ef571f3a8c8002949c7d",
+      "name": "[COCO] Lace Body Top I II (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009A9~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_305b22d2928ab7e96bcc",
+      "name": "[COCO] Lace Body A I",
+      "items": [
+        {
+          "reference": "0x0009B6~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_403219143bebdaa18f3d",
+      "name": "[COCO] Lace Body G I",
+      "items": [
+        {
+          "reference": "0x0009B7~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f5a90ac0099e463d0e6f",
+      "name": "[COCO] Lace Body Top I I (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009B8~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ec481b7f0c639c63dee9",
+      "name": "[COCO] Lace Body A II",
+      "items": [
+        {
+          "reference": "0x0009B9~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_87f51081de663e0cca24",
+      "name": "[COCO] Lace Body H Top II [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009BA~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_69199d04a525cd29042b",
+      "name": "[COCO] Lace Body B I",
+      "items": [
+        {
+          "reference": "0x0009CC~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8194c66af02b445cb2d1",
+      "name": "[COCO] Lace Body F II",
+      "items": [
+        {
+          "reference": "0x0009CF~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_216e3de5699ba07763c0",
+      "name": "[COCO] Lace Body C I",
+      "items": [
+        {
+          "reference": "0x0009DD~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6f077a1d09a9c8072525",
+      "name": "[COCO] Lace Body H Top I [pairing review]",
+      "items": [
+        {
+          "reference": "0x0009DE~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_566211d2c68304c3e7c3",
+      "name": "[COCO] Lace Body D II",
+      "items": [
+        {
+          "reference": "0x0009DF~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ff2107ae7566ff7d53a2",
+      "name": "[COCO] Lace Body D I",
+      "items": [
+        {
+          "reference": "0x0009E9~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_13886d6250ef36e91ea3",
+      "name": "[COCO] Lace Body E II",
+      "items": [
+        {
+          "reference": "0x0009EA~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_79e3a4ab9614295b087e",
+      "name": "[COCO] Lace Body E I",
+      "items": [
+        {
+          "reference": "0x0009F3~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_852bd2f95d80c25af1c7",
+      "name": "[COCO] Lace Body B II",
+      "items": [
+        {
+          "reference": "0x000A00~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_a0683c7b4b71e19838f9",
+      "name": "[COCO] Lace Body F IV",
+      "items": [
+        {
+          "reference": "0x000A03~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_dfa8cc9d93c596c26981",
+      "name": "[COCO] Lace Body A III",
+      "items": [
+        {
+          "reference": "0x000A07~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_0e160954bcecf3fdd112",
+      "name": "[COCO] Lace Body G II",
+      "items": [
+        {
+          "reference": "0x000A08~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_526596b61b61f6702a3e",
+      "name": "[COCO] Lace Body Top I III (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A09~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8754fd810d40a0aa3b89",
+      "name": "[COCO] Lace Body A IV",
+      "items": [
+        {
+          "reference": "0x000A0A~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8dc2e72cb4eba88ac95d",
+      "name": "[COCO] Lace Body H Top IV [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A0B~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_aa96b47344e69ff2e0e0",
+      "name": "[COCO] Lace Body F III",
+      "items": [
+        {
+          "reference": "0x000A16~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f2417e48dc33274a858a",
+      "name": "[COCO] Lace Body Top I IV (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A18~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_47a94688d4cf7a86e335",
+      "name": "[COCO] Lace Body C II",
+      "items": [
+        {
+          "reference": "0x000A1D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x000922~[COCO] Lace Lingerie Pack.esp",
+          "role": "upper",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f1d02ec3c8d98e4f9f68",
+      "name": "[COCO] Lace Body H Top III [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A1E~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_529d9ed1e06287a81c87",
+      "name": "[COCO] Lace Body D IV",
+      "items": [
+        {
+          "reference": "0x000A1F~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6e763fd3d83634d0d3fb",
+      "name": "[COCO] Lace Body D III",
+      "items": [
+        {
+          "reference": "0x000A22~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_166c143a6c477e37c206",
+      "name": "[COCO] Lace Body E IV",
+      "items": [
+        {
+          "reference": "0x000A23~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b4dab88cc8b76be889c0",
+      "name": "[COCO] Lace Body E III",
+      "items": [
+        {
+          "reference": "0x000A25~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_5733c45a7e7b4a8d0231",
+      "name": "[COCO] Lace Body A V",
+      "items": [
+        {
+          "reference": "0x000A2F~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_8a447206705534b49002",
+      "name": "[COCO] Lace Body G III",
+      "items": [
+        {
+          "reference": "0x000A30~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7b084328ff50ccffbf08",
+      "name": "[COCO] Lace Body Top I V (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A31~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_be6ee26a40b40a7adf29",
+      "name": "[COCO] Lace Body A VI",
+      "items": [
+        {
+          "reference": "0x000A32~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_049beb45082a61ce3a4e",
+      "name": "[COCO] Lace Body H Top VI [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A33~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6ba3be779c7916927e85",
+      "name": "[COCO] Lace Body F V",
+      "items": [
+        {
+          "reference": "0x000A3A~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_67292b2e407f71cb78ca",
+      "name": "[COCO] Lace Body Top I VI (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A3C~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_6407eb11911ac8920d8a",
+      "name": "[COCO] Lace Body B III",
+      "items": [
+        {
+          "reference": "0x000A43~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_30e3ace123423bfb21cf",
+      "name": "[COCO] Lace Body C III",
+      "items": [
+        {
+          "reference": "0x000A48~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_fbd15a3b36657eb6164c",
+      "name": "[COCO] Lace Body H Top V [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A49~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_b9bcb9c32261d1c488a4",
+      "name": "[COCO] Lace Body D V",
+      "items": [
+        {
+          "reference": "0x000A4C~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_551fe918a7fe3a4a0823",
+      "name": "[COCO] Lace Body E VI",
+      "items": [
+        {
+          "reference": "0x000A4D~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_4d8d8a79428cb8b49c82",
+      "name": "[COCO] Lace Body E V",
+      "items": [
+        {
+          "reference": "0x000A4F~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ba8732b63ed587e8aa04",
+      "name": "[COCO] Lace Body G IV",
+      "items": [
+        {
+          "reference": "0x000A53~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_f177004e07bfa23eaa86",
+      "name": "[COCO] Lace Body Top I VII (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A54~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_de49db1c0e9af686d37c",
+      "name": "[COCO] Lace Body H Top VII [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A55~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_7391a75bc49b988b7320",
+      "name": "[COCO] Lace Body Top I VIII (SMP) [pairing review]",
+      "items": [
+        {
+          "reference": "0x000A5A~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "id": "nefaram_ad5d4290dab45abd5c5d",
+      "name": "[COCO] Lace Body B IV",
+      "items": [
+        {
+          "reference": "0x000A60~[COCO] Lace Lingerie Pack.esp",
+          "role": "body",
+          "required": true,
+          "locked": false
+        },
+        {
+          "reference": "0x0009A3~[COCO] Lace Lingerie Pack.esp",
+          "role": "feet",
+          "required": true,
+          "locked": false
+        }
+      ]
+    }
+  ]
+}
