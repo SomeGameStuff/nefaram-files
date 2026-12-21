@@ -1,0 +1,8 @@
++ nexus skyrimspecialedition 60930 file_id=252439 install="[NoDelete] The Elegance Beauty - CBBE 3BA Bodyslide Preset" sha256="63f00bee6de547ce0f97c9605abcc5fc8b41c04ed490351bde34ea6fd490c2af"
++ nexus skyrimspecialedition 144219 file_id=608484 install="[NoDelete] NTZ's APPLE PIE - 3BA Bodyslide Preset" sha256="cdbdc9fd609cd7af59a23d2502eac0ce566f11efb00a6a635f4efb75173cc93a"
++ nexus skyrimspecialedition 85340 file_id=361362 install="[NoDelete] My Lovely Body - Fantasy Beauty - 3BA Bodyslide Preset" sha256="b1f0ddbf71c23066448fb377f891edf1f66dcc59c790117f57f3a1799358ca15"
++ nexus skyrimspecialedition 95739 file_id=408562 install="[NoDelete] My Exquisite Body - CBBE 3BA Bodyslide Preset" sha256="9134236774cb669be2ad242e92ec75518a8b476c3d2cdbc68e7ffa1a4ff40658"
++ nexus skyrimspecialedition 132788 file_id=557472 install="[NoDelete] Halloween Cosplay Girl 3BA Bodyslide Preset" sha256="ab337e424592f842530e50859b0565d82102769be0cb7a051a8ac39a2d84968a"
++ nexus skyrimspecialedition 158933 file_id=664633 install="[NoDelete] Alina body preset - 3BA Bodyslide" sha256="b69faad5c03baba1dbf8ac89256ce28b217db15f59a2ad84643bc83a8a3ddaba"
++ nexus skyrimspecialedition 155003 file_id=647884 install="[NoDelete] Aesthetic Diamond - 3BA Bodyslide Preset" sha256="e17322112cb458b105db2a75ee1eaef8eb1411259ffd40524a77d235c4222b90"
++ nexus skyrimspecialedition 168755 file_id=705505 install="[NoDelete] Aelwyn - 3BA Bodyslide Preset" sha256="f52d9027192651a5ad881ae45f9f64b7f4cd49f40f965a80d7a17193e67b52e0"

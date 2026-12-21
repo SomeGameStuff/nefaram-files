@@ -1,0 +1,6 @@
++ nexus skyrimspecialedition 44716 file_id=181290 install="[NoDelete] Pocky's 4k human female makeup" sha256="6d98cf60ab4285777878e82ba345699f6329e4eb8a164c430056285b1fcfe2eb"
++ nexus skyrimspecialedition 105109 file_id=444277 install="[NoDelete] Obi's Tattoos 3BA 4K" sha256="e182b7b02a4d40d5dd82bad081a602d131e3e4c71d808ba2f880463e32bcd60c"
++ nexus skyrimspecialedition 94271 file_id=402037 install="[NoDelete] Lovely Makeup - Racemenu Overlays" sha256="7415213624b8365f06690e4a50383b5c69d248dac9782bb7074e4d4cac186fa3"
++ nexus skyrimspecialedition 102336 file_id=437780 install="[NoDelete] Beauty Marks 2" sha256="a97fdc07230a49f882f2288de99ee98f35a106b369332fdc924a12ed492b3e2f"
++ nexus skyrimspecialedition 82933 file_id=351182 install="[NoDelete] Beauty Marks - Racemenu Overlays" sha256="7e644f136efb8420a8cfde18da70256c744f215fa0d454f45d3d34ed38614a23"
++ nexus skyrimspecialedition 130916 file_id=549835 install="[NoDelete] Ancient Beauty Makeup" sha256="383ac655e18b57869eb3418d46783e6083e30604bdf90c56446e9840183e44ef"

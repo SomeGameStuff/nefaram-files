@@ -1,0 +1,5 @@
++ nexus skyrimspecialedition 144558 file_id=608606 install="[NoDelete] SpellBreaker Rework" sha256="860fae74d97931395609c1eaa05a0209c7ef97281ff130c972fcdbbbd9d8b4ee"
++ nexus skyrimspecialedition 140673 file_id=606348 install="[NoDelete] Mehrunes Razor Rework" sha256="2bab1fb26a2cd3cd2772562273aec79cb79fc033faf66cab29aa0ac39ed16222"
++ nexus skyrimspecialedition 143740 file_id=606373 install="[NoDelete] Mace of Molag Bal Rework" sha256="08bd4862d634058709aa9ab60cab5ed0cd2799e2c66b474037bf6bab1a8b356e"
++ nexus skyrimspecialedition 128585 file_id=606256 install="[NoDelete] Harkon's Sword Rework" sha256="6c8476de1445bed950890bf696a798139cd043b6b9e208325efad457fb3aca2c"
++ nexus skyrimspecialedition 147151 file_id=622418 install="[NoDelete] [Armor] Clavicus Vile Artifacts Rework" sha256="235cf069622bced1ac39897d9b7bcaa93bb95ee7fa018d08d404e409a95f48f0"

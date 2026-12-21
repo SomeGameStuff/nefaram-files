@@ -1,0 +1,1 @@
++ manual url="https://github.com/SomeGameStuff/nefaram-files/releases/download/nefaram-mods-2026.07.04/Spatial.Storage.Rings-2026.07.04.zip" install="[NoDelete] 500 Spatial Storage Rings" sha256="6338c00da0c5a6601da521c1daeb7149a7277c7e971f7cfc41281c362e9143fd"
