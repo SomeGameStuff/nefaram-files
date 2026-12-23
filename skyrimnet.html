@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How to set up SkyrimNet 1.3.1 with NEFARAM, Mod Organizer 2, SeverActions, SexLab P+ and Unforgiving Devices.">
+<title>SkyrimNet for NEFARAM</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f5;--text:#212725;--muted:#53615c;--ink:#075e53;--line:#cbd3ca;--shade:#edf1eb}
+@media(prefers-color-scheme:dark){:root{--paper:#181d1c;--text:#e6eae6;--muted:#afbbb4;--ink:#86dac1;--line:#404d48;--shade:#242e2a}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--text);font:1.055rem/1.62 system-ui,sans-serif;margin:0}
+main{max-width:49rem;margin:auto;padding:clamp(1.1rem,4vw,2.2rem);overflow-wrap:anywhere}
+header{padding-top:1.25rem}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+h1{font:700 clamp(2.15rem,6vw,3.15rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:.4rem 0 .8rem}
+h2{font-size:1.48rem;margin:0 0 .8rem}h3{font-size:1.08rem;margin:1.35rem 0 .45rem}
+p,ul,ol{margin:.55rem 0 .85rem}ul,ol{padding-left:1.35rem}li{padding-left:.2rem;margin:.45rem 0}
+li::marker{color:var(--ink);font-weight:650}a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover,a:focus-visible{text-decoration-thickness:2px}
+nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem;font-size:.95rem;margin-top:1.4rem}
+section,footer{border-top:1px solid var(--line);padding-top:1.65rem;margin-top:1.85rem}
+small,footer{color:var(--muted);font-size:.9rem}
+code,kbd{font: .91em/1.5 Consolas,monospace;background:var(--shade);border-radius:.22rem;padding:.09em .26em}
+kbd{border:1px solid var(--line);white-space:nowrap}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--shade);padding:1rem;border-left:3px solid var(--ink);font-size:.96rem}
+pre code{padding:0}
+table{width:100%;border-collapse:collapse;font-size:.97rem}th,td{border-bottom:1px solid var(--line);padding:.52rem .25rem;text-align:left;vertical-align:top}th{width:57%;font-weight:500}
+details{margin:1.15rem 0}summary{cursor:pointer;color:var(--ink);font-weight:650}
+@media print{body{font-size:10pt;background:white;color:black}main{padding:0}nav,footer{display:none}h2,h3{break-after:avoid}tr,li,pre{break-inside:avoid}a{color:black}}
+</style>
+</head>
+<body>
+<main id="top">
+<header>
+<small>NEFARAM 18 &nbsp; / &nbsp; Skyrim SE 1.6.1170 &nbsp; / &nbsp; 23 December 2026</small>
+<h1>SkyrimNet for NEFARAM</h1>
+<p>I use SkyrimNet 1.3.1 with SeverActions, Nether’s Follower Framework (NFF) and SexLab P+. These are the versions and settings I use on a copy of my NEF-ORD profile. If you only want to talk to NPCs, stop after step 2.</p>
+<nav aria-label="Jump to a section">
+<a href="#profile">Profile</a><a href="#core">SkyrimNet</a><a href="#actions">SeverActions</a><a href="#bridges">SexLab and devices</a><a href="#extras">Add-ons</a><a href="#checks">Checks</a>
+</nav>
+</header>
+<section id="profile">
+<h2>1. Copy your MO2 profile</h2>
+<ol>
+<li>Start with a working NEFARAM install. In Mod Organizer 2, open <strong>Manage Profiles</strong>, select the profile you play and click <strong>Copy</strong>. Name the copy <code>NEFARAM-SkyrimNet</code> and select it.</li>
+<li>Use profile-specific saves. Start a new game or copy a save and its matching <code>.skse</code> file into the new profile’s <code>saves</code> folder. Keep the originals.</li>
+<li>Create two empty mods in the left pane. Name them <code>SkyrimNet Runtime Output</code> and <code>SkyrimNet Pandora Output</code>. Enable both in the copy and give them higher priority than the existing outputs.</li>
+<li>In <strong>Edit Executables</strong>, set <strong>Create files in mod instead of overwrite</strong> for <strong>PLAY NEFARAM</strong> to the runtime output. Set <strong>Pandora Behaviour Engine+</strong> to the Pandora output. Keep the existing NEFARAM output mods enabled.</li>
+</ol>
+<p>MO2 profiles share installed mod folders. Install each addition as a separate mod. If your list already has a different version, give the new copy a distinct name and enable only one version in this profile.</p>
+</section>
+<section id="core">
+<h2>2. Get one NPC talking</h2>
+<ol>
+<li>Check the <a href="https://github.com/FatelessAI/SkyrimNet-GamePlugin#requirements">SkyrimNet requirements</a>. My list already has SKSE, Address Library, PapyrusUtil, powerofthree’s Papyrus Extender and Tweaks, Prisma UI and Media Keys Fix. Leave <strong>Load EditorIDs</strong> enabled in Tweaks.</li>
+<li>Install <a href="https://github.com/FatelessAI/SkyrimNet-GamePlugin/releases/tag/v1.3.1-rc1">SkyrimNet 1.3.1</a> from <code>SkyrimNet-1.3.1-rc1.zip</code> using MO2’s <strong>Install a new mod from an archive</strong>. Enable the mod and <code>SkyrimNet.esp</code>.</li>
+<li>Launch <strong>PLAY NEFARAM</strong>. While the game is running, open <a href="http://localhost:8080/">http://localhost:8080</a> on the same PC. Complete the setup wizard. I sign in to <a href="https://fateless.ai/">Fateless</a> for dialogue and speech. You can also configure your own provider. Keep your credentials private.</li>
+<li>Load the test save. Face one awake NPC, press <kbd>F1</kbd>, type a greeting and send it. Wait for a spoken reply. Try <kbd>F4</kbd> for voice input. My dashboard key is <kbd>F6</kbd>. Leave continuous mode off during setup. <kbd>F10</kbd> toggles it.</li>
+</ol>
+<h3>My voice and conversation settings</h3>
+<p>I use <code>fateless/dialogue</code>, Fateless TTS (<code>fateless/speech</code>) and English Whisper <code>small</code> with GPU support for microphone input. Narration is on and pauses during combat.</p>
+<p>These values limit how many nearby NPCs join in. Use the dashboard, or edit the matching fields in the active <code>SKSE/Plugins/SkyrimNet/config/SkyrimNet.yaml</code> with Skyrim closed. Keep the rest of the file.</p>
+<table aria-label="Conversation settings">
+<tbody>
+<tr><th scope="row">Speaker selection</th><td>Strict</td></tr>
+<tr><th scope="row">Interaction distance, current and normal</th><td>600 for both</td></tr>
+<tr><th scope="row">Whisper distance</th><td>200</td></tr>
+<tr><th scope="row">Nearby NPC awareness multiplier</th><td>1</td></tr>
+<tr><th scope="row">Pinned target range multiplier</th><td>1.5</td></tr>
+<tr><th scope="row">Game Master nearby actor radius</th><td>400</td></tr>
+<tr><th scope="row">Check line of sight</th><td>On</td></tr>
+</tbody>
+<details><summary>Exact YAML fields</summary>
+<pre><code>dialogue:
+  speakerSelector:
+    strictness: strict
+interaction:
+  maxDistance: 600
+  normalMaxDistance: 600
+  whisperMaxDistance: 200
+  nearbyNPCAwarenessMultiplier: 1
+  pinnedTargetRangeMultiplier: 1.5
+gamemaster:
+  nearbyActorRadius: 400
+perception:
+  checkLineOfSight: true
+narration:
+  enabled: true
+  disableDuringCombat: true</code></pre>
+</details>
+</section>
+<section id="actions">
+<h2>3. Add SeverActions</h2>
+<p>Exit Skyrim. Install the <a href="https://github.com/Severause/SeverActions/releases/tag/v4.9.2">SeverActions 4.9.2 FOMOD</a>. It includes Magelight UI 1.9.3 and Phantasm 1.3.0. Enable <code>SeverActions.esp</code> and any patches you select.</p>
+<ul>
+<li><strong>Actions.</strong> Basic, Travel, Combat, Brawl, Outfit, Furniture and Follower. I also use Economy, Enterprises, Crafting, Arrest, and Kidnap and Captive. Leave out any actions you don’t want NPCs to use.</li>
+<li><strong>Prompts.</strong> Core Awareness, NPC Familiarity &amp; Reputation, Combat, Brawl, Survival, Arrest/Crime, Follower Companion, Group Meeting and Merchant – Show Anywhere.</li>
+<li><strong>Patches.</strong> AI Overhaul Flee Patch. Select the Daegon Kaekiri Outfit Patch only if you use the matching Daegon version.</li>
+<li><strong>Adult options.</strong> With SLO Aroused NG, I use both <strong>SL Aroused</strong> options and the Fertility Status Prompt. I leave the OSL options, Abort Pregnancy Trigger and Sever’s Hearth off.</li>
+</ul>
+<p>In game, set SeverActions recruitment to <strong>Tracking</strong> so NFF manages followers. Leave scripted companions such as Inigo and Lucien on their own follower systems. Ask a follower to sit down and check that they do it.</p>
+</section>
+<section id="bridges">
+<h2>4. Connect SexLab P+ and devices</h2>
+<p>My profile uses SexLab P+ 2.19.0-dev2, Devious Devices NG and Unforgiving Devices. The <a href="https://github.com/GoodProvider/SkyrimNet_SexLab/blob/0.37.10/docs/players/requirements.md">SexLab bridge requirements</a> specify P+ 2.17 or newer. Check your installed versions first. On Nexus, use Mod Manager Download with NEFARAM’s MO2 instance.</p>
+<ol>
+<li>Check that JContainers, SkyUI, UIExtensions and <a href="https://www.nexusmods.com/skyrimspecialedition/mods/120352">SKSE Menu Framework v3</a> are enabled. Install <a href="https://github.com/SkyrimScripting/MessageBox/releases/tag/v1">Papyrus MessageBox 1.0</a> and <a href="https://www.nexusmods.com/skyrimspecialedition/mods/84329">Dragonborn Voice Over 2</a> (2.0.2.2). I use no DBVO voice pack.</li>
+<li>On <a href="https://www.nexusmods.com/skyrimspecialedition/mods/81928">Ace Animations – SexLab Port</a>, choose <code>aceanimations_romance_sexlab</code> 1.22f. For P+, check for the registry file below first. If it’s missing, install the contents of the <code>Ace_Romance</code> folder from <a href="https://discord.com/channels/906462751101177886/1147800465531215942">Automated SLSB Conversions 1.0</a> as a separate mod. The Discord link requires server access. Let the conversion overwrite the original pack. Check MO2’s Data tab for <code>SKSE/SexLab/Registry/Ace_Romance.slr</code>. P+ reads the registry automatically.</li>
+<li>Install <a href="https://github.com/naitro2010/SkyrimNet_UDNG/releases/tag/alpha12">SkyrimNet DDUDNG alpha 12</a>. Then install <a href="https://github.com/GoodProvider/SkyrimNet_SexLab/releases/tag/0.37.10">SkyrimNet SexLab 0.37.10</a>. Select <strong>Devious Devices bondage</strong>. Leave the DOM handler, SexLab 1.66 patch and first-time option off. Enable the three bridge plugins listed in <a href="#checks">step 6</a>.</li>
+<li>Run <strong>Pandora Behaviour Engine+</strong> through MO2 with your existing NEFARAM selections. Check that Pandora finds <code>Ace_Romance</code> and finishes without errors. The generated files should land in the new Pandora output.</li>
+</ol>
+<p>Keep narration enabled. In the dashboard’s Plugins page, look for <code>severause.severactions</code>, <code>naitro2010.skyrimnet-ddudng</code> and <code>goodprovider.sexlab</code>.</p>
+</section>
+<section id="extras">
+<h2>5. Add the extras you want</h2>
+<p>Enable each mod and its plugins in MO2. Test one addition at a time.</p>
+<ul>
+<li><a href="https://github.com/deadohiosky48/SkyrimNet-Relationships/releases/tag/v2.6.1">Relationships 2.6.1</a> tracks friendships and romance. Choose the light-flagged <code>SNRom_Integration.esp</code> for large load orders. If SeverActions still has <strong>Intimacy &amp; Consent</strong> enabled, turn it off to avoid duplicate relationship prompts.</li>
+<li><a href="https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.6">Delectatio et Dominium 0.6.6</a> connects Baka Interactions, FHU Inflation and SlaveTats. I selected those three and the framework, leaving GS Poses and DeD Defeat off. Open the DeD MCM once. My setup includes a local fix for a Mutagen parsing error in <code>SkyrimNet_BakaIntegration.esp</code>. Skip DeD if that error blocks your patcher.</li>
+<li><a href="https://github.com/FatelessAI/SkyrimNet-Plugins/tree/1e78f593efd0a291fd7b6fa78612b8926fe742db/plugins/min/seen-not-heard">Seen and Not Heard 1.0.1</a> excludes listed child races from AI conversations. Search the SkyrimNet Plugin Hub for the title. For manual installation, put <code>manifest.json</code> and <code>filters/</code> inside <code>SKSE/Plugins/SkyrimNet/external/min.seen-not-heard/</code>.</li>
+<li><a href="https://github.com/urtubesrclogged/BattleSummaries/releases/tag/v1.7.1">Battle Summaries 1.7.1</a> gives NPCs a record of recent fights. I use the defaults.</li>
+<li><a href="https://github.com/Nosimo-SN/AND-Awareness/releases/tag/v1.2.0">AND-Awareness 1.2.0</a> reads clothing coverage from Advanced Nudity Detection 4.x and its KID files. Stay on 1.2.0 with this setup. <a href="https://github.com/Nosimo-SN/AND-Awareness/releases/tag/v1.2.1">Version 1.2.1</a> requires SkyrimNet 1.4.2.</li>
+<li><a href="https://github.com/Oldcustard/BioForge/releases/tag/v1.1.2">BioForge 1.1.2</a> fills in missing NPC biographies. Open BioForge in SKSE Menu Framework v3, scan a small area and review the results before saving.</li>
+<li><a href="https://github.com/johnsonjoe1/SkyrimNetMessagelessImmersion/releases/tag/valpha0.7.5">Messageless Immersion 0.7.5</a> turns game events into player thoughts. Enable <code>SNMI_Papyrus_Bridge.esp</code>. I use the external triggers and set the following in <code>SKSE/Plugins/SkyrimNetMessagelessImmersion.ini</code> to cut repeated comments and duplicate clothing reactions.
+<pre><code>DebugLogging=0
+EnableConstantWhining=0
+EnableANDNudityThoughts=0</code></pre></li>
+</ul>
+<p>My local Sleep Filter, Agreements, Collar Agreements and Device Bargains are separate projects. The public downloads above leave out their custom rules and dialogue.</p>
+</section>
+<section id="checks">
+<h2>6. Check the load order and test</h2>
+<p>This is the relative order of the public plugins in MO2’s right pane. Skip entries for mods you left out. Keep the rest of NEFARAM in its existing order.</p>
+<pre><code>SkyrimNet.esp
+SeverActions.esp
+AIO-SeverActions-Patch.esp
+SkyrimNetUDNG.esp
+SkyrimNet_SexLab.esp
+SkyrimNet_SexLab_Handler_UDNG.esp
+DeD_Framework.esp
+SkyrimNet_BakaIntegration.esp
+SNRom_Integration.esp
+SNMI_Papyrus_Bridge.esp</code></pre>
+<p>Check for missing masters before launching. On the copied save, try a conversation, a follower command and a short scene. Confirm you regain control when the scene ends. Save to a new slot and reload.</p>
+<p>If the dashboard won’t open, confirm that Skyrim is running through SKSE and check <code>Documents/My Games/Skyrim Special Edition/SKSE/SkyrimNet.log</code>. If an add-on is missing, check its folder in MO2’s Data tab for an extra <code>Data</code> directory.</p>
+<p>To go back, exit Skyrim, switch to your original MO2 profile and load a save from before the installation.</p>
+</section>
+<footer><a href="#top">Back to top</a> &nbsp; · &nbsp; <a href="./">NEFARAM add-ons guide</a></footer>
+</main>
+</body>
+</html>
