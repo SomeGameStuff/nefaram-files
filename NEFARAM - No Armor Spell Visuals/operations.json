@@ -1,0 +1,52 @@
+﻿[
+    {
+        "formid":  "051B15:Skyrim.esm",
+        "field_path":  "HitShader",
+        "value":  "null"
+    },
+    {
+        "formid":  "051B15:Skyrim.esm",
+        "field_path":  "HitEffectArt",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7A:Skyrim.esm",
+        "field_path":  "HitShader",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7A:Skyrim.esm",
+        "field_path":  "HitEffectArt",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7B:Skyrim.esm",
+        "field_path":  "HitShader",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7B:Skyrim.esm",
+        "field_path":  "HitEffectArt",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7C:Skyrim.esm",
+        "field_path":  "HitShader",
+        "value":  "null"
+    },
+    {
+        "formid":  "059B7C:Skyrim.esm",
+        "field_path":  "HitEffectArt",
+        "value":  "null"
+    },
+    {
+        "formid":  "0CDB75:Skyrim.esm",
+        "field_path":  "HitShader",
+        "value":  "null"
+    },
+    {
+        "formid":  "0CDB75:Skyrim.esm",
+        "field_path":  "HitEffectArt",
+        "value":  "null"
+    }
+]
