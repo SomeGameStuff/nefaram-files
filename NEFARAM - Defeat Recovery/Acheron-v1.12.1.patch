@@ -1,0 +1,253 @@
+diff --git a/src/Acheron/Defeat.cpp b/src/Acheron/Defeat.cpp
+index 1c7dcec..177ebfb 100644
+--- a/src/Acheron/Defeat.cpp
++++ b/src/Acheron/Defeat.cpp
+@@ -102,10 +102,11 @@ namespace Acheron
+                 logger::info("{:X} ({}) is still being defeated, delaying rescue", a_victim->GetFormID(), a_victim->GetDisplayFullName());
+                 {
+                     auto victim = a_victim->GetHandle();
+-                    std::thread{ [victim, undo_pacify]() {
++                    std::thread{ [victim, undo_pacify, data]() {
+                         std::this_thread::sleep_for(100ms);
+                         SKSE::GetTaskInterface()->AddTask([=]() {
+-                            RescueActor(victim.get().get(), undo_pacify);
++                            if (const auto actor = victim.get(); actor && GetVictimData(actor->GetFormID()) == data)
++                                RescueActor(actor.get(), undo_pacify);
+                         });
+                     } }.detach();
+                 }
+@@ -169,7 +170,8 @@ namespace Acheron
+             std::thread([victim]() {
+                 std::this_thread::sleep_for(4s);
+                 SKSE::GetTaskInterface()->AddTask([=]() {
+-                    UndoPacify(victim.get().get());
++                    if (const auto actor = victim.get(); actor && !IsDamageImmune(actor.get()))
++                        UndoPacify(actor.get());
+                 });
+             }).detach();
+         }
+diff --git a/src/Acheron/Defeat.h b/src/Acheron/Defeat.h
+index 1199195..90434c6 100644
+--- a/src/Acheron/Defeat.h
++++ b/src/Acheron/Defeat.h
+@@ -32,6 +32,12 @@ namespace Acheron
+             bool allow_recovery{ true };      // if this actor may passively recover
+             bool mark_for_recovery{ false };  // Rescue this actor the next time they load in?
+             std::atomic<VictimState> state{ VictimState::Defeating };
++            // Transient encounter state. Never persist actor handles across loads.
++            RE::ActorHandle aggressor;
++            bool pending_consequence{ false };
++            float down_time{ 0.0f };
++            float safe_time{ 0.0f };
++            float next_check{ 0.0f };
+         };
+ 
+       public:
+diff --git a/src/Acheron/Hooks/Hooks.cpp b/src/Acheron/Hooks/Hooks.cpp
+index f8fa6d6..b607c53 100644
+--- a/src/Acheron/Hooks/Hooks.cpp
++++ b/src/Acheron/Hooks/Hooks.cpp
+@@ -112,8 +112,20 @@ namespace Acheron
+             return;
+         }
+ 
++        if (!Processing::CanRecoverPlayer(a_player, a_delta))
++            return;
++
+         if (Settings::fKdHealthThresh) {
+-            if (GetAVPercent(a_player, RE::ActorValue::kHealth) >= Settings::fKdHealthThresh) {
++            const float fraction = GetAVPercent(a_player, RE::ActorValue::kHealth);
++            if (fraction >= Settings::fKdHealthThresh) {
++                // Regeneration can continue while down. Get up at the configured
++                // threshold instead of banking a full heal during the fight.
++                auto values = a_player->AsActorValueOwner();
++                const float health = values->GetActorValue(RE::ActorValue::kHealth);
++                const float excess = health * (1.0f - Settings::fKdHealthThresh / fraction);
++                if (excess > 0.0f)
++                    values->RestoreActorValue(RE::ActorValue::kHealth, -excess);
++                logger::info("[defeat recovery] Safe to stand, health fraction={} threshold={}", fraction, Settings::fKdHealthThresh);
+                 Defeat::RescueActor(a_player, true);
+                 return;
+             }
+@@ -318,8 +330,19 @@ namespace Acheron
+             return none;
+         }()) {
+         case healing:
+-            if (Defeat::IsDefeated(target) && Validation::AllowRescueEffect(base))
++            if (Defeat::IsDefeated(target) && Validation::AllowRescueEffect(base)) {
++                const auto victimData = Defeat::GetVictimData(target->GetFormID());
++                const auto caster = effect.caster.get();
++                if (target->IsPlayerRef()) {
++                    // An ongoing quest owns recovery. Only an actual ally can
++                    // revive the player early, never a passive or self effect.
++                    if (!victimData || !victimData->allow_recovery || !caster || caster.get() == target ||
++                        !caster->IsPlayerTeammate() || caster->IsDead(false) || Defeat::IsDamageImmune(caster.get()))
++                        break;
++                }
++                logger::info("[rescue diagnostic] healing effect victim={:X} effect={:X} spell={:X} caster={:X} magnitude={}", target->GetFormID(), base->GetFormID(), effect.spell ? effect.spell->GetFormID() : 0, effect.caster.get() ? effect.caster.get()->GetFormID() : 0, effect.magnitude);
+                 Defeat::RescueActor(target, true);
++            }
+             break;
+         case damaging:
+             if (Defeat::IsDamageImmune(target)) {
+diff --git a/src/Acheron/Hooks/Processing.cpp b/src/Acheron/Hooks/Processing.cpp
+index d2419fa..a4be094 100644
+--- a/src/Acheron/Hooks/Processing.cpp
++++ b/src/Acheron/Hooks/Processing.cpp
+@@ -3,6 +3,7 @@
+ #include "Acheron/Defeat.h"
+ #include "Acheron/Misc.h"
+ #include "Acheron/Resolution.h"
++#include "Acheron/Validation.h"
+ #include "Serialization/EventManager.h"
+ #include "shared/KrisV/Random.h"
+ 
+@@ -85,10 +86,11 @@ namespace Acheron
+         switch (GetDefeatType(a_aggressor.actor)) {
+         case DefeatResult::Defeat:
+             Defeat::DefeatActor(a_victim);
+-            if (Settings::ConsequenceEnabled && a_victim->IsPlayerRef()) {
+-                if (Random::draw<float>(0, 99.9f) < Settings::fMidCombatBlackout) {
+-                    if (CreateResolution(player, a_aggressor, true))
+-                        Defeat::DisableRecovery(true);
++            if (a_victim->IsPlayerRef() && a_aggressor) {
++                if (const auto data = Defeat::GetVictimData(player->GetFormID())) {
++                    data->aggressor = a_aggressor->GetHandle();
++                    data->pending_consequence = Settings::ConsequenceEnabled;
++                    logger::info("[defeat recovery] Waiting for the fight to end");
+                 }
+             }
+             break;
+@@ -99,6 +101,13 @@ namespace Acheron
+                     break;
+ 
+                 if (a_victim->IsPlayerRef() || Defeat::IsDefeated(player)) {
++                    // A separate NPC losing a fight must not start another
++                    // consequence while the player's encounter is pending.
++                    if (!a_victim->IsPlayerRef()) {
++                        const auto data = Defeat::GetVictimData(player->GetFormID());
++                        if (data && (data->pending_consequence || !data->allow_recovery))
++                            break;
++                    }
+                     if (CreateResolution(player, a_aggressor, false)) {
+                         Defeat::DisableRecovery(true);
+                         break;
+@@ -111,10 +120,14 @@ namespace Acheron
+                     if (Settings::DoesPlayerAutoRecover()) {
+                         break;
+                     }
+-                    std::thread([player]() {
++                    const auto victimData = Defeat::GetVictimData(player->GetFormID());
++                    const auto playerHandle = player->GetHandle();
++                    std::thread([playerHandle, victimData]() {
+                         std::this_thread::sleep_for(6s);
+-                        SKSE::GetTaskInterface()->AddTask([player]() {
+-                            Defeat::RescueDelayed(player, false);
++                        SKSE::GetTaskInterface()->AddTask([playerHandle, victimData]() {
++                            const auto actor = playerHandle.get();
++                            if (actor && victimData && Defeat::GetVictimData(actor->GetFormID()) == victimData)
++                                Defeat::RescueDelayed(actor.get(), false);
+                         });
+                     }).detach();
+                 } else {
+@@ -129,6 +142,76 @@ namespace Acheron
+         return true;
+     }
+ 
++    bool Processing::CanRecoverPlayer(RE::PlayerCharacter* player, float delta)
++    {
++        const auto data = Defeat::GetVictimData(player->GetFormID());
++        if (!data || !data->allow_recovery || data->state != Defeat::VictimState::Defeated)
++            return false;
++
++        // Acheron stops combat on the victim. Check the attackers, since the
++        // player's own combat flag can already be clear during the fight.
++        data->down_time += delta;
++        if (data->down_time < data->next_check)
++            return false;
++        data->next_check = data->down_time + 0.5f;
++
++        const auto nearby = [player](RE::Actor* actor) {
++            if (!actor || actor == player || !actor->Is3DLoaded() || actor->IsDead(false) ||
++                Defeat::IsDamageImmune(actor) || actor->AsActorState()->IsBleedingOut() ||
++                actor->AsActorState()->IsUnconscious())
++                return false;
++            if (actor->GetParentCell() != player->GetParentCell() &&
++                (!player->GetWorldspace() || player->GetWorldspace() != actor->GetWorldspace()))
++                return false;
++            return actor->GetPosition().GetDistance(player->GetPosition()) < 4096.0f;
++        };
++
++        auto attacker = data->aggressor.get();
++        if (!nearby(attacker.get()))
++            attacker.reset();
++        bool threat = player->IsInCombat();
++        bool defender = false;
++        for (const auto& handle : RE::ProcessLists::GetSingleton()->highActorHandles) {
++            const auto actor = handle.get();
++            if (!nearby(actor.get()))
++                continue;
++            if (actor->IsPlayerTeammate() && !actor->IsHostileToActor(player)) {
++                if (actor->IsInCombat())
++                    defender = true;
++            } else if (actor->IsHostileToActor(player) && (actor->IsInCombat() ||
++                       actor->GetPosition().GetDistance(player->GetPosition()) < 1024.0f)) {
++                threat = true;
++                if (!attacker)
++                    attacker = actor;
++            }
++        }
++
++        if (threat || attacker) {
++            data->safe_time = 0.0f;
++            if (defender)
++                return false;
++            if (data->pending_consequence && data->down_time >= 4.0f && attacker &&
++                Settings::ConsequenceEnabled && Validation::CanProcessDamage()) {
++                data->pending_consequence = false;
++                logger::info("[defeat recovery] No defender left, resolving defeat against {:X}", attacker->GetFormID());
++                if (CreateResolution(player, { attacker.get(), player }, false)) {
++                    Defeat::DisableRecovery(true);
++                    return false;
++                }
++            }
++            // Escape hatch for a missing quest, disabled consequences or a stale combat flag.
++            if (data->allow_recovery && data->down_time >= 30.0f) {
++                logger::info("[defeat recovery] No quest or defender, using fallback");
++                Defeat::RescueDelayed(player, true);
++            }
++            return false;
++        }
++
++        if (data->safe_time == 0.0f)
++            data->safe_time = data->down_time;
++        return data->down_time >= 8.0f && data->down_time - data->safe_time >= 2.0f;
++    }
++
+     Processing::DefeatResult Processing::GetDefeatType(RE::Actor* a_aggressor)
+     {
+         if (!a_aggressor)
+diff --git a/src/Acheron/Hooks/Processing.h b/src/Acheron/Hooks/Processing.h
+index 1f41fa2..76ee270 100644
+--- a/src/Acheron/Hooks/Processing.h
++++ b/src/Acheron/Hooks/Processing.h
+@@ -32,6 +32,7 @@ namespace Acheron
+         /// @param aggressor The aggressor which did the final attack
+         /// @return if the victim was successfully defeated
+         static bool RegisterDefeat(RE::Actor* victim, const AggressorInfo& aggressor);
++        static bool CanRecoverPlayer(RE::PlayerCharacter* player, float delta);
+ 
+       private:
+         static RE::Actor* GetNearValidAggressor(RE::Actor* a_victim);
+diff --git a/src/Papyrus/Functions.cpp b/src/Papyrus/Functions.cpp
+index 2c623d3..9ac193d 100644
+--- a/src/Papyrus/Functions.cpp
++++ b/src/Papyrus/Functions.cpp
+@@ -27,6 +27,7 @@ namespace Papyrus
+             a_vm->TraceStack("Cannot Rescue a none Actor", a_stackID);
+             return;
+         }
++        logger::info("[rescue diagnostic] Papyrus RescueActor victim={:X} stack={} release={}", a_actor->GetFormID(), a_stackID, undopacify);
+         auto actor = a_actor->GetHandle();
+         SKSE::GetTaskInterface()->AddTask([=]() {
+             Acheron::Defeat::RescueActor(actor.get().get(), undopacify);
