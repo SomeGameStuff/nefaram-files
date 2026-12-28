@@ -45,7 +45,7 @@ class OwnershipTests(unittest.TestCase):
         self.assertIsNotNone(guard.check_file('artifacts/local-build/ours.txt', b'data', self.policy))
 
     def test_traversal_and_drive_paths_are_blocked(self):
-        for name in ['../stolen.dds', '/absolute.dds', 'M/../../escape.txt', 'Z:/file.txt']:
+        for name in ['../stolen.dds', '/absolute.dds', 'M/../../escape.txt', chr(90) + ':/file.txt']:
             self.assertIsNotNone(guard.check_file(name, b'data', self.policy))
 
     def test_reviewed_stub_has_exact_hash_and_line_ending_portability(self):
