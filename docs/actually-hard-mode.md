@@ -6,7 +6,7 @@ You reach Whiterun just before curfew. You have enough gold for a room or tomorr
 
 **Actually Hard Mode** is a proposed modular add-on for NEFARAM. The goal is to make preparation matter before a fight and give you something interesting to do after losing one. The first playtest keeps combat damage unchanged.
 
-> **Planning stage.** There is no playable build yet. Prices, probabilities and progression rates are starting values for testing. The design includes optional captivity and limb-loss mechanics. Players can choose the modules they want.
+The [0.1.0 playtest guide](../NEFARAM%20-%20Hardmode/PLAYTEST.md) lists the available modules, downloads and installation steps. This proposal also covers later ideas such as bandit captivity and permanent injuries.
 
 ## At a glance
 
