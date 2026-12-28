@@ -12,7 +12,7 @@
 
 When a bandit knocks you down, you stay down while your companions fight. A healing spell from a teammate can bring you back into the fight. Regeneration alone can't put you back on your feet in front of the attacker.
 
-[Download the MO2 installer](https://github.com/SomeGameStuff/nefaram-files/releases/download/defeat-recovery-v1.0.0/NEFARAM-Defeat-Recovery-1.0.0.zip) Â· [Release and source archive](https://github.com/SomeGameStuff/nefaram-files/releases/tag/defeat-recovery-v1.0.0)
+[Download the MO2 installer](https://github.com/SomeGameStuff/nefaram-files/releases/download/defeat-recovery-v1.0.0/NEFARAM-Defeat-Recovery-1.0.0.zip) · [Release and source archive](https://github.com/SomeGameStuff/nefaram-files/releases/tag/defeat-recovery-v1.0.0)
 
 ## Installation
 

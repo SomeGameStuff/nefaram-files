@@ -8,7 +8,7 @@
 > where a project has a `LocalPatches` folder.
 
 
-**[Open the NEFARAM 18 add-on guide](https://somegamestuff.github.io/nefaram-files/)** Â· Browse by type, compare your MO2 profile and download installer groups. [Get the offline ZIP](https://somegamestuff.github.io/nefaram-files/NEFARAM-18-Addons-Guide.zip)
+**[Open the NEFARAM 18 add-on guide](https://somegamestuff.github.io/nefaram-files/)** · Browse by type, compare your MO2 profile and download installer groups. [Get the offline ZIP](https://somegamestuff.github.io/nefaram-files/NEFARAM-18-Addons-Guide.zip)
 
 Source and packaged files for local NEFARAM add-on mods.
 

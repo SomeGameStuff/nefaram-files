@@ -5,7 +5,7 @@ $ErrorActionPreference = 'Stop'
 $projectRoot = $PSScriptRoot
 $dataRoot = Join-Path $projectRoot 'Final MO2 Mod'
 $translationMap = Get-Content -LiteralPath (Join-Path $projectRoot 'translation-codex-final.json') -Raw
-if ($translationMap -notmatch '"Angemessene Kleidung fÃ¼r eine Land Sklavin"\s*:\s*"Appropriate clothing for a farm slave"') {
+if ($translationMap -notmatch '"Angemessene Kleidung für eine Land Sklavin"\s*:\s*"Appropriate clothing for a farm slave"') {
     throw 'Final translation map is missing the farm-slave clothing translation.'
 }
 # Extracted review catalogs are local-only. Validate the authored map and local output below.

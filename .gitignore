@@ -385,3 +385,8 @@ __pycache__/
 /lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc
 /lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc
 /practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc
+
+# Wildcard roots for local downloaded/staged dependencies.
+/SkyrimNet-Asha-*/*
+/Sleepo-Outfit-*-Asset-Fixes/runtime/*
+/Ordinator Setup */Guide/*

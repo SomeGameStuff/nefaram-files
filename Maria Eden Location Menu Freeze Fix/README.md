@@ -42,7 +42,7 @@ Install `[NoDelete] Maria Eden Location Menu Freeze Fix` after
 No plugin is required.
 
 This patch is safe to add to an existing save. Load a save made before triggering
-the frozen menu and test **Numpad Enter â†’ Location Menu**.
+the frozen menu and test **Numpad Enter → Location Menu**.
 
 ## Build
 

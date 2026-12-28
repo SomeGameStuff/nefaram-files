@@ -1,8 +1,8 @@
-# NEFARAM â€” Agent Guide
+# NEFARAM — Agent Guide
 
 Canonical knowledge for AI agents (Claude Code, OpenAI Codex) working on this Skyrim
 modding setup. `CLAUDE.md` in this repo and in `<mo2-root>` are symlinks to this
-file â€” edit here, never in the symlink copies.
+file — edit here, never in the symlink copies.
 
 ## Repository privacy and portability
 
@@ -18,7 +18,7 @@ drive-letter paths and home-directory paths and review the complete diff.
 ## What this is
 
 - **NEFARAM**: a Wabbajack-installed Skyrim SE/AE (game build **1.6.1170**, SKSE
-  `skse64_1_6_1170`) modlist â€” ~2,237 MO2 mods, ~1,900 plugin lines â€” plus ~20
+  `skse64_1_6_1170`) modlist — ~2,237 MO2 mods, ~1,900 plugin lines — plus ~20
   locally-developed add-on mods sourced from this repository.
 - Two working areas, never interchangeable:
 
@@ -64,16 +64,16 @@ Release artifacts go to `<repo-root>\artifacts`.
 |---|---|
 | MO2 root (portable) | `<mo2-root>` (`portable.txt`, instance-local) |
 | Active profile | `<mo2-root>\profiles\NEFARAM` (only profile) |
-| Profile INIs | `profiles\NEFARAM\Skyrim.ini` etc. â€” Papyrus logging toggles live here |
+| Profile INIs | `profiles\NEFARAM\Skyrim.ini` etc. — Papyrus logging toggles live here |
 | Saves | `profiles\NEFARAM\saves` (profile-local; `WABBAJACK_INCLUDE_SAVES` marker) |
 | Installed mods | `<mo2-root>\mods` (2,237 folders) |
-| Game Root (stock game) | `<mo2-root>\Game Root` â€” `SkyrimSE.exe`, SKSE, **ENB + ReShade live here only** |
-| Real Steam game | `<game-install>` â€” Papyrus Compiler lives here only |
+| Game Root (stock game) | `<mo2-root>\Game Root` — `SkyrimSE.exe`, SKSE, **ENB + ReShade live here only** |
+| Real Steam game | `<game-install>` — Papyrus Compiler lives here only |
 | MO2 logs | `<mo2-root>\logs` |
 | Crash dumps (MO2) | `<mo2-root>\crashDumps` |
 | Crash Logger reports | `Documents\My Games\Skyrim Special Edition\SKSE\crash-*.log` |
 | Papyrus logs | `Documents\My Games\Skyrim Special Edition\Logs\Script\Papyrus.0.log` |
-| Overwrite | `<mo2-root>\overwrite` â€” inspect before assuming output is lost |
+| Overwrite | `<mo2-root>\overwrite` — inspect before assuming output is lost |
 
 Never commit or paste secrets. Keep local secret/config files outside tracked project
 folders or in ignored paths. The runtime's local metadata is not a repository.
@@ -88,7 +88,7 @@ ModGroupInstaller. Check here before assuming a tool is missing.
 
 - Compiler: `<game-install>\Papyrus Compiler\PapyrusCompiler.exe`
 - Vanilla script source (canonical, durable): `<repo-root>\tools\vanilla-source\Source\Scripts`
-  (includes `TESV_Papyrus_Flags.flg`). Legacy copy at `<temporary-vanilla-source>` â€”
+  (includes `TESV_Papyrus_Flags.flg`). Legacy copy at `<temporary-vanilla-source>` —
   `<temporary>` is volatile, do not rely on it.
 - Typical invocation per script:
   `PapyrusCompiler.exe <script>.psc -f="<vanilla>\TESV_Papyrus_Flags.flg" -i="<src>;<vanilla>" -o="<out>"`
@@ -100,22 +100,22 @@ ModGroupInstaller. Check here before assuming a tool is missing.
 - SSEEdit: `<mo2-root>\tools\SSEEdit\SSEEdit.exe`
 - Headless pattern: `SSEEdit.exe -D:'<Data dir>' -IKnowWhatImDoing -nobuildrefs -autoload -script:'<script>.pas' -autoexit`
   (or explicit plugin list instead of `-autoload` for small jobs).
-- xEdit launched outside MO2 does **not** see MO2's virtual Data â€” pass `-D:` and/or an
+- xEdit launched outside MO2 does **not** see MO2's virtual Data — pass `-D:` and/or an
   explicit plugin list, or build a scratch `Data` dir with the needed plugins copied in.
 - For generated plugins this repo uses Mutagen (`dotnet run`) generators
   (e.g. `Spatial Storage Rings Work\ssr-mutagen-build`, NVLC `MutagenGenerator`) or
   xEdit Pascal scripts; keep generators in the repo.
 - `Game.GetFormFromFile` needs the plugin-local FormID: strip the load-order byte
-  (`0x05000806` â†’ `0x000806`).
+  (`0x05000806` → `0x000806`).
 
 ## MO2 conventions in this setup
 
 - Local mods use `[NoDelete] NNN <Name>` in the left pane (numbered priority slots:
-  010 HVL, 360 LEA, 390 SPERG patch, 400 Lola voices, 500 SSR, 600â€“612 Lola patches,
+  010 HVL, 360 LEA, 390 SPERG patch, 400 Lola voices, 500 SSR, 600–612 Lola patches,
   unnumbered for the rest). `[NoDelete]` = survive list-wide cleanups.
 - `modlist.txt` order can appear **reversed** from the MO2 UI left pane. `+` = enabled,
   `-` = disabled. Verify ordering in MO2 after scripted edits.
-- A loose file in a higher-priority mod wins over BSA-packed copies â€” the standard
+- A loose file in a higher-priority mod wins over BSA-packed copies — the standard
   override mechanism for script patches here.
 - `plugins.txt` entries are `*`-prefixed when enabled.
 
@@ -134,17 +134,17 @@ ModGroupInstaller. Check here before assuming a tool is missing.
 | `dollform` | `[NoDelete] Bodymorph Alterations` | `Dollform.esp` | `cfl_*form*`; Build-And-Validate.ps1; `bat BodymorphStartMCM` repair |
 | `feral` | `Feral - Bodymorph Addon` | `Feral.esp` (build-output) | `cfl_Feral*`; v5 progression complete 2026-07 |
 | `NEFARAM - Vampire Lord Consequences` | `NEFARAM - Vampire Lord Consequences` | generated (xEdit/Mutagen) | Plan: `VampireLordConsequencesPlan.md` at MO2 root |
-| `NEFARAM-Flawed-Wardrobe` | `NEFARAM - Flawed Wardrobe` | 4Ã— `*_Catalogue*.esl` | |
+| `NEFARAM-Flawed-Wardrobe` | `NEFARAM - Flawed Wardrobe` | 4× `*_Catalogue*.esl` | |
 | `NEFARAM Armor Economy Patcher` | `[NoDelete] NEFARAM Armor Economy Patch` | `NEFARAM_ArmorEconomyPatch.esp` (generated) | Separate audit/build launchers; current build excludes VIGILANT; reports under `artifacts\` |
 | `practical-defeat-humanoid-robbery-only` | `NEFARAM - Practical Defeat Humanoid Robbery Only` | none | |
 | `Lola DOM Handler Patch` | `[NoDelete] 600 Lola DOM Handler Patch` | `Lola DOM Handler Patch.esp` | |
 | `LolaOutfitGracePatch` | `[NoDelete] 611 Lola Outfit Zone Grace Patch` | none | |
 | `LolaVampireLordClothingRestrictionPatch` | `[NoDelete] 612 Lola Vampire Lord Clothing Restriction Patch` | none | `vkjarmorrestriction.pex` override |
-| â€” | `[NoDelete] 610 Lola Vampire Lord Outfit Task Patch` | ? | âš  Installed mod with no repo source found â€” locate or recreate |
+| — | `[NoDelete] 610 Lola Vampire Lord Outfit Task Patch` | ? | ⚠ Installed mod with no repo source found — locate or recreate |
 | `MCM Recorder Hard Mode` | (played via upstream MCM Recorder) | none | Documentation only |
 | `ToH Typo Patch` | not currently in `mods\` (verify) | `ToH Typo Patch.esp` | Packaged zip in repo root |
-| `cfl-lolaaddon-outfits` | n/a | â€” | Outfit-config notes for upstream `cfl_LolaAddon_` |
-| `BNPPlayerSkinDllPoc` | relates to `[BnP] Player Toggle Source` + `[Patch] BnP Player Nord Vampire Toggle` | â€” | PoC; BNP* generators in MO2 `__temp__` |
+| `cfl-lolaaddon-outfits` | n/a | — | Outfit-config notes for upstream `cfl_LolaAddon_` |
+| `BNPPlayerSkinDllPoc` | relates to `[BnP] Player Toggle Source` + `[Patch] BnP Player Nord Vampire Toggle` | — | PoC; BNP* generators in MO2 `__temp__` |
 
 Tooling in `tools/`: ModGroupInstaller, ModListCompare, NexusFileResolver,
 vanilla-source (gitignored). Shared agent skills in `agent-skills/`.
@@ -153,17 +153,17 @@ vanilla-source (gitignored). Shared agent skills in `agent-skills/`.
 
 Live in `agent-skills/`, symlinked into `~/.claude/skills` and `~/.codex/skills`:
 
-- `skyrim-mo2-papyrus-modding` â€” building/patching mods (Papyrus, loose overrides, config)
-- `skyrim-papyrus-triage` â€” script lag / save backlog diagnosis, ReSaver helpers
-- `skyrim-crash-analyzer` â€” crash log analysis (`scripts/analyze_skyrim_crash.py`)
-- `nefaram-mod-release` â€” packaging + GitHub releases (`scripts/package-nefaram-mod.ps1`)
+- `skyrim-mo2-papyrus-modding` — building/patching mods (Papyrus, loose overrides, config)
+- `skyrim-papyrus-triage` — script lag / save backlog diagnosis, ReSaver helpers
+- `skyrim-crash-analyzer` — crash log analysis (`scripts/analyze_skyrim_crash.py`)
+- `nefaram-mod-release` — packaging + GitHub releases (`scripts/package-nefaram-mod.ps1`)
 
 ## Knowledge docs (`docs/`)
 
-- `docs/script-prefix-map.md` â€” script prefix â†’ owning mod (ownership gotchas)
-- `docs/known-issues.md` â€” fixed bugs, root causes, where the fix lives
-- `docs/environment-quirks.md` â€” MO2/xEdit/Papyrus gotchas for this machine
-- `docs/own-mods-api.md` â€” plugins, configs, entry points of our own mods
+- `docs/script-prefix-map.md` — script prefix → owning mod (ownership gotchas)
+- `docs/known-issues.md` — fixed bugs, root causes, where the fix lives
+- `docs/environment-quirks.md` — MO2/xEdit/Papyrus gotchas for this machine
+- `docs/own-mods-api.md` — plugins, configs, entry points of our own mods
 
 ## Research artifacts (at MO2 root, not in git)
 
