@@ -25,12 +25,28 @@
 4. For the zero-gold start and the other optional local patches, extract `Actually-Hard-Mode-Local-Addons-0.1.0.zip` and follow its README. It builds MO2-ready archives from the dependency files on your machine. Install the archives above their source mods in priority.
 5. Launch SKSE. For the starting rules, choose **New**, finish character creation, and start the adventure. The start patch never clears the gold of an established save. Choose **New Game → Start in Whiterun jail** in the Hard Mode MCM before departing if you want the prisoner start. That route starts with a five-gold bounty and zero gold in your purse. It uses the usual sentence and return of property.
 
+## Recommended companion mods
+
+For Companions membership that has to be earned, install these two mods separately:
+
+1. [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704), **Companions module only** (3.0.4CP).
+2. [TS - At your Own Pace - Companions joining requirements](https://www.nexusmods.com/skyrimspecialedition/mods/139318) (1.0), loaded after the AYOP Companions plugin.
+
+Kodlak requires **40 in at least one** of One-Handed, Two-Handed, Archery, Block, Light Armor, Heavy Armor or Smithing. **Completing Dragon Rising bypasses the skill gate**; this exception is present in the plugin even though its Nexus description only mentions skills. Smithing alone also qualifies.
+
+AYOP also slows advancement within the Companions. Its default radiant-job thresholds are 10, 25 and 40, adjustable in its MCM. This is a recommended addition to Actually Hard Mode, not a bundled file or a hard dependency of the Core plugins. Download both mods from their authors.
+
+AYOP requires USSEP, already included in NEFARAM. The joining mod needs Backported Extended ESL Support only on Skyrim versions older than 1.6.1130; NEFARAM's 1.6.1170 does not need it for this mod. Load AYOP after existing Companions quest/objective patches, let its scripts win, and load `Companions_Joining_Requirement_AYOP.esp` after `At Your Own Pace - Companions.esp`. Check conflicts with other Companions overhauls before combining them.
+
+Prefer a fresh run and keep a rollback save. The joining gate does not undo existing membership. On `NEF-ORD-Asha-Test`, both plugins, their masters, the admission conditions and AYOP's winning scripts were checked on 28 December 2026; dialogue and quest progression still need in-game testing.
+
 ## What to test
 
 - **Start** · Check that **New** opens your setup room. Start twice outdoors and check that you have zero gold after departure. Try Whiterun jail once and finish the sentence without paying.
 - **Survival** · Let hunger, thirst and withdrawal overlap. Check whether you can tell the sounds apart. Compare a rented bed with an exposed rest, and cancel one rest without passing time.
 - **Display** · Turn on one display setting at a time. Check that the other two stay off, then reload and verify your settings.
 - **Progression** · Discover a marker, finish an objective and complete a quest. If testing ORD Practice, use a skill and spend an attribute and perk on level-up.
+- **Companions (recommended mods)** · Before joining, try Kodlak with all seven qualifying skills below 40 and Dragon Rising incomplete: he should refuse. Raise one qualifying skill to 40 and retry: the joining dialogue should become available. Check the Dragon Rising bypass separately. These are pending gameplay tests.
 - **Followers** · Compare one and two followers under an active Devious Followers agreement. Note the quoted base rate and actual debt change.
 
 Report your NEFARAM profile, enabled add-ons, start type, and what happened before the problem. Include whether you could continue without a console command.
