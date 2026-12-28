@@ -25,7 +25,9 @@
 4. For the zero-gold start and the other optional local patches, extract `Actually-Hard-Mode-Local-Addons-0.1.0.zip` and follow its README. It builds MO2-ready archives from the dependency files on your machine. Install the archives above their source mods in priority.
 5. Launch SKSE. For the starting rules, choose **New**, finish character creation, and start the adventure. The start patch never clears the gold of an established save. Choose **New Game → Start in Whiterun jail** in the Hard Mode MCM before departing if you want the prisoner start. That route starts with a five-gold bounty and zero gold in your purse. It uses the usual sentence and return of property.
 
-## Recommended companion mods
+## Recommended gameplay add-ons
+
+### Earned Companions membership
 
 For Companions membership that has to be earned, install these two mods separately:
 
@@ -40,6 +42,16 @@ AYOP requires USSEP, already included in NEFARAM. The joining mod needs Backport
 
 Prefer a fresh run and keep a rollback save. The joining gate does not undo existing membership. On `NEF-ORD-Asha-Test`, both plugins, their masters, the admission conditions and AYOP's winning scripts were checked on 28 December 2026; dialogue and quest progression still need in-game testing.
 
+### Strength for heavier equipment
+
+[Burdens Of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/15297) **1.5** makes heavier weapons and armor something you grow into through use. Weapon use builds weapon strength; taking hits and traveling in armor build armor strength. Its MCM controls growth, an allowance for using slightly heavier gear with penalties, optional strength degradation and optional scaling of growth by character body weight. It requires SKSE64 and SkyUI, already present in NEFARAM.
+
+**The author strongly recommends a fresh save.** Installing it into an established game can unequip equipment and prevent using it until strength catches up. Keep the original save for rollback. It is a separate recommended download, not bundled into Core or required by the AHM plugins.
+
+For Actually Hard Mode, turn **Enable Weight Check Hotkey** off in Burdens' MCM: its default U key overlaps NEFARAM's HUD control. The local test profile includes a separate `AHM_BurdensDefaults.esp` light patch that disables this hotkey by default; its reproducible source is in [burdens](burdens/README.md). Public Core 0.1.0 does not include that patch. Burdens still exposes numeric strength in its MCM and equipment-rejection notifications, so this is not yet a fully hidden-information integration.
+
+On `NEF-ORD-Asha-Test`, the plugin's master, three scripts and winning hotkey override were checked on 28 December 2026. Strength growth, existing-save behavior, custom-weight equipment and interaction with scripted outfits and Devious Devices still need in-game testing. The original Burdens files are unchanged.
+
 ## What to test
 
 - **Start** · Check that **New** opens your setup room. Start twice outdoors and check that you have zero gold after departure. Try Whiterun jail once and finish the sentence without paying.
@@ -47,6 +59,7 @@ Prefer a fresh run and keep a rollback save. The joining gate does not undo exis
 - **Display** · Turn on one display setting at a time. Check that the other two stay off, then reload and verify your settings.
 - **Progression** · Discover a marker, finish an objective and complete a quest. If testing ORD Practice, use a skill and spend an attribute and perk on level-up.
 - **Companions (recommended mods)** · Before joining, try Kodlak with all seven qualifying skills below 40 and Dragon Rising incomplete: he should refuse. Raise one qualifying skill to 40 and retry: the joining dialogue should become available. Check the Dragon Rising bypass separately. These are pending gameplay tests.
+- **Burdens (recommended mod)** · On a fresh test run, compare light equipment with gear above the allowed strength plus allowance. Exercise weapons and travel in armor, then check growth through play. Confirm the weight-check hotkey is off. Check scripted outfits and locked devices for unwanted unequip attempts. Gameplay compatibility is pending.
 - **Followers** · Compare one and two followers under an active Devious Followers agreement. Note the quoted base rate and actual debt change.
 
 Report your NEFARAM profile, enabled add-ons, start type, and what happened before the problem. Include whether you could continue without a console command.
