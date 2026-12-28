@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "1a7c530b2c841a94c0790c1e53749847ad86e5a2ac78a375e72f76515968b6a3",
+  "result_sha256": "dd456a7a692f4fdaa708696736b7d4c311df7ca51a747c56ad9543ead916f5f5",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Crawl"
+    }
+  ]
+}

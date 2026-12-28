@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "7d9ffc0f4334503dc6c576f082876777b7c1c9c11d5a562f877abeed8e8c46b4",
+  "result_sha256": "8f7992f27ba839e786f19079f5fbc2bd9a40556f0bfde0ff47f257ac37b80beb",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Sweep"
+    }
+  ]
+}

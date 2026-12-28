@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "6a18e509153c44476baf6d66b1f5e7cde78e1a930da10e910395f66c026c7826",
+  "result_sha256": "906384db7a92dc373fa9f83d8587d609cfd8919b44c47f349afb9e6403bc0df2",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Paired"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Foot on face"
+    }
+  ]
+}

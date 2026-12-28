@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEPFarmerSlaverySlaveAlias.psc",
+  "target": "Maria Eden Quest Startup Fix/Source/Scripts/MEPFarmerSlaverySlaveAlias.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "f22f19880efc626a860da7415f315c37005839f49eb42c85b095503aa220b786",
+  "result_sha256": "b13cc2b73bc925ea98407e3b3cc960df0466f64652c0a89ea0df493d7b7be289",
+  "edits": [
+    {
+      "start": 60,
+      "end": 65,
+      "text": "\n\n"
+    }
+  ]
+}

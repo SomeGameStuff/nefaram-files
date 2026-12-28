@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "72fe048e8480bc18042bbec57acf8dd0ded2c35cfb2948275c93520305ce9d51",
+  "result_sha256": "dbdc11a4ba286e911b08a65e137d85612bf8df2ed83e821b23c69558bfbff817",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Serve drinks"
+    }
+  ]
+}

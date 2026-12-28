@@ -14,3 +14,374 @@ tools/vanilla-source/
 tools/ModListCompare/out/
 tools/ModListCompare/out_ultimate_overhaul/
 artifacts/
+
+# Original dependencies and locally reconstructed derivatives are not redistributable project sources.
+/artifacts/*
+/vcpkg/*
+/downloads/*
+/staging/*
+/tools/vanilla-source/*
+/Asha - BnP Character/Build/*
+/NPC Names/staging/*
+/NEFARAM - Hardmode/BuildOutput/*
+/Maria Eden English Translation/Final MO2 Mod/*
+/Maria Eden English Translation/Data/*
+/Maria Eden English Translation/Catalogs/*
+/Maria Eden English Translation/Codex Review/*
+/Maria Eden - Legacy Simple Slavery Record Shim/mod/*
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/*
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaHotkeys.json
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_local_*
+*.zip
+*.7z
+*.rar
+*.dll
+*.exe
+*.swf
+*.bsa
+*.ba2
+__pycache__/
+
+# Exact removed sources/outputs; recipe JSON remains tracked.
+/LolaOutfitGracePatch/Scripts/cfl_TaskOutfit.pex
+/LolaOutfitGracePatch/Source/Scripts/cfl_TaskOutfit.psc
+/Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlavery.esp
+/Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlaveryRebuild.esp
+/Maria Eden Auction Inspection Timeout Fix/Scripts/MEP_AuctionQuest.pex
+/Maria Eden Auction Inspection Timeout Fix/Source/Scripts/MEP_AuctionQuest.psc
+/Maria Eden English Translation/Catalogs/MariaBase.json
+/Maria Eden English Translation/Catalogs/MariaDevices.json
+/Maria Eden English Translation/Catalogs/MariaProstitution.json
+/Maria Eden English Translation/Catalogs/MariaProstitutionMarkers.json
+/Maria Eden English Translation/Catalogs/MariaSlaveLocations.json
+/Maria Eden English Translation/Catalogs/MariaWhoreLocations.json
+/Maria Eden English Translation/Codex Review/audit-location-facing.json
+/Maria Eden English Translation/Codex Review/audit-translated-german-residue.json
+/Maria Eden English Translation/Codex Review/audit-unchanged-likely-german.json
+/Maria Eden English Translation/Codex Review/audit-unchanged-location-german.json
+/Maria Eden English Translation/Codex Review/input/batch-000.json
+/Maria Eden English Translation/Codex Review/input/batch-001.json
+/Maria Eden English Translation/Codex Review/input/batch-002.json
+/Maria Eden English Translation/Codex Review/input/batch-003.json
+/Maria Eden English Translation/Codex Review/input/batch-004.json
+/Maria Eden English Translation/Codex Review/input/batch-005.json
+/Maria Eden English Translation/Codex Review/input/batch-006.json
+/Maria Eden English Translation/Codex Review/input/batch-007.json
+/Maria Eden English Translation/Codex Review/input/batch-008.json
+/Maria Eden English Translation/Codex Review/input/batch-009.json
+/Maria Eden English Translation/Codex Review/input/batch-010.json
+/Maria Eden English Translation/Codex Review/input/batch-011.json
+/Maria Eden English Translation/Codex Review/input/batch-012.json
+/Maria Eden English Translation/Codex Review/input/batch-013.json
+/Maria Eden English Translation/Codex Review/input/batch-014.json
+/Maria Eden English Translation/Codex Review/input/batch-015.json
+/Maria Eden English Translation/Codex Review/input/batch-016.json
+/Maria Eden English Translation/Codex Review/input/batch-017.json
+/Maria Eden English Translation/Codex Review/input/batch-018.json
+/Maria Eden English Translation/Codex Review/input/batch-019.json
+/Maria Eden English Translation/Codex Review/input/batch-020.json
+/Maria Eden English Translation/Codex Review/input/batch-021.json
+/Maria Eden English Translation/Codex Review/input/batch-022.json
+/Maria Eden English Translation/Codex Review/input/batch-023.json
+/Maria Eden English Translation/Codex Review/input/batch-024.json
+/Maria Eden English Translation/Codex Review/input/batch-025.json
+/Maria Eden English Translation/Codex Review/input/batch-026.json
+/Maria Eden English Translation/Codex Review/input/batch-027.json
+/Maria Eden English Translation/Codex Review/input/batch-028.json
+/Maria Eden English Translation/Codex Review/input/batch-029.json
+/Maria Eden English Translation/Codex Review/input/batch-030.json
+/Maria Eden English Translation/Codex Review/input/batch-031.json
+/Maria Eden English Translation/Codex Review/input/batch-032.json
+/Maria Eden English Translation/Codex Review/input/batch-033.json
+/Maria Eden English Translation/Codex Review/input/batch-034.json
+/Maria Eden English Translation/Codex Review/input/batch-035.json
+/Maria Eden English Translation/Codex Review/input/batch-036.json
+/Maria Eden English Translation/Codex Review/input/batch-037.json
+/Maria Eden English Translation/Codex Review/input/batch-038.json
+/Maria Eden English Translation/Codex Review/input/batch-039.json
+/Maria Eden English Translation/Codex Review/input/batch-040.json
+/Maria Eden English Translation/Codex Review/input/batch-041.json
+/Maria Eden English Translation/Codex Review/input/batch-042.json
+/Maria Eden English Translation/Codex Review/input/batch-043.json
+/Maria Eden English Translation/Codex Review/input/batch-044.json
+/Maria Eden English Translation/Codex Review/input/batch-045.json
+/Maria Eden English Translation/Codex Review/input/batch-046.json
+/Maria Eden English Translation/Codex Review/input/batch-047.json
+/Maria Eden English Translation/Codex Review/input/batch-048.json
+/Maria Eden English Translation/Codex Review/input/batch-049.json
+/Maria Eden English Translation/Codex Review/input/batch-050.json
+/Maria Eden English Translation/Codex Review/input/batch-051.json
+/Maria Eden English Translation/Codex Review/input/batch-052.json
+/Maria Eden English Translation/Codex Review/input/batch-053.json
+/Maria Eden English Translation/Codex Review/input/batch-054.json
+/Maria Eden English Translation/Codex Review/input/batch-055.json
+/Maria Eden English Translation/Codex Review/input/batch-056.json
+/Maria Eden English Translation/Codex Review/input/batch-057.json
+/Maria Eden English Translation/Codex Review/input/batch-058.json
+/Maria Eden English Translation/Codex Review/input/batch-059.json
+/Maria Eden English Translation/Codex Review/input/batch-060.json
+/Maria Eden English Translation/Codex Review/manifest.json
+/Maria Eden English Translation/Codex Review/manual-overrides.json
+/Maria Eden English Translation/Codex Review/output/batch-000.json
+/Maria Eden English Translation/Codex Review/output/batch-001.json
+/Maria Eden English Translation/Codex Review/output/batch-002.json
+/Maria Eden English Translation/Codex Review/output/batch-003.json
+/Maria Eden English Translation/Codex Review/output/batch-004.json
+/Maria Eden English Translation/Codex Review/output/batch-005.json
+/Maria Eden English Translation/Codex Review/output/batch-006.json
+/Maria Eden English Translation/Codex Review/output/batch-007.json
+/Maria Eden English Translation/Codex Review/output/batch-008.json
+/Maria Eden English Translation/Codex Review/output/batch-009.json
+/Maria Eden English Translation/Codex Review/output/batch-010.json
+/Maria Eden English Translation/Codex Review/output/batch-011.json
+/Maria Eden English Translation/Codex Review/output/batch-012.json
+/Maria Eden English Translation/Codex Review/output/batch-013.json
+/Maria Eden English Translation/Codex Review/output/batch-014.json
+/Maria Eden English Translation/Codex Review/output/batch-015.json
+/Maria Eden English Translation/Codex Review/output/batch-016.json
+/Maria Eden English Translation/Codex Review/output/batch-017.json
+/Maria Eden English Translation/Codex Review/output/batch-018.json
+/Maria Eden English Translation/Codex Review/output/batch-019.json
+/Maria Eden English Translation/Codex Review/output/batch-020.json
+/Maria Eden English Translation/Codex Review/output/batch-021.json
+/Maria Eden English Translation/Codex Review/output/batch-022.json
+/Maria Eden English Translation/Codex Review/output/batch-023.json
+/Maria Eden English Translation/Codex Review/output/batch-024.json
+/Maria Eden English Translation/Codex Review/output/batch-025.json
+/Maria Eden English Translation/Codex Review/output/batch-026.json
+/Maria Eden English Translation/Codex Review/output/batch-027.json
+/Maria Eden English Translation/Codex Review/output/batch-028.json
+/Maria Eden English Translation/Codex Review/output/batch-029.json
+/Maria Eden English Translation/Codex Review/output/batch-030.json
+/Maria Eden English Translation/Codex Review/output/batch-031.json
+/Maria Eden English Translation/Codex Review/output/batch-032.json
+/Maria Eden English Translation/Codex Review/output/batch-033.json
+/Maria Eden English Translation/Codex Review/output/batch-034.json
+/Maria Eden English Translation/Codex Review/output/batch-035.json
+/Maria Eden English Translation/Codex Review/output/batch-036.json
+/Maria Eden English Translation/Codex Review/output/batch-037.json
+/Maria Eden English Translation/Codex Review/output/batch-038.json
+/Maria Eden English Translation/Codex Review/output/batch-039.json
+/Maria Eden English Translation/Codex Review/output/batch-040.json
+/Maria Eden English Translation/Codex Review/output/batch-041.json
+/Maria Eden English Translation/Codex Review/output/batch-042.json
+/Maria Eden English Translation/Codex Review/output/batch-043.json
+/Maria Eden English Translation/Codex Review/output/batch-044.json
+/Maria Eden English Translation/Codex Review/output/batch-045.json
+/Maria Eden English Translation/Codex Review/output/batch-046.json
+/Maria Eden English Translation/Codex Review/output/batch-047.json
+/Maria Eden English Translation/Codex Review/output/batch-048.json
+/Maria Eden English Translation/Codex Review/output/batch-049.json
+/Maria Eden English Translation/Codex Review/output/batch-050.json
+/Maria Eden English Translation/Codex Review/output/batch-051.json
+/Maria Eden English Translation/Codex Review/output/batch-052.json
+/Maria Eden English Translation/Codex Review/output/batch-053.json
+/Maria Eden English Translation/Codex Review/output/batch-054.json
+/Maria Eden English Translation/Codex Review/output/batch-055.json
+/Maria Eden English Translation/Codex Review/output/batch-056.json
+/Maria Eden English Translation/Codex Review/output/batch-057.json
+/Maria Eden English Translation/Codex Review/output/batch-058.json
+/Maria Eden English Translation/Codex Review/output/batch-059.json
+/Maria Eden English Translation/Codex Review/output/batch-060.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaDefaults.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaIdles.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/dance.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_cage.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_strugglerope.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/fear.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/foodtable.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/hogtied.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_lick.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_holding.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_standing.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_wash_feet.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxefloor.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/piss_standing.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/serve_food.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/stand_on_tiptoes.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/woodchop.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_horny.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_struggle.json
+/Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_wrist.json
+/Maria Eden English Translation/Data/interface/translations/MariaBase_english.txt
+/Maria Eden English Translation/Data/interface/translations/MariaProstitution_english.txt
+/Maria Eden English Translation/Final MO2 Mod/MariaBase.esm
+/Maria Eden English Translation/Final MO2 Mod/MariaDevices.esp
+/Maria Eden English Translation/Final MO2 Mod/MariaProstitution.esp
+/Maria Eden English Translation/Final MO2 Mod/MariaProstitutionMarkers.esp
+/Maria Eden English Translation/Final MO2 Mod/MariaSlaveLocations.esp
+/Maria Eden English Translation/Final MO2 Mod/MariaWhoreLocations.esp
+/Maria Eden English Translation/Final MO2 Mod/README.md
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaDefaults.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaIdles.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/dance.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_cage.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_strugglerope.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/fear.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/foodtable.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/hogtied.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_lick.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_holding.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_standing.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_wash_feet.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxefloor.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/piss_standing.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/serve_food.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/stand_on_tiptoes.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/woodchop.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_horny.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_struggle.json
+/Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_wrist.json
+/Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_AnimalQuest.pex
+/Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_DumbEffect.pex
+/Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_MiniNeedsAlias.pex
+/Maria Eden English Translation/Final MO2 Mod/Scripts/MariasUtils.pex
+/Maria Eden English Translation/Final MO2 Mod/interface/translations/MariaBase_english.txt
+/Maria Eden English Translation/Final MO2 Mod/interface/translations/MariaProstitution_english.txt
+/Maria Eden English Translation/Source/Scripts/MEP_AnimalQuest.psc
+/Maria Eden English Translation/Source/Scripts/MEP_DumbEffect.psc
+/Maria Eden English Translation/Source/Scripts/MEP_MiniNeedsAlias.psc
+/Maria Eden English Translation/Source/Scripts/MariasUtils.psc
+/Maria Eden Hygiene Diagnostics/Runtime/Scripts/MEP_PimpHygieneQuest.pex
+/Maria Eden Hygiene Diagnostics/Source/Scripts/MEP_PimpHygieneQuest.psc
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaHotkeys.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json
+/Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json
+/Maria Eden Location Menu Freeze Fix/Scripts/MariaLocationManager.pex
+/Maria Eden Location Menu Freeze Fix/Source/Scripts/MariaLocationManager.psc
+/Maria Eden Quest Startup Fix/Runtime/Scripts/MEPDLC1RagralAlias.pex
+/Maria Eden Quest Startup Fix/Runtime/Scripts/MEPFarmerSlaverySlaveAlias.pex
+/Maria Eden Quest Startup Fix/Runtime/Scripts/MEPPimpSlavesPlayerAlias.pex
+/Maria Eden Quest Startup Fix/Source/Scripts/MEPDLC1RagralAlias.psc
+/Maria Eden Quest Startup Fix/Source/Scripts/MEPFarmerSlaverySlaveAlias.psc
+/Maria Eden Quest Startup Fix/Source/Scripts/MEPPimpSlavesPlayerAlias.psc
+/NEFARAM - Defeat Recovery/SKSE/Plugins/Acheron.dll
+/NEFARAM - Defeat Recovery/Scripts/QF_AcheronDefaultCommon_0500592D.pex
+/NEFARAM - Defeat Recovery/Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc
+/RaceMenu Appearance Slots - Vampire Lord Bridge/Scripts/HNVVampLord.pex
+/RaceMenu Appearance Slots - Vampire Lord Bridge/Source/Scripts/HNVVampLord.psc
+/RaceMenu Appearance Slots/RMAppSlots.esp.pre-direct-esl-flag.bak
+/RaceMenu Appearance Slots/RMAppSlots.esp.pre-esl-flag.bak
+/SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.pex
+/SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.psc
+/SexLab Humanoid Vampire Lord Female Player Patch/Scripts/Source/sslActorLibrary.psc
+/SexLab Humanoid Vampire Lord Female Player Patch/Scripts/sslActorLibrary.pex
+/dollform/SEQ/Dollform.seq.disabled
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_barn_brand.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_body_spots.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_face_mark.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_first_letdown.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_full_udder.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_hoof_tint.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_milk_drops.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_perfect_dairy.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_small_safe_spots.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_udder_mark.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_attunement.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_blush_soft.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_display_sigil.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_joint_seals.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_perfect_brand.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_porcelain_lines.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_burdened_hands.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_hoof_tint.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_hoofbound_stride.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_perfect_courser.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_seed_brand.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_strong_legs.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_leap_mark.dds
+/dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_moon_mark.dds
+/feral-sex-grants-experience-integration/Scripts/OStimExperience.pex
+/feral-sex-grants-experience-integration/Scripts/SexLabExperience.pex
+/feral-sex-grants-experience-integration/Source/Scripts/OStimExperience.psc
+/feral-sex-grants-experience-integration/Source/Scripts/SexLabExperience.psc
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/horse_stride.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide.dds
+/feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt.dds
+/lola-expanded-addons/Scripts/cfl_Drugs.pex
+/lola-expanded-addons/Scripts/cfl_LolaMonitor.pex
+/lola-expanded-addons/Scripts/cfl_MCM.pex
+/lola-expanded-addons/Scripts/cfl_Missives.pex
+/lola-expanded-addons/Scripts/cfl_config.pex
+/lola-expanded-addons/Scripts/cfl_lolaMain.pex
+/lola-expanded-addons/Scripts/vkjPlayerAliasScript.pex
+/lola-expanded-addons/Source/Scripts/cfl_Drugs.psc
+/lola-expanded-addons/Source/Scripts/cfl_LolaMonitor.psc
+/lola-expanded-addons/Source/Scripts/cfl_MCM.psc
+/lola-expanded-addons/Source/Scripts/cfl_Missives.psc
+/lola-expanded-addons/Source/Scripts/cfl_config.psc
+/lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc
+/lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc
+/practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc

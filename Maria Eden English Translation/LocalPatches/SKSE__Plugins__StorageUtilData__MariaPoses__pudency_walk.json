@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "5c827f0b02b56315aeeefae609623cc9e1ef23390b84a5cb7d96230449d018fa",
+  "result_sha256": "eb5037622510dc00dcd701fb58d2187b8019d0d6a53d7853c14964a4d45b5b81",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Cover breasts and vulva"
+    }
+  ]
+}

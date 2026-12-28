@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "10c39a8cf0831d4ecfad737d52e2b5e55bd73ccf045d7ea93c5a74809679f830",
+  "result_sha256": "cdeeead282848e11f4941532c51eab41251269b59b43c39c64919a2d4adaf69e",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Striptease"
+    }
+  ]
+}

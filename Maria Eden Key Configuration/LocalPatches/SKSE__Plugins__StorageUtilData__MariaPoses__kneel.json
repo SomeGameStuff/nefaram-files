@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "d9da6c55fb82da24bac2702f82bc3cd8fc492a50d5348d9e5453e28b97388051",
+  "result_sha256": "c2d5e57a461f671463a0e9ed0245948dd9832e5d015af070b420c974cc5a2951",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Kneel"
+    }
+  ]
+}

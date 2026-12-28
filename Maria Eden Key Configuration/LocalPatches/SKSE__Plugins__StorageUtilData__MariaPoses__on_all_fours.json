@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "60de091c9119c452b9825992547f7f99b004794cef3fc4fac96a2e5f833e801b",
+  "result_sha256": "fe212a3f47f182a20299e4a6b8a9c8d87ac20dbe2ece8e99b26555cdd9f0ed7d",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "All fours"
+    }
+  ]
+}

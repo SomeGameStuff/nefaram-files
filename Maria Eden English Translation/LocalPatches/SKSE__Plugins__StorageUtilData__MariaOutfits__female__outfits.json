@@ -1,0 +1,139 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "93ae8a477b49b837ed582af090b0879846c4cb2d6b1adc29495b53ac8308e094",
+  "result_sha256": "01130ef20d87b964f3d505aba4b6e5ee191bcbbb548d532fc1a38485dbe0c415",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingDancer",
+        "name"
+      ],
+      "value": "Dancer"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingFarmer",
+        "name"
+      ],
+      "value": "Farm slave"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingFetish",
+        "name"
+      ],
+      "value": "Fetish"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingGuard",
+        "name"
+      ],
+      "value": "Slave guard"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingHighPriestess",
+        "name"
+      ],
+      "value": "High priestess"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingKitty",
+        "name"
+      ],
+      "value": "Kitten"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingMaster",
+        "name"
+      ],
+      "value": "Mistress"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingPimp",
+        "name"
+      ],
+      "value": "Pimp"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingPriest",
+        "name"
+      ],
+      "value": "Temple prostitute"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingPrisoner",
+        "name"
+      ],
+      "value": "Prisoner"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingSlave",
+        "name"
+      ],
+      "value": "Slave"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingStaff",
+        "name"
+      ],
+      "value": "Assistant"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingWedding",
+        "name"
+      ],
+      "value": "Bride"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingWench",
+        "name"
+      ],
+      "value": "Wench"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingWhore",
+        "name"
+      ],
+      "value": "Prostitute"
+    },
+    {
+      "op": "set",
+      "path": [
+        "name"
+      ],
+      "value": "Women's outfits"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Practical Defeat ReAnimated",
+  "upstream_data_path": "Source/Scripts/PD_DefeatHandler.psc",
+  "target": "practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "e40251d64ec69739b66530ee55421ffb2f90aaae478cdc1d988131223b0bd3be",
+  "result_sha256": "94f3bc8085c3fa7a087d97041f63c66f876e51cf44893cf37d2592cd2d5a041f",
+  "edits": [
+    {
+      "start": 9902,
+      "end": 10122,
+      "text": ""
+    },
+    {
+      "start": 12710,
+      "end": 12710,
+      "text": " && IsRobberyCapableHuman(AggressorAliases[0].GetActorRef()) && !SkipRobbery"
+    },
+    {
+      "start": 12788,
+      "end": 12797,
+      "text": "non-robber aggressor or robbery disabled"
+    },
+    {
+      "start": 12853,
+      "end": 12853,
+      "text": "\nEndFunction\n\nBool Function IsRobberyCapableHuman(Actor akAggressor)\n    if !akAggressor\n        return false\n    endIf\n\n    if !akAggressor.HasKeywordString(\"ActorTypeNPC\")\n        return false\n    endIf\n\n    if akAggressor.HasKeywordString(\"ActorTypeCreature\") || akAggressor.HasKeywordString(\"ActorTypeAnimal\") || akAggressor.HasKeywordString(\"ActorTypeUndead\")\n        return false\n    endIf\n\n    string raceKey = PD_Util.GetRaceKey(akAggressor)\n    if raceKey == \"Skeletons\" || raceKey == \"Draugrs\"\n        return false\n    endIf\n\n    return true"
+    }
+  ]
+}

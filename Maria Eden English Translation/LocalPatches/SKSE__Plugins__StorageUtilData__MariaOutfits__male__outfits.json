@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "be1823cb6e138ac254908c92d4c7c00463194a5f208cab301c3ef3417fa09802",
+  "result_sha256": "ea7c417647b02a937d9314e9d5447a027a8aeee985f6820af8c03df0789e74e8",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingGuard",
+        "name"
+      ],
+      "value": "Slave guard"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingMaster",
+        "name"
+      ],
+      "value": "Master"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingPimp",
+        "name"
+      ],
+      "value": "Pimp"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingPrisoner",
+        "name"
+      ],
+      "value": "Prisoner"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingSlave",
+        "name"
+      ],
+      "value": "Slave"
+    },
+    {
+      "op": "set",
+      "path": [
+        "MariaClothingStaff",
+        "name"
+      ],
+      "value": "Assistant"
+    },
+    {
+      "op": "set",
+      "path": [
+        "name"
+      ],
+      "value": "Men's outfits"
+    }
+  ]
+}

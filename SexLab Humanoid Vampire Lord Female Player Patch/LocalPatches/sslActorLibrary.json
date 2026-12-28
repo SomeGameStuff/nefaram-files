@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "SexLab Framework",
+  "upstream_data_path": "scripts/Source/sslActorLibrary.psc",
+  "target": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/Source/sslActorLibrary.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "a5f4de5e38d92d13adefb4c55cc9be1b81d8daaa213899a19b875bf520e03e1e",
+  "result_sha256": "248622e268eff52116ea8a5a41ffe7cbb80f85045a4733c1b2d654073330f522",
+  "edits": [
+    {
+      "start": 2554,
+      "end": 2554,
+      "text": "\n\t\n\tint handle = ModEvent.Create(\"Sexlab_ClearCum\")"
+    },
+    {
+      "start": 2556,
+      "end": 2556,
+      "text": "if handle\n\t\tModEvent.PushForm(handle, ActorRef)\n\t\tModEvent.Send(handle)\n\tendIf\n\n\t"
+    },
+    {
+      "start": 3957,
+      "end": 3957,
+      "text": "\n\tendIf\n\t\n\tint handle = ModEvent.Create(\"Sexlab_AddCum\")\n\tif handle\n\t\tModEvent.PushForm(handle, ActorRef)\n\t\tModEvent.PushBool(handle, Vaginal)\n\t\tModEvent.PushBool(handle, Oral)\n\t\tModEvent.PushBool(handle, Anal)\n\t\tModEvent.Send(handle)"
+    },
+    {
+      "start": 19755,
+      "end": 19755,
+      "text": "IsPlayerVampireLord(ActorRef)\n\t\treturn -1\n\tendIf\n\tif "
+    },
+    {
+      "start": 19832,
+      "end": 19841,
+      "text": "if"
+    },
+    {
+      "start": 19842,
+      "end": 19852,
+      "text": "sslCreatureAnimationSlots.HasRaceType("
+    },
+    {
+      "start": 19882,
+      "end": 20026,
+      "text": ""
+    },
+    {
+      "start": 20704,
+      "end": 20704,
+      "text": "\n\t\tif IsPlayerVampireLord(ActorRef)\n\t\t\treturn 1\n\t\tendIf"
+    },
+    {
+      "start": 21809,
+      "end": 21809,
+      "text": "if IsPlayerVampireLord(ActorRef)\n\t\treturn false\n\tendIf\n\t"
+    },
+    {
+      "start": 21899,
+      "end": 21899,
+      "text": "\nendFunction\n\nbool function IsPlayerVampireLord(Actor ActorRef)\n\tif ActorRef != PlayerRef\n\t\treturn false\n\tendIf\n\n\tActorBase BaseRef = ActorRef.GetLeveledActorBase()\n\treturn BaseRef && MiscUtil.GetRaceEditorID(BaseRef.GetRace()) == \"DLC1VampireBeastRace\""
+    }
+  ]
+}

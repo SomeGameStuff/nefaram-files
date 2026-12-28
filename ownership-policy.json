@@ -1,0 +1,1928 @@
+{
+  "format": 1,
+  "blocked_paths": [
+    "artifacts/*",
+    "vcpkg/*",
+    "downloads/*",
+    "staging/*",
+    "*/downloads/*",
+    "*/staging/*",
+    "*/staged/*",
+    "*/bin/*",
+    "*/obj/*",
+    "*/build-stubs/bin/*",
+    "tools/vanilla-source/*",
+    "Asha - BnP Character/Build/*",
+    "NPC Names/staging/*",
+    "SkyrimNet-Asha-*/*",
+    "Ordinator Setup */Guide/*",
+    "Sleepo-Outfit-*-Asset-Fixes/runtime/*",
+    "NEFARAM - Hardmode/BuildOutput/*",
+    "Maria Eden English Translation/Final MO2 Mod/*",
+    "Maria Eden English Translation/Data/*",
+    "Maria Eden English Translation/Catalogs/*",
+    "Maria Eden English Translation/Codex Review/*",
+    "Maria Eden - Legacy Simple Slavery Record Shim/mod/*",
+    "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/*",
+    "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaHotkeys.json",
+    "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_local_*",
+    "*/__pycache__/*",
+    "*/local-build/*"
+  ],
+  "blocked_basenames": [
+    "HNVVampLord.pex",
+    "HNVVampLord.psc",
+    "MEPDLC1RagralAlias.pex",
+    "MEPDLC1RagralAlias.psc",
+    "MEPFarmerSlaverySlaveAlias.pex",
+    "MEPFarmerSlaverySlaveAlias.psc",
+    "MEPPimpSlavesPlayerAlias.pex",
+    "MEPPimpSlavesPlayerAlias.psc",
+    "MEP_AnimalQuest.pex",
+    "MEP_AnimalQuest.psc",
+    "MEP_AuctionQuest.pex",
+    "MEP_AuctionQuest.psc",
+    "MEP_DumbEffect.pex",
+    "MEP_DumbEffect.psc",
+    "MEP_MiniNeedsAlias.pex",
+    "MEP_MiniNeedsAlias.psc",
+    "MEP_PimpHygieneQuest.pex",
+    "MEP_PimpHygieneQuest.psc",
+    "MariaLocationManager.pex",
+    "MariaLocationManager.psc",
+    "MariasUtils.pex",
+    "MariasUtils.psc",
+    "OStimExperience.pex",
+    "OStimExperience.psc",
+    "PD_DefeatHandler.pex",
+    "PD_DefeatHandler.psc",
+    "QF_AcheronDefaultCommon_0500592D.pex",
+    "QF_AcheronDefaultCommon_0500592D.psc",
+    "SPEWeaponSpeedScript.pex",
+    "SPEWeaponSpeedScript.psc",
+    "SexLabExperience.pex",
+    "SexLabExperience.psc",
+    "cfl_Drugs.pex",
+    "cfl_Drugs.psc",
+    "cfl_LolaMonitor.pex",
+    "cfl_LolaMonitor.psc",
+    "cfl_MCM.pex",
+    "cfl_MCM.psc",
+    "cfl_Missives.pex",
+    "cfl_Missives.psc",
+    "cfl_TaskOutfit.pex",
+    "cfl_TaskOutfit.psc",
+    "cfl_config.pex",
+    "cfl_config.psc",
+    "cfl_lolaMain.pex",
+    "cfl_lolaMain.psc",
+    "sslActorLibrary.pex",
+    "sslActorLibrary.psc",
+    "vkjPlayerAliasScript.pex",
+    "vkjPlayerAliasScript.psc"
+  ],
+  "blocked_hashes": {
+    "9bf6392ee685e05e114895e43f3d2406adcdc686b221544f4e6b459f47580507": {
+      "former_path": "LolaOutfitGracePatch/Scripts/cfl_TaskOutfit.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "d6a952d34f784d00320d5feb0ab49c87dffdb9f922ea148c9c8d032ffa2773a6": {
+      "former_path": "LolaOutfitGracePatch/Source/Scripts/cfl_TaskOutfit.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "b8656f15ae8cc43693c4525ff4c7b27942df2199f8f32b199d16a47b5ddc707b": {
+      "former_path": "Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlavery.esp",
+      "reason": "byte-for-byte upstream plugin copy; obtain the original dependency"
+    },
+    "fd881811853d3e2cdcfa2158220e77ee8f519a55ffa2a61cb91cd87f6424f91c": {
+      "former_path": "Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlaveryRebuild.esp",
+      "reason": "byte-for-byte upstream plugin copy; obtain the original dependency"
+    },
+    "fc81e691f486ac1c7319242b3b82b873021837bb3e2fa464a1fd50b503974a76": {
+      "former_path": "Maria Eden Auction Inspection Timeout Fix/Scripts/MEP_AuctionQuest.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "22f7dbafe91c0563b31b4092d0ab68b152da8970d88b4c1c0b36b807047e7a7b": {
+      "former_path": "Maria Eden Auction Inspection Timeout Fix/Source/Scripts/MEP_AuctionQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "e80c75dc0f2fb9d92563bcd05ca65d8238c8e5f3730a15b6b063fe4341e9ec7b": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaBase.esm",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "3b2be67ae19872dfdd5d84d2042613b83b2382eef2ff6536ca1f7408e18b361a": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaDevices.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "d97a30e920559d4dc862512feaefdc34a04a90475c2e15db2ab9a3d9d7cceab6": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaProstitution.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "71767fd450099cc898bc6ec7f538a7d6fc7b337c94ceedc7e9c05c3f8a7e1cc6": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaProstitutionMarkers.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "6b6b3da3b46b5c907105157b57f2e0b0867d4a2160a7fcc2f7a3f2abc41e371c": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaSlaveLocations.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "702dffe7c6eb6299afa2d3b97c2ec0f599e6145d8007bb7ce35a4da4c1f0343c": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/MariaWhoreLocations.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "c6f4670f04935c253708ef9ab83c3d845b1949082a7a035b3e5043c19aeeea11": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_AnimalQuest.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "ac009df6a18692a4c53639a11f4033013d83498a65da49a8d2cd49a54cca08c8": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_DumbEffect.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "9e00ffb413ec5c8c8f1193eaeb4b012d02b0cabb734256c809dd8d305991d1b8": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_MiniNeedsAlias.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "2925de107c7e9ec1d36da3e86f8e9dfee710d75c6a81a19482348eed79a07881": {
+      "former_path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MariasUtils.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    "cacc265ef0116a2a0a7f7ababe02fb47cda9f1c89e93b444774dd179ef026989": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_AnimalQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "effb76a6f5c6d1546e8aaef7a591e4fe2a3f73e507d50aad5694c3bbf964be1e": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_DumbEffect.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "b806c3e1f3029ec0cb656735027c2e7f51cdf943c489ba5ad125475a13e734ad": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_MiniNeedsAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "f8587adf49f40722584dc1d497233fcc29028c5b51f4c981244a3e0e451cf833": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MariasUtils.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "6459d0c05d6a07c983b103dcedc75f6b4c2a7e59ad8f42d562cb2c03ab5d9e1a": {
+      "former_path": "Maria Eden Hygiene Diagnostics/Runtime/Scripts/MEP_PimpHygieneQuest.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "9d8f4203a740b0e424f1fa14f3ea419f5cf4486cf2f54f37ba790e1774e1df65": {
+      "former_path": "Maria Eden Hygiene Diagnostics/Source/Scripts/MEP_PimpHygieneQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "938a9e8ea5bedcb44098aa8e7c446c450316e65e2e85d51ff3777961e5981e90": {
+      "former_path": "Maria Eden Location Menu Freeze Fix/Scripts/MariaLocationManager.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "60b82cacc2e8fd01ca6a704b931c61eb98042023567c02102c5979d159720f35": {
+      "former_path": "Maria Eden Location Menu Freeze Fix/Source/Scripts/MariaLocationManager.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "5fd2f0a15ed6866bc937b72b3eb1878f2d713787d5f90867242e8c0430c5bce1": {
+      "former_path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPDLC1RagralAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "3b616cbae9a198e9cfee409ceeebf3c3ab1a29b6dc3aa8dd0ae4a557b3a45c6f": {
+      "former_path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPFarmerSlaverySlaveAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "0607d4ad5ea8c4a6aad540a645fe96ae9f0222a288ff29fb07060e145568cf00": {
+      "former_path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPPimpSlavesPlayerAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "bc7c580eb02db95c959b23f6f0b765fa82b26af61fa2f1ede55d29b7814ae15d": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPDLC1RagralAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "778d89e75263f704b319f6443b6831363909770cbce9b467588260c16a94a385": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPFarmerSlaverySlaveAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "6f764630ea8b0f2d189c773e19df4b991f0cbbafd9761ee5166d96ae6424fbb8": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPPimpSlavesPlayerAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "493cc959009cf6f344f4e3b4c16ce2ba791eb12f72598316f9b6c47a0dc80cc7": {
+      "former_path": "NEFARAM - Defeat Recovery/SKSE/Plugins/Acheron.dll",
+      "reason": "modified upstream Acheron binary; build the retained patch against the original"
+    },
+    "89aa325e8b2b2e00b99738763d367d3ac36c4a33eb763397ea9cfe851e1e1a86": {
+      "former_path": "NEFARAM - Defeat Recovery/Scripts/QF_AcheronDefaultCommon_0500592D.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "6ec3e341eed20012e70698cdb4e01cd059cd48d8be795ca4267566595177966b": {
+      "former_path": "NEFARAM - Defeat Recovery/Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "a4aefe679a7fd5af24cb260937973e76c81267d4173ebee6ce9d73b06e1745a2": {
+      "former_path": "RaceMenu Appearance Slots - Vampire Lord Bridge/Scripts/HNVVampLord.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "d2441a6357e70a434e5ab26e9d091b56e90b844b6d4c6413f16abccde5b802ac": {
+      "former_path": "RaceMenu Appearance Slots - Vampire Lord Bridge/Source/Scripts/HNVVampLord.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "015f996ba2d2be63421246fe18415bc7072e818e0998ad6c1d58a8a0aca06760": {
+      "former_path": "RaceMenu Appearance Slots/RMAppSlots.esp.pre-esl-flag.bak",
+      "reason": "obsolete build backup; keep backups local"
+    },
+    "de35018e042b60e6b8d80e4f139e21f7db6257bfb9b3ba1ae562a912837cc6a2": {
+      "former_path": "SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "cd7bc2109e6888ad6d844b37a6e142fc6afb90b530605519c48c1a9d201e29ed": {
+      "former_path": "SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.psc",
+      "reason": "upstream SPERG source; existing minimal patch retained"
+    },
+    "fe0431a2116e094a08ee9d257211ef7876d965a4f133ec7d755ca4b36678f136": {
+      "former_path": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/Source/sslActorLibrary.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "db0f58fa9414045588b0029ea06f0106c152ca4008496bf942848d9a7cb17e97": {
+      "former_path": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/sslActorLibrary.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "209dd529b633cdc8d0f3439c8e86c850d2e041ce8d390fafdbc077e08360ac42": {
+      "former_path": "dollform/SEQ/Dollform.seq.disabled",
+      "reason": "obsolete build backup; keep backups local"
+    },
+    "8436f16a2568393e5517204ef50d07395f292bbac3374efd45f9e6e4b9394a58": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_barn_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "ee517714123124b00172e970ecf97c0cf079ed13372a2bc2708e9a99d76a7094": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_body_spots.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "ef89fb2077bcc98d57b937962bdb773a2a7b26cb0b0bd0087f0f056bbed53505": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_face_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "af552d5d302c11c146bb2f14daa3273d7c707f5f50f4288255d925e4b8a4362a": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_first_letdown.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "4dffcac95a77b11a7df00e80a2901612b549f8b94949c7df1be42f88a565f8b8": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_full_udder.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "66f470112a56367872dceb515933eef366cf01cb66490a06f6ed6a40f0b9e054": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_hoof_tint.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "c7810e706049ea6b58d08d4d18ba6b24ac8e25db25c55edccbd230c1ed633b5e": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_milk_drops.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "baa44f0e57a7f60337457a2f64d62b3ccccbe2b0688941d57b201a3cdef5d7c3": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_perfect_dairy.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "4e2c2b5e9b98bd125bb8e3fe15e6117f10bccc1401bcdb07b4124bdc83833eb3": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_small_safe_spots.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "7a2d70da2595d7dd35a10fb7c522505cb69c8cf65c2445e72a17728bef47b83e": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_udder_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "3eb0690f61449e32eec8c314c7c4a3911c8cc4d6e4903b46182d3142c9b8f598": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_moon_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "8058af8624fafbe524d474ffeceea2e877fc4eb650c1695709ed39715490a83e": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_blush_soft.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "d837207b68e12910160583f1b82b58d205cc3bd992f000b2ce576d4b8c2873aa": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_display_sigil.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "a1ed1cb22352c8d7fa4164dd396d17d2d51f501f489b5d25b9981066ea4e3072": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_joint_seals.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "f2643f02da5ce5387b29d50903875ea17d85c33684c9262b68c153dbf722fc8f": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_perfect_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "7f536375dfe6ec99a488d39614da01ceb64dcedab6db56423a31c0debbbb23ad": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_porcelain_lines.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "f4110f1a3b3fe9f0732c4f101719e29573132075e5fd4b5620e9c1f345907db8": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_burdened_hands.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "dbd74d7e115a3413318d3e07a32e64a6c29df6fc2bd458ee2931d8ff8e555d76": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_hoof_tint.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "37bfcf4a4b404c92b877b9d8d427ce2f3cd45d7edfd43bce80e7b92c83bac284": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_leap_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "09ae010c3133fac6778fc0f5eb24e25525be709ee9aad5af4b1792943287a8a8": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_perfect_courser.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "8b321d35ec4d69836e2787889009d87cdb61e2ade9357e2c77233fc93d92ef8a": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_seed_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "b1c8ba82967ff310d243b1786c3f55ef30013c550bccebae2e0d9785c115ec97": {
+      "former_path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_strong_legs.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    "8db2c4bee108f74e3d912ec094330c87480f165b05ac4945e7eb909c7231d96e": {
+      "former_path": "feral-sex-grants-experience-integration/Scripts/OStimExperience.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "56f80d1c6e9844e8019e629384805ec390bd25e9977cc7f1c76e0fb60ba2e7dc": {
+      "former_path": "feral-sex-grants-experience-integration/Scripts/SexLabExperience.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "03575bf31125bd1aac2c9fb2f0655956af45dcb91167fd3c7d6b7f9ea1254680": {
+      "former_path": "feral-sex-grants-experience-integration/Source/Scripts/OStimExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "541a99af637fb6ca3b0b93cac57880926dae86d6e05a287a75d3ec03f984f799": {
+      "former_path": "feral-sex-grants-experience-integration/Source/Scripts/SexLabExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "eeddda301a79a79d569c286d65918c5efaeedc817dff9bb0aceed67de67db32a": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "199f06dfedf088946d4938ee8769874d79ade38b89a02412d3174886126ed087": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/horse_stride.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "ac0cbbfdfd8602a3e76560fed40ba0c372a723177523232de831972c3fd70c25": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "0220ea1f6a74669b327d885c656506d215906850a2a3eb31ebaba044e14d8b95": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "ce9efb03a6079a73bba6a447c252f01ee11c7d28b5a256178bf82ba45801541f": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "1a0fcee6afcbdb69122599ec36ed60676001090ed46971730d6461a77d80b3d4": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "fb0715023c355a315e1df66b403d781f027819a173a9e92d3e017ab25701cf74": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "41950932c58437a6bbcb0f5a78d56019292cc34ebb8340fba2bf1f5d4025780d": {
+      "former_path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    "6c52143c513eb22add2862f758b9e51dee894a2a1ddf05630578a37a07b6efd4": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_Drugs.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "22139fc0ffb7b9967d8f00128a078069d4eb036ab7e022aec17022e8f6bfe7d6": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_LolaMonitor.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "2e7f63bdea5f225fe143ef5db81637b549a9e7dff8b998ea363e32feba7225de": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_MCM.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "4870cc6384a15e82bc51fa1e3c069d3d361154536e6a955b1fdf4bb067c74236": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_Missives.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "15711fbfacb567850658c705de3af3cceaeab4c5eb2837417a34bafc6a7bd5c5": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_config.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "b70ad542a14f87825629e2f4e8596ad10e005b59b90406a6b160218b935abcac": {
+      "former_path": "lola-expanded-addons/Scripts/cfl_lolaMain.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "e66c7eef2a62412ff764b47b8aef09d08df472626d0186ae004cb874c8cd01cb": {
+      "former_path": "lola-expanded-addons/Scripts/vkjPlayerAliasScript.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    "a88329fba8ba3e92b66d9781d6b7fb11b226e6e6cb8b5073cc35fffcfeead94c": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_Drugs.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "9333665482a0a09282e93cc6fd426da0edec698d974d0d26afe96e3e3dc9be9e": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_LolaMonitor.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "9f6dfaaa502e500be0e4f9dc9086b1714b9340dbbcbe524047dbd6cea68cc10f": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_MCM.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "22597d3823250f94a7d7b3635fcb5b1713cc5c094747d6703e1a91a0f9245118": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_Missives.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "da2fe94a24b384e5f9dcf97a39d12bf4dd159129e217690669e9b97868dc6fba": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_config.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "48a65a6f216834d6afa60c6fd8032204223b1fcdc40192d898e8dc52fa57e207": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "61e8fe59ecc50f69ab73f204717b03bedf799d65990c8b2c43d314dd26268862": {
+      "former_path": "lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "8bcb0d8079ac75609be45fdd5621ba9a5fdf880faac0b8dbb282bdf78228d356": {
+      "former_path": "practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "0d2c013ed2b66077585bb367e9d6c26e1dfe610c06386497ea3115a51913adb6": {
+      "former_path": "LolaOutfitGracePatch/Source/Scripts/cfl_TaskOutfit.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "2e4fa4341f112d81b1c284667835dc0bfbc14b5a32f9e0dd63bce0e57548b8fd": {
+      "former_path": "Maria Eden Auction Inspection Timeout Fix/Source/Scripts/MEP_AuctionQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "1b64340b0052a95c8fe9449ad9252cf1775fb7921151f876088869fd4b0a1f32": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_AnimalQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "503541a9053009ebaa89075cca6883b0e2cd46da476559a04b7ef4591f70d596": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_DumbEffect.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "ef3badbf4827dac39eb5fb5f3f36d29fe804ecbdcaeec7cfd32d34b659a17034": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MEP_MiniNeedsAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "e7d2b24b7a0426a4bbd45d238555e3bf334069aab9704daedf5b5c9279a83cd1": {
+      "former_path": "Maria Eden English Translation/Source/Scripts/MariasUtils.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "945fb4fc3b3ea517bb36c32afa75321c87ec5336fc1a453d34ea85bd048276e0": {
+      "former_path": "Maria Eden Hygiene Diagnostics/Source/Scripts/MEP_PimpHygieneQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "2f7ed37992a34f2458580a77e72cff577ab996d6ef50f5c32b6b80d1e4eca7a6": {
+      "former_path": "Maria Eden Location Menu Freeze Fix/Source/Scripts/MariaLocationManager.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "bde1decb07e64f81be3fa5adb71e787cb238a65f5ee14d392329ec44ad4783fd": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPDLC1RagralAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "b13cc2b73bc925ea98407e3b3cc960df0466f64652c0a89ea0df493d7b7be289": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPFarmerSlaverySlaveAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "05d27ab766053c1755f01c7d75617382a7d28070a3daf8d9d191911507951ad9": {
+      "former_path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPPimpSlavesPlayerAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "ad2a73dfd33ab7d09d458d6a3fb52de4842ced516014da43d47fdff8a0f09049": {
+      "former_path": "NEFARAM - Defeat Recovery/Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "aa94d6a1ceff8077527d546f9a4dac9a738a499dcd21d2cab85be66038ebc6f0": {
+      "former_path": "RaceMenu Appearance Slots - Vampire Lord Bridge/Source/Scripts/HNVVampLord.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "033a33e4e3c59d07f15101e6cefc31a1af98a9241d01586aa8b7388c09e3b8fd": {
+      "former_path": "SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.psc",
+      "reason": "upstream SPERG source; existing minimal patch retained"
+    },
+    "248622e268eff52116ea8a5a41ffe7cbb80f85045a4733c1b2d654073330f522": {
+      "former_path": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/Source/sslActorLibrary.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "626a7ff4318ba51f74f1b2ece06aad6091bc7659aaf0af7e9c8f80fbbac7d737": {
+      "former_path": "feral-sex-grants-experience-integration/Source/Scripts/OStimExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "c8572d33fa2adbcad2e980b14f9a70363d96672dd73510a40a8c0e984747fb81": {
+      "former_path": "feral-sex-grants-experience-integration/Source/Scripts/SexLabExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "defe6d599a697cd3e371a790f69b9db4cc663fed3da7241a5b7c8575140c73da": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_Drugs.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "80bce1092c29e265ed63c5f704c0c16f5f2446fb0883fa7b64519adb95e4ea3f": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_LolaMonitor.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "55bf87471d6b802795e6060e4a9c93245c4e44cf1665a9edeef961f4e97a4a6b": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_MCM.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "75f0bc192442fe62d7b14d04e9cb848a1b79dcb3d298a6cebeaeb949e472d33a": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_Missives.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "a504955fdc552732694dc45471702f33eb47d1db322a7608d0a964451e0124b0": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_config.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "2111af1f45ad4fe254a3f236d64c1fd6f24d6c658d13c854e6dbbaa20158afda": {
+      "former_path": "lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "0c340ede4665645300ed7bc52cf2ec2211585d57be76820ccd3ae86c81f59d91": {
+      "former_path": "lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    "94f3bc8085c3fa7a087d97041f63c66f876e51cf44893cf37d2592cd2d5a041f": {
+      "former_path": "practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    }
+  },
+  "owned_files": {
+    "Lola DOM Handler Patch/Lola DOM Handler Patch.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "2d2ef1362ec51837409d2a27958fa060496a7c1d62a0e191f44c8428cdefcfd9",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_LocationTracker.psc": {
+      "kind": "compile-stub",
+      "sha256": "e14451ecb956ccefaa89de82482781dfdc54cae23d7a4c440aeac239c317fb80",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_OutfitDegrationTracker.psc": {
+      "kind": "compile-stub",
+      "sha256": "79f492ee88a8be8ca5e90c10b033a5aa468912ff1e5947ecae22586e3972b842",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_StylishOwner.psc": {
+      "kind": "compile-stub",
+      "sha256": "6ccd50c05fccdf13bd73dac14a72cc76a2182473224f4c4d99a79bbbf1493e25",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_TaskOutfitStarter.psc": {
+      "kind": "compile-stub",
+      "sha256": "acdab5d19ef3210a08c2a5809a21021db17c4af7e6fba02c36042e942d368b3f",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_Utility.psc": {
+      "kind": "compile-stub",
+      "sha256": "2e97017dd863947f58e2cdf07ed6b584750ba02c1248c47acc36fea9d8a221fd",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_UtilityOutfit.psc": {
+      "kind": "compile-stub",
+      "sha256": "1883d4ee014f498ab9f19c3a462a893cf26d4eba45ff8caa6a7635296e8c3b5c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_config.psc": {
+      "kind": "compile-stub",
+      "sha256": "95e91527eb236b00e4c244a79576ae4e8c183e6610f0f9a5cf4e8dcef727b60a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/cfl_lolaMain.psc": {
+      "kind": "compile-stub",
+      "sha256": "09e2b78a6954cd31dba6db471913d81614db44f051c929c53e5d6faf09206455",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/vkjMCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "c2a9345f6ce859b6e67062d66ece29ca58610781a4cbcc2f4f3e77d1f25e5d8c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/vkjMQ.psc": {
+      "kind": "compile-stub",
+      "sha256": "3e399af2fb7e09467cc21a4d5665da1841a41db9c85f7f226884ba4154a78575",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "LolaOutfitGracePatch/build-stubs/zadLibs.psc": {
+      "kind": "compile-stub",
+      "sha256": "f1e6fa24b222f2e1c5354e55f632022579d6cffc854b18187b274305c9370221",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_AuctionCandidateAlias.psc": {
+      "kind": "compile-stub",
+      "sha256": "757edb4848812bfd34e28750224f07b8e9aee5a97f5c2fca174a4e68c993d388",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_CageDoorAlias.psc": {
+      "kind": "compile-stub",
+      "sha256": "77e4fec0fe80bd0bbf308acfa4c9ffbd60ac3a0b7155a1d016f1fc9e10fdbf7f",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_CageManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "c6c3d47393480e8bbdd861781d681794cdc650600717df129f883bed4c46c56e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_DeviceManagerQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "0d4977486b18b8ce335a4d0d8d7cdffad085887bd6d3f5369ef7374a9e92b474",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_EscortQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "b246518b13bb5a41833459245a7350c152e585d008c5c63f96089c0f9b9942ae",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_MainQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "69607faa50907ffe4f59d3d9f1b9962b0a708f4a837b118ab5717ce876081aff",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MEP_QuestManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "5e947668ff4100e6eb769312e5996116d468bfc1bc3b6020c577097f6b994e6e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MariaActorManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "e9c7c457614dc7cd8fc1d953862c60895a8c131136eb1bb70cc946515bf8d27a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MariaRestraintsManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "d3771ebafb195ac3b885fd8e10aa4222aa415b2ce92413923576497a7fa414a9",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/MariasUtils.psc": {
+      "kind": "compile-stub",
+      "sha256": "b64f97929fdff5673a6dc846aae2b99da5434fdf1647c74a1113dcee5fb4e699",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/UIExtensions.psc": {
+      "kind": "compile-stub",
+      "sha256": "9632b566ed3125607815767d9dc347b2e198f3f0adffbc542ccc2b2ca5f0a55c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/UIListMenu.psc": {
+      "kind": "compile-stub",
+      "sha256": "ae3d809fa01357d6c827e359e4b0135930be6125752102f24e4e3cbc64119d2e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Auction Inspection Timeout Fix/build-stubs/UIMenuBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "a2296a2a8bc29a280ce507bd564e1a8672a009e63672f4930d2ef8305bcb5387",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/JArray.psc": {
+      "kind": "compile-stub",
+      "sha256": "687a0a8c9f9f96bc240c9226a8cd1596ce50533d79272e63298689a16c43eb0a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/JMap.psc": {
+      "kind": "compile-stub",
+      "sha256": "548e9083035e8f004c0fc33fb744f68b6f95a0fd7b7c7dd25e12231f0e9ba915",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/JValue.psc": {
+      "kind": "compile-stub",
+      "sha256": "5639b0baf12775c9bbb03900c785de970092700b29dfb3c9d426d15ba2909410",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/MESKSEUtils.psc": {
+      "kind": "compile-stub",
+      "sha256": "1585dcf72164976e69265044131757809494c27e1bb09799585f6dbb7431bbbb",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/NiOverride.psc": {
+      "kind": "compile-stub",
+      "sha256": "7ed27f717b20ab268c501f5232baeb2308cd6e0ca05192d71f6df6cda9adccb5",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Hygiene Diagnostics/build-stubs/SlaveTats.psc": {
+      "kind": "compile-stub",
+      "sha256": "1dc6bef6b8649852960e3340f4718ede9e482fa66acc24061be39e8686299c0a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Key Configuration/MariaEdenKeyConfig.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "24b72f119bc8caa558339fdbf01aeb9608d064c789d1fea2c4ff8694dea1e0c7",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "Maria Eden Key Configuration/Scripts/MEPK_MCM.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "c6115efda89a8bb5089f9b4284dade60c43e3366c28c8b2a049899aaf789726e",
+      "evidence": "Compiled from Maria Eden Key Configuration/Source/Scripts/MEPK_MCM.psc. Dependencies are external."
+    },
+    "Maria Eden Key Configuration/Source/Scripts/MEPK_MCM.psc": {
+      "kind": "authored-source",
+      "sha256": "328b4fe74bd42f2352b2cdb8702fb69b0ad0842c916de709269a22434f0df409",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Maria Eden Key Configuration/build-stubs/JsonUtil.psc": {
+      "kind": "compile-stub",
+      "sha256": "93bfb6817fd0aa19a7a13e1a000d65a5ce7f26aa3c800a356c1c29365040785a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Key Configuration/build-stubs/MariaAnimationManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "ccb48bea3c56a9eaf5f18850ad9f40e8201607ecd1cf95d508b38eb06c0ed813",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Key Configuration/build-stubs/Quest.psc": {
+      "kind": "compile-stub",
+      "sha256": "178faf8543b73472e95efed464d833bfb409447982c07ea29441484f0f68a395",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Key Configuration/build-stubs/SKI_ConfigBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "ea0b596179ef47c1124f2374b6e97a416d54c94d51e4d07a56343c1086429fc4",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/MESKSEUtils.psc": {
+      "kind": "compile-stub",
+      "sha256": "7f244b57859a0380fca7a84e5cb7bca7fbcdcbc167aee734e566172429613beb",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/MariaActorManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "60a504520c66363bbb64f5962fd223cca94f0334038557d11dc35f45c16c163e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/MariaRestraintsManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "719b2a53c509d29d9acf9010796986e24b2030aa519222dfc1f7ba33792d542b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/MariasUtils.psc": {
+      "kind": "compile-stub",
+      "sha256": "69a5755a23e59c9b51b46727b63a1e4da3703a4eae88142ad53a03d72cf59cd0",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/UIExtensions.psc": {
+      "kind": "compile-stub",
+      "sha256": "9632b566ed3125607815767d9dc347b2e198f3f0adffbc542ccc2b2ca5f0a55c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/UIListMenu.psc": {
+      "kind": "compile-stub",
+      "sha256": "db28d302f190d1b6dd676a2b89242d1ccdab8af3571727bfdbc595177c91c2b9",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/UIMenuBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "a2296a2a8bc29a280ce507bd564e1a8672a009e63672f4930d2ef8305bcb5387",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Location Menu Freeze Fix/build-stubs/UITextEntryMenu.psc": {
+      "kind": "compile-stub",
+      "sha256": "33353d0ea6785998116cec5af36da701437c8ad9992a4bb94c36af2a707fd67f",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Order Reminder Patch/build-output/NEFARAM_MariaEdenOrderReminders.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "d48c25500bd205bafbc880b73645581c6d7b1785e0f1fc10dcd7aa33b7579e59",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "Maria Eden Quest Startup Fix/Runtime/NEFARAM_MariaEdenQuestStartupFix.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "17756db6b039f96b9ca63cbf4fd9827aeaa1b41ed694efbe0d78b2b40f7e4589",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "Maria Eden Quest Startup Fix/build-stubs/MEP_DLC1QuickStartQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "23f4ae5a5d1061eb5352c26f237e3da0652a2ada61421027bbce02ce9f08a8c7",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "Maria Eden Quest Startup Fix/build-stubs/MEP_FarmerSlaveryQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "33c468b6cb8d6e92b393b3070a4129e3fdc15f5352a76b3743a6bb7096e8fa70",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "NEFARAM - No Armor Spell Visuals/NEFARAM - No Armor Spell Visuals.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "f7bb16bc8e020a4a629a79ee6911cd89e4f828fb9481d8dec02f684c74a9ec11",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM - Vampire Lord Consequences/Source/Scripts/NVLC_Controller.psc": {
+      "kind": "authored-source",
+      "sha256": "e49f57b3c13127ab4e50d846561faba352eca3d0ef53f658fde246b54d2bd215",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "NEFARAM-Flawed-Wardrobe/NEFARAM_FlawedWardrobe_CatalogueA.esl": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "3a8424373d5786580f50dfcdf780beb90f3fca74060af51b71f4562245a28268",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Flawed-Wardrobe/NEFARAM_FlawedWardrobe_CatalogueB.esl": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "964f5f63aaaaf917415a28f0ff76186d74d225206d8355da4389788cdab3a6d4",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Flawed-Wardrobe/NEFARAM_FlawedWardrobe_CatalogueC.esl": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "2d3ad9b37d0bda3554fd933f03be8e58199b1d4fb4560dd7fcaaf710782dd0ae",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Flawed-Wardrobe/NEFARAM_FlawedWardrobe_CatalogueD.esl": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "83775eacdf9bdf566e4738c52c82f1e2c43b9d13c6de66a7d0d4b05cfca75322",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Flawed-Wardrobe/Scripts/NFW_CraftResult.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "a906c12e991900ce28dc0c8a7ec5ddac56f3f1c2b7e9d05b6d80e3ae33d851d1",
+      "evidence": "Compiled from NEFARAM-Flawed-Wardrobe/Source/Scripts/NFW_CraftResult.psc. Dependencies are external."
+    },
+    "NEFARAM-Flawed-Wardrobe/Scripts/NFW_RefitController.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "ee4cb94a172334538ccee7c94015cf93f34839bae4a4b7ef936ddc8110bb474b",
+      "evidence": "Compiled from NEFARAM-Flawed-Wardrobe/Source/Scripts/NFW_RefitController.psc. Dependencies are external."
+    },
+    "NEFARAM-Flawed-Wardrobe/Source/Scripts/NFW_CraftResult.psc": {
+      "kind": "authored-source",
+      "sha256": "8a6bb12d870f25b54f682f24ce6b1e54beff84e637fddb087c9a1c6ae8f77447",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "NEFARAM-Flawed-Wardrobe/Source/Scripts/NFW_RefitController.psc": {
+      "kind": "authored-source",
+      "sha256": "8a6e0e64ed9ce5d0649a4cbf32f007ba6a351f39802a42100fece864654c7197",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "NEFARAM-Outfit-Balance-Acquisition/runtime/NEFARAM_OutfitAccess_01.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "b059cf5e16935997caa8bf9301215d2548623b524fff0bfcfabff25164fe2fca",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Outfit-Balance-Acquisition/runtime/NEFARAM_OutfitAccess_02.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "9a775771cdcc5e76f0eed65f71848e9430f1dfd310c69c17e1cc9a4b8c8aca92",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-Outfit-Balance-Acquisition/runtime/NEFARAM_OutfitAccess_03.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "f7e37e76bbaecf473ec2322ff1629c140530bd3390b8218c71de31ce3bbc74c3",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-World-Wardrobe/build-output/NEFARAM_WorldWardrobe_Catalogue01.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "1da540b8a88dea826187b812cd85a0d7b95fce4978e61887bde0b627cb71f467",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-World-Wardrobe/build-output/NEFARAM_WorldWardrobe_Catalogue02.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "5bb3349816a2ac13545e28a80ae4a783e624e345d32e0232ff6b45260be4bdb8",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "NEFARAM-World-Wardrobe/build-output/NEFARAM_WorldWardrobe_Router.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "51613aebd35b8ac448d775eed8cf6046aca225dcfae772c200607a782e6c3e81",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "RaceMenu Appearance Slots - Vampire Lord Bridge/RMAppSlots.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "bc2c5f6100db3aa96d3e0a1ed2886d73b2b39b361b7074f3ee0d40b05d7a93d2",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "RaceMenu Appearance Slots/RMAppSlots.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "bc2c5f6100db3aa96d3e0a1ed2886d73b2b39b361b7074f3ee0d40b05d7a93d2",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "RaceMenu Appearance Slots/Scripts/ras_AppearanceSlotsMCM.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "62130cf2a45674d8ff39782b296d12c4e32775a1d196221ec59351d2f97306c6",
+      "evidence": "Compiled from RaceMenu Appearance Slots/Source/Scripts/ras_AppearanceSlotsMCM.psc. Dependencies are external."
+    },
+    "RaceMenu Appearance Slots/Scripts/ras_ToggleSlotEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "eecc7b2ac079d37dc3fb6e82c86d41c59fd25da698330ae390e275395d57077a",
+      "evidence": "Compiled from RaceMenu Appearance Slots/Source/Scripts/ras_ToggleSlotEffect.psc. Dependencies are external."
+    },
+    "RaceMenu Appearance Slots/Source/Scripts/ras_AppearanceSlotsMCM.psc": {
+      "kind": "authored-source",
+      "sha256": "8203bfcd9fcf1653ed8622add01e9b46cb14601c7bd1c82b8d3544c4c75642b3",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "RaceMenu Appearance Slots/Source/Scripts/ras_ToggleSlotEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "6ee5a0e78901a9fc7bfff11553415aca9ee9634524442cf80c15f29097c593f1",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Skyrim on Skooma Disable/NEFARAM - Disable Skyrim On Skooma.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "fce0ebb2d0614ba46dddd209558e9c17d48ade8a107e3ff87c779433ac4ac5b1",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_OpenStorageEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "3e741881e7b11ddd9d2422b419f713ae6ea9f21f0365fe1c83f561302926850d",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_OpenStorageEffect.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_RingGrandEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "778c76767cec96dca6befa5105e037dba3550a4632da1cf0c673eaa38dc935b2",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingGrandEffect.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_RingGreaterEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "55671fdfa5825550fdcd8bac740d315b6d957208427e5ec11b843e476d8d79e5",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingGreaterEffect.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_RingInfiniteEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "bf4839ca9522c600d6a341488b4e077e2f97f34be31c9430c70c0e064be1b4f5",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingInfiniteEffect.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_RingLesserEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "1ecc543312f2dd984a434505691f5f8d4598e83619814fb47ae97e5ef508a7d6",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingLesserEffect.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Scripts/SSR_StorageContainerScript.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "ad95cb0568a9bb5e686a0feb4ba4014b1077e9012f2d672cc93f458a62802ba2",
+      "evidence": "Compiled from Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_StorageContainerScript.psc. Dependencies are external."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_OpenStorageEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "4c722d3644121f6f7d422589dc2a90f092e004351c709d5905b3c4869d566fb5",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingGrandEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "ed78096b890e74c735acf167f0440fc71089a48451826e2e12febcf89a268866",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingGreaterEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "ae4bc1ee5102dc502d1ddbfe59d7b64e56c070f535be9815c7d4a4bfd2177d58",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingInfiniteEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "44af2876c0a51624d7832eab87f76c8f640479c4d4e2f9359f841a6c0299b6d2",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_RingLesserEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "282a42573216a70d4646fee96ef9b13451e1cdc54185d2fb4ffcd578dc386b1a",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Source/Scripts/SSR_StorageContainerScript.psc": {
+      "kind": "authored-source",
+      "sha256": "b5fc9f9df2237bf56c2f6239606e9d41c6b1555477c38dd800c6dd9dcd1eeede",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "Spatial Storage Rings Work/Spatial Storage Rings/Spatial Storage Rings.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "a80d76e4d7dd63dcbf8bf27977bbf897a92b733c2234df3c317cda1bab7246bf",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "ToH Typo Patch/ToH Typo Patch.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "00bd9c3bc749d204317409cd8a2770f09858368e852782fa098b26a8e280b994",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "dollform/Dollform.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "b21e5cb8252e933abc0729827771f177ad7572cd53a1153a132020e9333e8eaf",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "dollform/SEQ/Dollform.seq": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "d99ed04221085a14a932cd7827efa12a2f5350ed5dd1f67979c239f179ff9a0a",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "dollform/Scripts/TIF_cfl_TolfdirGrantCowformInfo.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "f7af25784912d5a99782f30b4677a60e12730543e10f9e91c33bb53c7acc0cd3",
+      "evidence": "Compiled from dollform/Source/Scripts/TIF_cfl_TolfdirGrantCowformInfo.psc. Dependencies are external."
+    },
+    "dollform/Scripts/TIF_cfl_TolfdirGrantDollformInfo.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "8062e5c30cd2e6f68eae033b4daba6cb826ef8e53c6c98043263cfc26ee4bebc",
+      "evidence": "Compiled from dollform/Source/Scripts/TIF_cfl_TolfdirGrantDollformInfo.psc. Dependencies are external."
+    },
+    "dollform/Scripts/TIF_cfl_TolfdirGrantHorseformInfo.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "0e9bc66fed94259a95f36c157768cd99a212aebf1c83cc01d7746494304f76c3",
+      "evidence": "Compiled from dollform/Source/Scripts/TIF_cfl_TolfdirGrantHorseformInfo.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_BodymorphMarkEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "df7fae43ff3f524528ecc80b27eed5df9c71ebe4aab6e85f64830366bd51d781",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_BodymorphMarkEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_CowformEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "49a8fb4a8625248cdfadb8226f9be16dfdf827ca35116434e4253e957a4921a7",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_CowformEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_DollformEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "fa408665142e346c500705c997bef07917c38b8b509b49e28bde948bc87349b9",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_DollformEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_DollformMCM.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "7fdbb602f61cbf94987f314b0a6b78e821a13c86159e172d3a5a0e07c34a50a7",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_DollformMCM.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_DollformMarkEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "9a305e74fd8c7434fe8fe09a7dadebb39afa4979ec35639cefea209d4dbdd6c0",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_DollformMarkEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_HorseformEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "60890790d13a786867ad463a2e8af50d7ce4da6fcee545ca546c97726c8c707d",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_HorseformEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_RabbitformEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "09e177da699f03a093657d44ca230b3cb8fe4f75eb619a4f1551dc16fe543707",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_RabbitformEffect.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_TolfdirGrantPower.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "a57b7e95ff9aad6284c5b3b801a158ce9efc70ceedc7c9c778b8fcaa92f61847",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_TolfdirGrantPower.psc. Dependencies are external."
+    },
+    "dollform/Scripts/cfl_TrollformEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "f1a1c2e549fdec4e9b18f8d17fa90767bdb401c5186d87452cfc254468af9ef5",
+      "evidence": "Compiled from dollform/Source/Scripts/cfl_TrollformEffect.psc. Dependencies are external."
+    },
+    "dollform/Source/Scripts/TIF_cfl_TolfdirGrantCowformInfo.psc": {
+      "kind": "authored-source",
+      "sha256": "df8110849ffbe43fc1a8e1f48ab2d5f5817e23ddcafd3f81e7d54fab6fbb55bd",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/TIF_cfl_TolfdirGrantDollformInfo.psc": {
+      "kind": "authored-source",
+      "sha256": "37bfd2264ea39100207504e7f3a17193c775fe3032cad0e7a19896cc24eef113",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/TIF_cfl_TolfdirGrantHorseformInfo.psc": {
+      "kind": "authored-source",
+      "sha256": "8ac809cb7dd613fb2943d436f27d2616f1fec490ed47285d9ee47b4a2cdae5c7",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_BodymorphMarkEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "a88d72bfcdd267a714cf1e36bc47c2c20466de49a6abb05190300e21a30add31",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_CowformEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "c82f71ca86725957f8aff79be102300429dfb8982c426e84c8ba908faabea2bf",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_DollformEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "8e3d86571bac8b9d5974cc92fac077488f40faa2d639404c5e574da02f3a41a4",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_DollformMCM.psc": {
+      "kind": "authored-source",
+      "sha256": "3ee26ec35abd4c081e423defcc0b212b397e0de5b5cd0bb6fd5aa2536387472d",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_DollformMarkEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "dbe7e3dfe5330e672a4f594e7beb2fa6a1a77155c2fa9f9d98f37d0c4dd9d475",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_HorseformEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "518f3b4400fe642582461dfe73b4d66eee658e3fd7d63f122a3fcaf511509aec",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_RabbitformEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "06875973137c5b98f8dc3efb4ad01def751ef4ea6c0beb4a2b226c6c962c6e9a",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_TolfdirGrantPower.psc": {
+      "kind": "authored-source",
+      "sha256": "18e6de5aa069343b924ffba904aa278a8ecd1fc041261dca737419fd8c9c0b54",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/Source/Scripts/cfl_TrollformEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "211dd50edf75effe887a27b9ab3ac7626143495bc808271d128b29d3eb9f6d7c",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "dollform/build-stubs/ColorForm.psc": {
+      "kind": "compile-stub",
+      "sha256": "ebec606f3f5213b112c87da74e63c058a8a7501f3ae73ffa49e7927feddb7375",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/MME_Storage.psc": {
+      "kind": "compile-stub",
+      "sha256": "f433167e1323127da3c72077ceb1baec5d62c68fca04aa5fa64eb37387435a6a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/MilkQUEST.psc": {
+      "kind": "compile-stub",
+      "sha256": "91fdb22390a3a5a350b12e247efc92fe282203cfdec3668a5d774c6e8b5bbe6b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/NiOverride.psc": {
+      "kind": "compile-stub",
+      "sha256": "93e670d73a7d54b52ea8547563390baa119d0ea14b3a29298883e543cb35c938",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/OArousedScript.psc": {
+      "kind": "compile-stub",
+      "sha256": "12b40a176364509c42dd9c1149048107f137bd9ed7eafbc10bf09d82628e793a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/Quest.psc": {
+      "kind": "compile-stub",
+      "sha256": "371d14c4b3b46fb623fa99fd24d9f763d910b22c2172ca64e6205643328374e3",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/SKI_ConfigBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "0e1145490e6f668a69d6f9d43d6d83aaf577aa16511c49ba2cb910b9d277b55d",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "dollform/build-stubs/SlaveTats.psc": {
+      "kind": "compile-stub",
+      "sha256": "3ee9647951e2761ec4a8a1b4fe268307ab08858cd72826460b994b2c8be3d7ca",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/FeralCreatureKinship.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "bb1a045bc5c6d7b47864ed9af56f065de7d9cf5a1b6a062ca35853fe6b3701bb",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "feral-sex-grants-experience-integration/SEQ/FeralCreatureKinship.seq": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "6d9596b582f24ab30254a8e94e86fb3650db29069703cea3d82e3499f5f411f7",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "feral-sex-grants-experience-integration/Scripts/cfl_FeralKinshipApproachEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "ff0399ffab9952c21454cd5c84068e85cc5967cb35481cefc323e56cc8210d06",
+      "evidence": "Compiled from feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipApproachEffect.psc. Dependencies are external."
+    },
+    "feral-sex-grants-experience-integration/Scripts/cfl_FeralKinshipController.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "54946a1f955a3b723036f9c34a4a64334c8d854bb73e939019cf7f4483ad3e16",
+      "evidence": "Compiled from feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipController.psc. Dependencies are external."
+    },
+    "feral-sex-grants-experience-integration/Scripts/cfl_FeralKinshipEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "dadce8a6aa4789e2b316178deea99bfdbfbf3b8536057319cddfeb46c94fd94e",
+      "evidence": "Compiled from feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipEffect.psc. Dependencies are external."
+    },
+    "feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipApproachEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "8c9df3130b6929be4b64a9281b8c3df35153849ebe160653505cd6bb90abe3a4",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipController.psc": {
+      "kind": "authored-source",
+      "sha256": "4cffb3b3cb6fda7594bc5a5a2effb5e96d5396a991d954d11b0dc1213ad9e5a4",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral-sex-grants-experience-integration/Source/Scripts/cfl_FeralKinshipEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "6da6983fd72e74bafcea0bbb782580c9db5ae8937d453a1fb364135ad074960e",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/OMetadata.psc": {
+      "kind": "compile-stub",
+      "sha256": "ec07745d75c894120e0479a1b058eefb65d5867c6890186a48cdf97841996c6c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/OStim.psc": {
+      "kind": "compile-stub",
+      "sha256": "31c685576bf7dca466e33a7150efa56632dd4d5e610b0a67e79b8d1f8cd48e05",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/OThread.psc": {
+      "kind": "compile-stub",
+      "sha256": "6a64a94b4f21367d6eae832e4a3b9edabdfeaf1308ca88397c300ce0248afa6b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/OUtils.psc": {
+      "kind": "compile-stub",
+      "sha256": "fdeb85f69e75df56983c53b4b48d1408d12a700676286ee8bdf6f29db83630c8",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/SexExpCommon.psc": {
+      "kind": "compile-stub",
+      "sha256": "07ef1c9b6f95559f1abc9ad1fd9e40f4a1c0d41e1ffd75478d491b3db093aa8b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/SexExpMCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "14a7fba6ab734b9aa091277fb7f5bf14e2269ee7f019bed0be6a5d72ba74f6e0",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/SexLabFramework.psc": {
+      "kind": "compile-stub",
+      "sha256": "af9d8d740912f6b4b3b5db63959e36b613bb59a45757f034ee4a6120a29fc546",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/SloangNative.psc": {
+      "kind": "compile-stub",
+      "sha256": "29e35a5409e3a0902ada1c054f73b51b8e051e2f3a85309f24a8ab998b968629",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/cfl_FeralMCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "6fb65f938e4aa2b8c9cbd031ce9b668bdb9a16b079fdf44da3b7e52cd48bf379",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/sslBaseAnimation.psc": {
+      "kind": "compile-stub",
+      "sha256": "10e9336624c7aa3272a53f73029ccc94b4081973bc693ef70a1a4195a631bdf2",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral-sex-grants-experience-integration/build-stubs/sslThreadController.psc": {
+      "kind": "compile-stub",
+      "sha256": "cab10d8a966c0b60bac9697fc2e7db8d2076a4a7a3b0f97319eb4669f2698884",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral/Source/Scripts/cfl_FeralAspectEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "787baa0c740db5409fa3ac5cc2a897fd86768a7f0b42adcc3665b5d0ec06b619",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralAspxEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "efe8db9970894dd9e541bb21171e35550b18f116a9bda6132b7cc7be4929516f",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralClaimEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "17088f764c843345933a02d17e71434a9fc5fff14eff779ad75b6e4d88988c6a",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralMCM.psc": {
+      "kind": "authored-source",
+      "sha256": "51dea43179b1047ab69ed7f252b968beb06be866b72fe17c99e51d8f448ff700",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralMCMxxx.psc": {
+      "kind": "authored-source",
+      "sha256": "2550520ab082d38b286565688bc4c880991edc79d0931ab2a1f04db504f82302",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralPassiveEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "9af8e3f008036c5179f0ceceecb1b4912b0fccc2e2d71fc020cccbfd352a771b",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralRevertEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "bfbb42f305108580e7a8de62edca36ccc44554698f5a45eb25feddcc97785306",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralShapeEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "9090a754062de274b6d048ae2026d95d7706f29aa767e162a0543c41cd61af6d",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/Source/Scripts/cfl_FeralTechniqueEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "4c48c87c25583302566485273b5c3b1086881151631ce65988e41ec76afc6de6",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "feral/assets/FeralMarkingStages-v5.png": {
+      "kind": "original-generated-art",
+      "sha256": "7c9f9bec5f1514f61b6a6e72c5e9e266aea2761950612467bd61eedc328d04fa",
+      "evidence": "Original generated Feral atlas/contact sheet; provenance recorded in feral/DEVELOPMENT_NOTES.md; derived textures use feral/assets/Generate-Feral-Marks.ps1."
+    },
+    "feral/assets/FeralPatternAtlas-v5.png": {
+      "kind": "original-generated-art",
+      "sha256": "acd6dc7f9a65658c942bc74e77f3bc88f45192c96b4b63784286ab60e157b266",
+      "evidence": "Original generated Feral atlas/contact sheet; provenance recorded in feral/DEVELOPMENT_NOTES.md; derived textures use feral/assets/Generate-Feral-Marks.ps1."
+    },
+    "feral/build-output/Feral.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "65f9dc5816d04ad4bbe312d9d29f5cd75bd6a5fea088b624fb2c1fff052bbc68",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "feral/build-output/SEQ/Feral.seq": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "1ca3d823d05e5f2cc83e257cda5c97043d8486c57fac9138bc6875452d872496",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "feral/build-output/Scripts/cfl_FeralAspectEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "b6ddaeeaf09f64140d3ee1ac843e7f428855734177eb02e7686b412fb879c8dc",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralAspectEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralAspxEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "41ae9d6d51ba5f0e4ebf3d87600e5ff8d2cb5d093a530b1bfe5e3df68d4a9915",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralAspxEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralClaimEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "cc5d5f8c5b0119bd7eb64f0b42f0a3ae4849e271f848c2db1c104bd44037f0fc",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralClaimEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralMCM.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "442afc2945d03967f561af5c1cfaa194393f4d0ce9682f926444a2898bf45be7",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralMCM.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralMCMxxx.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "a823189f8345b8ce3763f8f18bce7af3662857ba2bfc707b5e348759befcb2c2",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralMCMxxx.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralPassiveEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "97378ab74db60f164d82157d87d80271a1d808539f7be512ac760c551390ae4f",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralPassiveEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralRevertEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "f7df87334c86a97c59d5344756b4c4df9b88c391d53b037458109a7e392b110b",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralRevertEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralShapeEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "66869d0ba3ff42012ac5497442cfb4beeade0f1f58dedf5b7578089c403fb275",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralShapeEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Scripts/cfl_FeralTechniqueEffect.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "d86fafd92042b9f0d71da6dbdc421a61fc761871728fb0a30879280e3531ebb3",
+      "evidence": "Compiled from feral/Source/Scripts/cfl_FeralTechniqueEffect.psc. Dependencies are external."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "4e6a461ea46580f5b19502edd707630b04ca69e8f88a2bb0c5d96f5d9ec022f6",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "72d583bf89773040f01622c377266d7f93af0a85e39b562eb588fff6708089b5",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "6215aa4dfcc7a99b2b59e2f39c0befecb13e1838c4f5edfbb2b44c3a29f9b1e2",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "201968d8e09a0de049a231aa9429f97b3da8a184aa2aa0ff972cb4435eb010f8",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "3926dc5f885e20ada398dbba64f944083d91767679eb25e812b668882e3aa6a7",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "1d388813e46d2badcb6a5dfee0c0a2794f68e3abfd31f9b09e46856cd60e0cf4",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "2e4a743e55311e31df294faace37ed055944f078d7d84f88be18b0a4b9304b15",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "fffbc1c5f6758b71a0b08ccb91143db784ea87b4ad4b1101a2c80c558eba29d8",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "f7c546104e5db94ad7db19cc3826b0253fdb1b6a9850d201a4cea5ce1a7c70d0",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "fcc54605bdab2c1e04abd9b1b087567de2d8ec61c3b3abe42e75197cb44fb4a7",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "47a6d5300c5333c8008bb4c87579fbfa2cad1a1ec051789929cfb599403d5ba4",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "11ecc01e1c451b15a030bad2bae00160fa26472f3e75a1b4b2e8da9153ddbfbb",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "fffa70950dd1f309e0746a911ab5251f7c3601c954b02da4028720d2e57d9eb3",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "63762cf347ba461b2bdce9a508b654dc9a6812179c0cfbe63d2e6bd600e4b405",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "0b54f26596eeba58c81e1fc8898b2a39ea1ea824f9f136200e1ef99ad5e69ff2",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "08a8b2a0976f9b346570cd6e837fad086a3dc7eca756cfcb08eedc44d8fd7f7a",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "9bcc75d5b784ffe7e572ebda4a2968023efb6156345d379047e0f8fb33acf54a",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "f00dddbfdc327a3554f447d7d9dfc09a10e2ee11c853182fd44da11ad53572cb",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "c41d5cf44117e79649d48122ba58911f4f49b0037da22dbe27621152377ac0c5",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "babbd60d82b44008823cfc78867f5279f57281a63bd6ff293edeaf0d56d6212e",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/stag_dappling_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "a19984c74407bf1ee8a43505b36f36460ebfa4ab9851e5b71456a552dae0c0f6",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/stag_dappling_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "9fc066fcfcf938eb03ca67f3f6e24e27d2a359d2d18084482261d6c7db548213",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/stag_dappling_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "da8dae11563c56e4750e077da0d1ea68478680be9947dfe01fd24ae504273f25",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/stag_dappling_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "126a3f8dca5e2b01e87e9abcbf130021c63ce44051a1e6dcb4ab9c15a024c548",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "071c35939b6347d9cd19433aae33129d55e087539e4cf8ac121b70ea87f63b5c",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "a7ad2865e090661d0192656ede2dcf8168a97e3c69b024ace3c0b273358f1b73",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "3800ad24cc9022672367cab8acc7e7c069828fd8e11a73180e4b99ecb9f2ed9f",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "0c3991b03d28571fbb8625eaed0f37086ea0a2bbae5782ded34734b59d7ed5ff",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt_1.dds": {
+      "kind": "generated-original-art",
+      "sha256": "9b342a61805049a7f0169eddeaaf7059b2e62ae9b1fec04c6006417878d7bc69",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt_2.dds": {
+      "kind": "generated-original-art",
+      "sha256": "8607536d18ed36a1379374b01b50b46082bd0a886eaf76287418b5d43a0e71cf",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt_3.dds": {
+      "kind": "generated-original-art",
+      "sha256": "db80d98640f75f846e3cc5037b424a204e4e716ece10b24ac5751f7fa403ee20",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt_hands.dds": {
+      "kind": "generated-original-art",
+      "sha256": "4c0b313dd69c3559a3434dda1afcadaaf4313af3493d0cab75e6bfaa00073edc",
+      "evidence": "feral/assets/Generate-Feral-Marks.ps1 from original feral/assets/FeralPatternAtlas-v5.png; original-generation provenance recorded in feral/DEVELOPMENT_NOTES.md."
+    },
+    "feral/build-stubs/NiOverride.psc": {
+      "kind": "compile-stub",
+      "sha256": "93e670d73a7d54b52ea8547563390baa119d0ea14b3a29298883e543cb35c938",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral/build-stubs/SKI_ConfigBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "8ad6cc30bdc35bdffc713baec41fe0812fd26495474ac570f6227d8fa7f88d54",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "feral/build-stubs/SlaveTats.psc": {
+      "kind": "compile-stub",
+      "sha256": "a57a8a54e87f3e92b5e0e0fd22cc833e866189cb925729b330ab3d2a4ab83a77",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/LolaExpandedAddons.esp": {
+      "kind": "authored-addon-or-patch",
+      "sha256": "facb776066de2d85b6d8bf3ec1eddefe17e4221415b75604ebc151930eb5b2ed",
+      "evidence": "Authored add-on/compatibility patch output; project generator/source and README document its dependency references. No whole upstream mod is bundled."
+    },
+    "lola-expanded-addons/Scripts/LEA_TIF_BodyPotionAccept.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "4121f7ec2b3e7adcb9cf9df246d2f958f8e3c2857cbf7b5843269a2165f59d63",
+      "evidence": "Compiled from lola-expanded-addons/Source/Scripts/LEA_TIF_BodyPotionAccept.psc. Dependencies are external."
+    },
+    "lola-expanded-addons/Scripts/LEA_TIF_FertilityAccept.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "bbcdeb04f190bc7d29667f21ec273d64d6aba008f7d82b1f1284a458a0cdd7b1",
+      "evidence": "Compiled from lola-expanded-addons/Source/Scripts/LEA_TIF_FertilityAccept.psc. Dependencies are external."
+    },
+    "lola-expanded-addons/Scripts/LEA_TIF_MilkStatus.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "0dc692c5d12d72e98fc41327b4954354d4261a9a8e518fc43b6bdac537d66f04",
+      "evidence": "Compiled from lola-expanded-addons/Source/Scripts/LEA_TIF_MilkStatus.psc. Dependencies are external."
+    },
+    "lola-expanded-addons/Scripts/LEA_TIF_MilkTurnIn.pex": {
+      "kind": "compiled-authored-source",
+      "sha256": "3c47fbb2f12ee32625aa8e027ac159ce21156bc911a8877f3ed77ced3324c19c",
+      "evidence": "Compiled from lola-expanded-addons/Source/Scripts/LEA_TIF_MilkTurnIn.psc. Dependencies are external."
+    },
+    "lola-expanded-addons/Source/Scripts/LEA_TIF_BodyPotionAccept.psc": {
+      "kind": "authored-source",
+      "sha256": "9c22c9a681c66bae14fbd249baaa2c944ad76455d19ca2757600681700ffa1ff",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "lola-expanded-addons/Source/Scripts/LEA_TIF_FertilityAccept.psc": {
+      "kind": "authored-source",
+      "sha256": "e0556798926538f8e3666efe101fa7f7b03ac21ad722ef51551673d43f7f838d",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "lola-expanded-addons/Source/Scripts/LEA_TIF_MilkStatus.psc": {
+      "kind": "authored-source",
+      "sha256": "ca70382a3e25406b01c854b0e4e614044b605a6bea69758fb762ebf3c58e9a74",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "lola-expanded-addons/Source/Scripts/LEA_TIF_MilkTurnIn.psc": {
+      "kind": "authored-source",
+      "sha256": "7d7a9778b54ea1ce0007b172727d419ab832afbd0323ef67b76cce1f45cd4bde",
+      "evidence": "Original NEFARAM source; see this project README and repository history. Upstream file overrides are excluded separately."
+    },
+    "lola-expanded-addons/build-stubs/MME_Storage.psc": {
+      "kind": "compile-stub",
+      "sha256": "32bca87d0cfca41b349dad12ffc6d25845ed7c577e6651f02c533f90eccc8976",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/MilkQUEST.psc": {
+      "kind": "compile-stub",
+      "sha256": "9f588b6cbe6f2e3f6d4d184f51764e8f5318a1948962a9c0210167423e6915aa",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/SKI_ConfigBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "a7d4e74523585eb20015091503364cfdac6b2ac83edf982936bff49f5ddd19bb",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/SexLabFramework.psc": {
+      "kind": "compile-stub",
+      "sha256": "5a33d829edc1831bdf7bc7aa4d4d446cf00e1c2c463a6336fc292bd4cea9681c",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/Topic.psc": {
+      "kind": "compile-stub",
+      "sha256": "b70c71585b6473e773d1b1696f88ab8cb34d1215b703b6243b91cb1e8b6778a6",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/VoiceType.psc": {
+      "kind": "compile-stub",
+      "sha256": "cc3fb0dee42c2c118658f4d5e2f24f6c97426d7d59bd1b3dd1930f28950919b7",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/WordOfPower.psc": {
+      "kind": "compile-stub",
+      "sha256": "fad082bca5ff85750b44eb2c55c4464daa86465223f23dcdb2e2bfd5efdf6e94",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/WorldSpace.psc": {
+      "kind": "compile-stub",
+      "sha256": "e294ece1c5fd2441b6db106bac1b0af14f795eccd2fafb8437ebc999869c3dd4",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_CommonNPCs.psc": {
+      "kind": "compile-stub",
+      "sha256": "82a0d117ce9eff6a3780189b49adebf8f1948b67dd63a9d7e3f80b7c41e47617",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_Configurator.psc": {
+      "kind": "compile-stub",
+      "sha256": "364db3c37c67ab06d0d37316135fcaf4313e4b35a699744d9c35bd79ef098e7b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_Drugs.psc": {
+      "kind": "compile-stub",
+      "sha256": "8c3c1ba8f5e7d387bfd4a4b571753e27a2f88e7c95327d140d4b8f4df3a5ee33",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_GenericScenes.psc": {
+      "kind": "compile-stub",
+      "sha256": "253abd3f89181bb8e3f195f170be50ea7666a218fbbea0c7ea3c652e11783f83",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_Leash.psc": {
+      "kind": "compile-stub",
+      "sha256": "622353693aca0d6e2a35e546bf46db727cdfa62dc2975d7e7b64c83ccc1daa5a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_LocationTracker.psc": {
+      "kind": "compile-stub",
+      "sha256": "586a46ed061082bac918074728ac6d0d35f941f9c0a8d69317ffa07455df7730",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_LolaForSale.psc": {
+      "kind": "compile-stub",
+      "sha256": "8a0c7f0037b5488184ef71d290a15789e97423dfc50106b67b856658adef9ee5",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_LolaMonitor.psc": {
+      "kind": "compile-stub",
+      "sha256": "05fbd8342bcf67dfd18113d29dee41af03dc7849c5d3c2411d5e73a557aec08a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_MCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "b722219e1635b094e1b510439044da6c94c128a700faf6925a048e829feac56f",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_MCM_MainPage.psc": {
+      "kind": "compile-stub",
+      "sha256": "ea82c3f07feb4a7034b96be27dc8227fc3aa15cef2caddab71389b214ab082e2",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_MCM_MiscTask.psc": {
+      "kind": "compile-stub",
+      "sha256": "8b282eacb73a9a599edf27866049ab90651d8553be2394b98e72f9193ffcf169",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_MCM_TaskOutfitSleep.psc": {
+      "kind": "compile-stub",
+      "sha256": "6370863a5e12d22126d288642d571f73da78a39a449bcae0b707888f4e8f0cbb",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_Marker.psc": {
+      "kind": "compile-stub",
+      "sha256": "fce5e010079750a2bf0ff2a7e820a239fa34c36f75afe4d54085e479ebb6a334",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_Missives.psc": {
+      "kind": "compile-stub",
+      "sha256": "5f27a6015790b59ade4400b85424502466e387f0e93c659974baa27570ee67e4",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_NPCAliasTracker.psc": {
+      "kind": "compile-stub",
+      "sha256": "e545fb8cee560bd597b90555cacbe83c650a782d70ababebfd0c6c1c617a0e40",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_PW.psc": {
+      "kind": "compile-stub",
+      "sha256": "bcc8112c575bf77350b22a040089152ef538f82fc7d32434adc18d6d3666dacd",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_PublicService.psc": {
+      "kind": "compile-stub",
+      "sha256": "af52abd7312e09040443822534b95a50c1314350e38e698890ac175daf1f1604",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_PublicWhore.psc": {
+      "kind": "compile-stub",
+      "sha256": "d067ed7b269dcbb1c77025edda4913464d301ffc8a79647543a368b35dbaea8e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_SalesPet.psc": {
+      "kind": "compile-stub",
+      "sha256": "68215f142977526ce32d44243668b436e6ff7697f68512093cc5eda4086f9318",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_SingleWalk.psc": {
+      "kind": "compile-stub",
+      "sha256": "339bb87d0d934fd12f4d62d0e19950169b624f172d23629da9d2215d72071f5a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_SlaveCaravan.psc": {
+      "kind": "compile-stub",
+      "sha256": "100e572c2795436c0900d56a3c9a17319989adee4e688b67c53c62d51736c993",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskOutfit.psc": {
+      "kind": "compile-stub",
+      "sha256": "a9f0cec63f94a035c5d498135b3c1e0b8bc8010efa96516e43edfade252233cd",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskOutfitStarter.psc": {
+      "kind": "compile-stub",
+      "sha256": "acdab5d19ef3210a08c2a5809a21021db17c4af7e6fba02c36042e942d368b3f",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepBedSearch.psc": {
+      "kind": "compile-stub",
+      "sha256": "8cdc94d2ade17dbf1265bb08cd411d191bf28cf6cfefa9ef9fcc6826f0eec856",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepDeny.psc": {
+      "kind": "compile-stub",
+      "sha256": "4c0a0fd6e4489b28db7b8c9a96342073c88fcd5e08c969d3085ecd4fa4de5e0a",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepFurniture.psc": {
+      "kind": "compile-stub",
+      "sha256": "36bf46b803f43b7f599893802132a6cb529c08d8a98c5db08b01d8513fe21874",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepGround.psc": {
+      "kind": "compile-stub",
+      "sha256": "3b227c0350c3b29f861c56ac003198304ede305e1afde812a89b136d55d2a9b8",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepReward.psc": {
+      "kind": "compile-stub",
+      "sha256": "cad17c5a424dfd4922f3a4d705fe023a65b51f2ac3e2201e57c8b736b0292112",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_TaskSleepSLSKennel.psc": {
+      "kind": "compile-stub",
+      "sha256": "485568723104884349bc14df82e441eedebfc04f7446c3e5668081251aef7f2b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_UtilityDD.psc": {
+      "kind": "compile-stub",
+      "sha256": "d681504006145a95d71c86de7db1d83c18f0c32d01fef7e5ebf8703c91c78a73",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_UtilityFurniture.psc": {
+      "kind": "compile-stub",
+      "sha256": "5c96cd899874afd0cece0d80ed7c29cb0db0cad99d532ad28adece03cf9976a5",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_UtilityOutfit.psc": {
+      "kind": "compile-stub",
+      "sha256": "4d515965b064eed7e654b61f1fe8bb2805db970206395e6e427c95981174ad80",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_WalkToQuest.psc": {
+      "kind": "compile-stub",
+      "sha256": "b321851169497096b87b1cc24e535b7bbd13951208f68b9b52d77e68b612d8b9",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_config.psc": {
+      "kind": "compile-stub",
+      "sha256": "8ea786b82d6a6f5557fdbc388f76ed1a4ccf7dcec71b293f564c62525fa0180d",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_generic_fg.psc": {
+      "kind": "compile-stub",
+      "sha256": "7d14170cc342d13ca118f938b013e6e2e8ae03aba478efbef542a189323e461e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_json_settings.psc": {
+      "kind": "compile-stub",
+      "sha256": "c7f6906f80d96da18867fd046f6e1d480887672050c75f58c5b309b32a8e3483",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/cfl_lolaMain.psc": {
+      "kind": "compile-stub",
+      "sha256": "a66e5203055e693719cd1dba7f2a7370354b6ef8011e50e8451cbbc9d790e2d0",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/vkjDeviceControl.psc": {
+      "kind": "compile-stub",
+      "sha256": "59f5c5961cb6b2eef6e5495dea00755ddacae04d46ee2a6c3858a2bcc1b1bced",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/vkjMCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "4eb2114712164bdc43da715d1b5edbe155c4dbb09e8189590801ebc58d474406",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/vkjmq.psc": {
+      "kind": "compile-stub",
+      "sha256": "f243b9901ccfa7935d81abe8fa22b9d9b5ff0ce741e472a4a0400c614fc33424",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/vkjstronghand.psc": {
+      "kind": "compile-stub",
+      "sha256": "9d8c10cb3f3ac8fae536f631c938677ffa8d2064640d5a5d914bec0d9f64f010",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/vkjtrick.psc": {
+      "kind": "compile-stub",
+      "sha256": "16e207a59a165b9fa3f95a0b44cbb315b758450c4202c87430416e0a00af2d43",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/zadDeviceLists.psc": {
+      "kind": "compile-stub",
+      "sha256": "37d508782765065aae000b642ceb89ba9e4b033acebbefcc317f60c499dee00b",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "lola-expanded-addons/build-stubs/zadLibs.psc": {
+      "kind": "compile-stub",
+      "sha256": "2938ac49d42dbdc1e63415076bf0ac59759386e988fccd499c2e6c1d72edfe28",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/AELStruggle.psc": {
+      "kind": "compile-stub",
+      "sha256": "70c0bd22153229dd1489309ecb539f7d9344988684503e19903d6881188ee43e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/Acheron.psc": {
+      "kind": "compile-stub",
+      "sha256": "8fca9af17787405bc7520d50a1c6c0b9f9f2de77988446ed2a8d55e1c68841ce",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_Config.psc": {
+      "kind": "compile-stub",
+      "sha256": "16314d01df227ebe641d6e244b4616b6c1f1ac70fc60e54d54537bbccce188e4",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_EventLoop.psc": {
+      "kind": "compile-stub",
+      "sha256": "f4bed40055b6dee2acdec70bf91a1e29284e500c37210edbd9f94e83ef1f955d",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_EventManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "72960424cf9e4b42b0581ae035d513af5315b06f53fa193012dc2f3cdac37331",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_EventTemplate.psc": {
+      "kind": "compile-stub",
+      "sha256": "0c9a34f2e392e76bf3d90ec00ebd2244c3fefc06110c0647a207a72ca27e1bf5",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_FollowerManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "322f3722607c916c2d2e7c9b0073fc3cc1ed8814eb943091de404e4aa9941190",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_RestraintsManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "1235abb7559bac1b9382ec0ace05542bbfc159094d841acdfa0604c66698d5bb",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_RobberyManager.psc": {
+      "kind": "compile-stub",
+      "sha256": "9163183c8681fb4138cba80dfa3475f36b89738438c72e9a804c3518510fbb81",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PD_Util.psc": {
+      "kind": "compile-stub",
+      "sha256": "652452ab2c347a643a32e99f90ac08072ac82526d45b4b5ff7a8e9974ca2de6d",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/PapyrusUtil.psc": {
+      "kind": "compile-stub",
+      "sha256": "9efb17291b08d5926c6d5feea14959ca5bc54133cc6a60815865cd155e105e55",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/SexLabFramework.psc": {
+      "kind": "compile-stub",
+      "sha256": "002227167b5158a03bfabc594839c460285e45afb0938623656d93203f773a3e",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/SexlabUtil.psc": {
+      "kind": "compile-stub",
+      "sha256": "ae30fdbb5ae0fc7ba90c21b5cff0492c45a47933a6adf91816245accf79d3be1",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/StorageUtil.psc": {
+      "kind": "compile-stub",
+      "sha256": "12f34b2a2b60b8807ad4d3ade6bc4698cde62b8422dccc44803cec16a478b139",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/Topic.psc": {
+      "kind": "compile-stub",
+      "sha256": "b70c71585b6473e773d1b1696f88ab8cb34d1215b703b6243b91cb1e8b6778a6",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/VoiceType.psc": {
+      "kind": "compile-stub",
+      "sha256": "cc3fb0dee42c2c118658f4d5e2f24f6c97426d7d59bd1b3dd1930f28950919b7",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/WordOfPower.psc": {
+      "kind": "compile-stub",
+      "sha256": "fad082bca5ff85750b44eb2c55c4464daa86465223f23dcdb2e2bfd5efdf6e94",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "practical-defeat-humanoid-robbery-only/build-stubs/WorldSpace.psc": {
+      "kind": "compile-stub",
+      "sha256": "e294ece1c5fd2441b6db106bac1b0af14f795eccd2fafb8437ebc999869c3dd4",
+      "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    }
+  }
+}

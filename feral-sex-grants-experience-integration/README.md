@@ -1,5 +1,15 @@
 # Feral - Sex Grants Experience Integration
 
+> **Local build only where upstream files are involved.** Full upstream sources,
+> compiled overrides, copied plugins, and unverified legacy textures are excluded
+> from Git and release packages. The file lists and installation directions below
+> describe local build output, not a complete bundled download. Obtain the original
+> dependencies, then apply this project's `LocalPatches/*.json` recipes (if present)
+> with `tools/apply-local-patch.py` and compile locally. See the
+> [dependency and ownership guide](../docs/asset-ownership.md) for exact commands,
+> exclusions, and alternatives. Do not redistribute reconstructed files.
+
+
 Optional progression and creature-kinship integration for **Sex Grants Experience 1.8.0** and Feral v13+.
 
 - A SexLab or OStim scene grants ordinary Sex Grants Experience character XP only when any Feral shape was active when the scene began.

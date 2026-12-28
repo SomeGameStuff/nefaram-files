@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "b229929cd73708e9ddade311eab688b19391dfa60bd8d172d330e7253a61d8c7",
+  "result_sha256": "fc85da862a89e113697a3ad74fcb93c9df9b1b9aba5fb7e957d436f42453240f",
+  "edits": []
+}

@@ -10,10 +10,16 @@ description: Package NEFARAM Skyrim MO2 mod project folders into release ZIPs an
 1. Identify the project folder and runtime mod folder.
    - Always treat `<repo-root>` as the source of record for source, commits, tags, and GitHub releases.
    - Prefer `<repo-root>\<Project Name>` as the project source path.
-   - Use `<mo2-root>\mods\<MO2 Mod Name>` only as an installed runtime reference when the user explicitly wants to inspect or package the installed MO2 mod. Do not publish from `<mo2-root>`.
+   - Use `<mo2-root>\mods\<MO2 Mod Name>` only as an installed runtime reference when inspecting an installed MO2 mod. Do not publish from `<mo2-root>`.
    - Check git state before packaging. Do not include unrelated dirty changes in commits or release notes.
 
 2. Verify release readiness.
+   - Apply the repository's authored-files-only rule in `docs/asset-ownership.md`.
+   - Never include copied/modified upstream files, even when their license permits redistribution. Ship dependency instructions or our minimal local build recipes instead.
+   - Run `python tools/check-owned-files.py --staged` before publishing source.
+   - Review every selected package input and every final ZIP member. The bundled packager performs both checks and fails closed on unreviewed content, changed asset hashes, dependency output, and nested archives.
+   - Python 3.10+ is required; set `NEFARAM_PYTHON` or pass `-Python` when Python is not on PATH.
+   - Never package from an installed runtime folder. Keep downloaded dependencies and locally reconstructed overrides out of distributable packages.
    - Confirm compiled `.pex` files exist for changed Papyrus sources.
    - Confirm runtime config files are present under `SKSE\Plugins\...` when applicable.
    - Exclude compile-only material such as `build-stubs`, `vanilla-source`, logs, temporary dumps, and local tooling.

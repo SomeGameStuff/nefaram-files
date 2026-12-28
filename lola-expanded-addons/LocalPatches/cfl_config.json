@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Custom Framework Lola Addon",
+  "upstream_data_path": "Source/Scripts/cfl_config.psc",
+  "target": "lola-expanded-addons/Source/Scripts/cfl_config.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "6bbf377d1febe663e069d1e3df7c54acc1ac7774382424add7eee28596edddd2",
+  "result_sha256": "a504955fdc552732694dc45471702f33eb47d1db322a7608d0a964451e0124b0",
+  "edits": [
+    {
+      "start": 21736,
+      "end": 21736,
+      "text": "\ncfl_LolaMonitor        Property LolaMonitor        Auto"
+    },
+    {
+      "start": 38142,
+      "end": 38142,
+      "text": "LolaMonitor             = Quest.GetQuest(\"cfl_config\") as cfl_LolaMonitor\n    "
+    },
+    {
+      "start": 40570,
+      "end": 40570,
+      "text": "\n    Log(\"Load and Init Lola Monitor\")\n    if LolaMonitor != None\n        LolaMonitor.Init()\n    endif"
+    },
+    {
+      "start": 52045,
+      "end": 52047,
+      "text": "\n    if LolaMonitor == None\n        LolaMonitor = Quest.GetQuest(\"cfl_config\") as cfl_LolaMonitor\n    endif\n    if LolaMonitor != None\n        LolaMonitor.Init()\n    endif\n"
+    },
+    {
+      "start": 55688,
+      "end": 55688,
+      "text": "\n"
+    }
+  ]
+}

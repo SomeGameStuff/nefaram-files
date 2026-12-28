@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Custom Framework Lola Addon",
+  "upstream_data_path": "Source/Scripts/cfl_Drugs.psc",
+  "target": "lola-expanded-addons/Source/Scripts/cfl_Drugs.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "2e23b8e21e1ad83c4eeac7e385729605e344c395a578a68ae0efb8c6b1711798",
+  "result_sha256": "ac9350ea660196761a0bdaf571d0e8f8b8d058b2ed5bdcf92e419f0e258d4557",
+  "edits": [
+    {
+      "start": 34,
+      "end": 38,
+      "text": "\n\n"
+    },
+    {
+      "start": 104,
+      "end": 107,
+      "text": "\n\nString Property LFMAConfigPath = \"../LolaExpandedAddons/Config.json\" Auto\nString Property LEAPluginName = \"LolaExpandedAddons.esp\" Auto\n\nBool Property LFMA_FertilityPending = False Auto\nBool Property LFMA_PendingDirectPregnancy = False Auto\nBool Property LFMA_ForceGreetStarted = False Auto\n\nint Function GetCfgInt(string configPath, string keyName, int defaultValue)\n    return JsonUtil.GetIntValue(configPath, keyName, defaultValue)\nEndFunction\n\nfloat Function GetCfgFloat(string configPath, string keyName, float defaultValue)\n    return JsonUtil.GetFloatValue(configPath, keyName, defaultValue)\nEndFunction\n\nbool Function GetCfgBool(string configPath, string keyName, bool defaultValue)\n    int fallback = 0\n    if defaultValue\n        fallback = 1\n    endif\n    return JsonUtil.GetIntValue(configPath, keyName, fallback) != 0\nEndFunction\n\n"
+    },
+    {
+      "start": 586,
+      "end": 586,
+      "text": "if animate\n        "
+    },
+    {
+      "start": 634,
+      "end": 634,
+      "text": "\n    endif"
+    },
+    {
+      "start": 878,
+      "end": 878,
+      "text": "\n\n    TryOwnerFertilityEvent(who, animate)\nEndFunction\n\nFunction TryOwnerFertilityEvent(Actor who, bool animate = True)\n    if !GetCfgBool(LFMAConfigPath, \"fertility.enabled\", true)\n        return\n    endif\n    if !GetCfgBool(LFMAConfigPath, \"fertility.allowPotionTrigger\", true)\n        return\n    endif\n    if who != Game.GetPlayer()\n        return\n    endif\n    if Game.GetFormFromFile(0x0156C0, \"Fertility Mode.esm\") == None\n        return\n    endif\n\n    float now = Utility.GetCurrentGameTime()\n    float nextAllowed = JsonUtil.GetFloatValue(LFMAConfigPath, \"fertility.nextAllowedGameDay\", 0.0)\n    if now < nextAllowed\n        return\n    endif\n\n    int chance = GetCfgInt(LFMAConfigPath, \"fertility.triggerChance\", 15)\n    if chance < 1\n        return\n    endif\n    if chance < 100 && Utility.RandomInt(1, 100) > chance\n        return\n    endif\n\n    if LFMA_FertilityPending\n        SayFertilityPending()\n        LFMA_StartOwnerForceGreet()\n        return\n    endif\n\n    LFMA_PendingDirectPregnancy = GetCfgBool(LFMAConfigPath, \"fertility.allowDirectPregnancy\", false)\n    LFMA_FertilityPending = True\n    LFMA_UpdateDialogueFlag()\n    SayFertilityPending()\n    LFMA_StartOwnerForceGreet()\nEndFunction\n\nbool Function LFMA_AcceptFertilityEvent()\n    if !LFMA_FertilityPending\n        return false\n    endif\n\n    Actor playerRef = Game.GetPlayer()\n    Actor owner = cfg.Owner\n    if owner == None\n        owner = playerRef\n    endif\n\n    Spell fertilitySpell = None\n    if LFMA_PendingDirectPregnancy\n        fertilitySpell = Game.GetFormFromFile(0x0156C1, \"Fertility Mode.esm\") as Spell\n    else\n        fertilitySpell = Game.GetFormFromFile(0x0156C0, \"Fertility Mode.esm\") as Spell\n    endif\n\n    if fertilitySpell == None\n        return false\n    endif\n\n    Debug.SendAnimationEvent(playerRef, \"IdleDrinkPotion\")\n    fertilitySpell.Cast(owner, playerRef)\n    float now = Utility.GetCurrentGameTime()\n    SetNextFertilityTime(now)\n    SayFertilityMood(LFMA_PendingDirectPregnancy)\n    LFMA_FertilityPending = False\n    LFMA_PendingDirectPregnancy = False\n    LFMA_UpdateDialogueFlag()\n    LFMA_StopOwnerForceGreet()\n    return true\nEndFunction\n\nFunction SetNextFertilityTime(float now)\n    float cooldownHours = GetCfgFloat(LFMAConfigPath, \"fertility.cooldownHours\", 72.0)\n    if cooldownHours < 0.0\n        cooldownHours = 0.0\n    endif\n    JsonUtil.SetFloatValue(LFMAConfigPath, \"fertility.nextAllowedGameDay\", now + (cooldownHours / 24.0))\n    JsonUtil.Save(LFMAConfigPath)\nEndFunction\n\nFunction SayFertilityMood(bool directPregnancy)\n    if !GetCfgBool(LFMAConfigPath, \"fertility.showNotifications\", true)\n        return\n    endif\n\n    if directPregnancy\n        Debug.Notification(\"Your owner has decided your next duty will grow inside you.\")\n        return\n    endif\n\n    int line = Utility.RandomInt(0, 3)\n    if line == 0\n        Debug.Notification(\"Your owner adds a fertile little surprise to the dose.\")\n    elseif line == 1\n        Debug.Notification(\"Your owner smiles as the fertility draught takes hold.\")\n    elseif line == 2\n        Debug.Notification(\"Your owner has decided to leave Fertility Mode a chance.\")\n    else\n        Debug.Notification(\"Your body warms as your owner watches the potion work.\")\n    endif\nEndFunction\n\nFunction SayFertilityPending()\n    if !GetCfgBool(LFMAConfigPath, \"fertility.showNotifications\", true)\n        return\n    endif\n    Debug.Notification(\"Owner: \\\"Come here. I have a fertile little addition for you.\\\"\")\n    Debug.Notification(\"Your owner is calling you over for the fertility dose.\")\nEndFunction\n\nQuest Function LFMA_GetPromptQuest()\n    return Game.GetFormFromFile(0x000812, LEAPluginName) as Quest\nEndFunction\n\nbool Function LFMA_StartOwnerForceGreet()\n    if LFMA_ForceGreetStarted\n        return true\n    endif\n    if cfg == None\n        cfg = cfl_config.GetConfig()\n    endif\n    Quest promptQuest = LFMA_GetPromptQuest()\n    if cfg == None || cfg.GenericFG == None || cfg.Owner == None || promptQuest == None\n        return false\n    endif\n\n    promptQuest.Start()\n    cfg.GenericFG.Start()\n    bool result = cfg.GenericFG.StartForceGreet(cfg.Owner)\n    if result\n        LFMA_ForceGreetStarted = True\n    else\n        promptQuest.Stop()\n    endif\n\n    return result\nEndFunction\n\nFunction LFMA_StopOwnerForceGreet()\n    LFMA_ForceGreetStarted = False\n    if cfg != None && cfg.GenericFG != None\n        cfg.GenericFG.StopFG()\n    endif\n    Quest promptQuest = LFMA_GetPromptQuest()\n    if promptQuest != None\n        promptQuest.Stop()\n    endif\nEndFunction\n\nFunction LFMA_UpdateDialogueFlag()\n    GlobalVariable pendingFlag = Game.GetFormFromFile(0x000805, LEAPluginName) as GlobalVariable\n    if pendingFlag == None\n        return\n    endif\n    if LFMA_FertilityPending\n        pendingFlag.SetValue(1.0)\n    else\n        pendingFlag.SetValue(0.0)\n    endif"
+    },
+    {
+      "start": 956,
+      "end": 956,
+      "text": "\n    LFMA_UpdateDialogueFlag()"
+    },
+    {
+      "start": 968,
+      "end": 969,
+      "text": "\n\n"
+    }
+  ]
+}

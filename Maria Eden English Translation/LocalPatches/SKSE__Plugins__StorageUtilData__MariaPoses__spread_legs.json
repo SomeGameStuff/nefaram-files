@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "b2f3df9b9f87de3a95c537950c4eedeb6291508eaa245384e6ea826a0e4679eb",
+  "result_sha256": "b6aece4c7801e3e90feeac0ce7b2a6abfd6c8282d09140307cb3fd3bee929665",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Lie down, spread legs"
+    }
+  ]
+}

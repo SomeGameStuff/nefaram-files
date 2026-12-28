@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Custom Framework Lola Addon",
+  "upstream_data_path": "Source/Scripts/cfl_TaskOutfit.psc",
+  "target": "LolaOutfitGracePatch/Source/Scripts/cfl_TaskOutfit.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "099ae00a242273a959cb796b551fb509c0e8c15246015f999813f8844e9f9637",
+  "result_sha256": "0d2c013ed2b66077585bb367e9d6c26e1dfe610c06386497ea3115a51913adb6",
+  "edits": [
+    {
+      "start": 25521,
+      "end": 25521,
+      "text": "IsPlayerVampireLord()\n    Race vampireLordRace = Game.GetFormFromFile(0x0000283A, \"Dawnguard.esm\") as Race\n    return vampireLordRace && Player.GetRace() == vampireLordRace\nEndFunction\n\nBool Function "
+    },
+    {
+      "start": 25642,
+      "end": 25642,
+      "text": "\")\n        return False\n    endif\n    if IsPlayerVampireLord()\n        cfg.log(\"Player is in Vampire Lord form"
+    },
+    {
+      "start": 31652,
+      "end": 31652,
+      "text": "WarnedForViolation = 0\n    "
+    },
+    {
+      "start": 31816,
+      "end": 31840,
+      "text": "int locChangeDelay = "
+    },
+    {
+      "start": 31879,
+      "end": 31879,
+      "text": "\n    if locChangeDelay < 30\n        locChangeDelay = 30\n    endif\n    RegisterForSingleUpdate(locChangeDelay"
+    }
+  ]
+}

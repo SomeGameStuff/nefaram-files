@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "b8f5a6f3f74a9665a02c6a8770b7feff86afbe4396f0fccf502a0cbd956c5c2d",
+  "result_sha256": "ecfe6ec5882e84750808beb8a33c320ba3283d1c5a312e7e6efafa497ccb4d26",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Masturbate"
+    }
+  ]
+}

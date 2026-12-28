@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEP_AnimalQuest.psc",
+  "target": "Maria Eden English Translation/Source/Scripts/MEP_AnimalQuest.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "57c2ff76578e233294437ef371d0397ca80285e31357fc7b4d8ae9d63983ffc5",
+  "result_sha256": "1b64340b0052a95c8fe9449ad9252cf1775fb7921151f876088869fd4b0a1f32",
+  "edits": [
+    {
+      "start": 4503,
+      "end": 4506,
+      "text": "\n"
+    },
+    {
+      "start": 4544,
+      "end": 4548,
+      "text": "\n\n"
+    },
+    {
+      "start": 4582,
+      "end": 4586,
+      "text": "\n\n"
+    },
+    {
+      "start": 8874,
+      "end": 8877,
+      "text": "\n"
+    },
+    {
+      "start": 12639,
+      "end": 12649,
+      "text": "\n\n    "
+    },
+    {
+      "start": 12771,
+      "end": 12781,
+      "text": "\n\n    "
+    },
+    {
+      "start": 13261,
+      "end": 13271,
+      "text": "\n\n    "
+    },
+    {
+      "start": 13360,
+      "end": 13370,
+      "text": "\n\n    "
+    },
+    {
+      "start": 16425,
+      "end": 16435,
+      "text": "\n\n    "
+    },
+    {
+      "start": 16552,
+      "end": 16562,
+      "text": "\n\n    "
+    },
+    {
+      "start": 21104,
+      "end": 21114,
+      "text": "\n\n    "
+    },
+    {
+      "start": 21284,
+      "end": 21312,
+      "text": "\n            "
+    },
+    {
+      "start": 29353,
+      "end": 29363,
+      "text": "\n\n    "
+    },
+    {
+      "start": 42202,
+      "end": 42210,
+      "text": "Talk"
+    },
+    {
+      "start": 42211,
+      "end": 42214,
+      "text": "to"
+    },
+    {
+      "start": 47181,
+      "end": 47199,
+      "text": "\n\n        "
+    },
+    {
+      "start": 58804,
+      "end": 58814,
+      "text": "\n\n    "
+    },
+    {
+      "start": 74473,
+      "end": 74482,
+      "text": "\n    "
+    },
+    {
+      "start": 75221,
+      "end": 75227,
+      "text": "\n    "
+    }
+  ]
+}

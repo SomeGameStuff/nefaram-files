@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "29b155c43ca636394d68b6dae956a04aa58a5fd6cb45933d4dc3274f055a8373",
+  "result_sha256": "80fef8f9c2512c7dc1a5382eb2b90a49bc047f7a83eed1d6ac392bbe1d90a3d0",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Gestures"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Surrender"
+    }
+  ]
+}

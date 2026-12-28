@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "0f22541b93697869c3d9f5cfb703fb145c07d752a8db7e69e6d00db025196d6a",
+  "result_sha256": "1f1a8bef96c198ecc39c1a7f49e5382d7a98a63a5848202babda47b35c2bead7",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Field work"
+    }
+  ]
+}

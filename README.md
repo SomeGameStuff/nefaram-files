@@ -1,6 +1,14 @@
 # NEFARAM Local Mods
 
-**[Open the NEFARAM 18 add-on guide](https://somegamestuff.github.io/nefaram-files/)** · Browse by type, compare your MO2 profile and download installer groups. [Get the offline ZIP](https://somegamestuff.github.io/nefaram-files/NEFARAM-18-Addons-Guide.zip)
+> **Distribution policy:** This repository ships our authored work and edit/build
+> recipes. Upstream files and locally rebuilt derivatives are external dependencies.
+> Some patches previously supplied as ready-to-install overrides now require a local
+> build. Read [ownership, dependencies, and rebuild instructions](docs/asset-ownership.md)
+> before installing or publishing. File inventories below describe local build output
+> where a project has a `LocalPatches` folder.
+
+
+**[Open the NEFARAM 18 add-on guide](https://somegamestuff.github.io/nefaram-files/)** Â· Browse by type, compare your MO2 profile and download installer groups. [Get the offline ZIP](https://somegamestuff.github.io/nefaram-files/NEFARAM-18-Addons-Guide.zip)
 
 Source and packaged files for local NEFARAM add-on mods.
 

@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Submissive Lola Resubmission",
+  "upstream_data_path": "Scripts/Source/vkjPlayerAliasScript.psc",
+  "target": "lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "3276921bbd5bf24de60d82e809e36ba9c104c3a98d56ac09579669b61c09e47a",
+  "result_sha256": "0c340ede4665645300ed7bc52cf2ec2211585d57be76820ccd3ae86c81f59d91",
+  "edits": [
+    {
+      "start": 449,
+      "end": 449,
+      "text": " Auto\nString Property LEAConfigPath = \"../LolaExpandedAddons/Config.json\""
+    },
+    {
+      "start": 2409,
+      "end": 2409,
+      "text": ".  Lola Expanded Addons\n\t; also allows configurable fallback completion for valuable dungeon loot."
+    },
+    {
+      "start": 2440,
+      "end": 2440,
+      "text": "("
+    },
+    {
+      "start": 2477,
+      "end": 2477,
+      "text": ") || LEA_TreasureFallbackAllowed(item, itemCount, srcContainer)"
+    },
+    {
+      "start": 5939,
+      "end": 5939,
+      "text": "Bool Function LEA_TreasureFallbackAllowed(Form item, int itemCount, ObjectReference srcContainer)\n\tint tombRaiderStage = FindTreasureQuest.GetCurrentStageID()\n\tif (tombRaiderStage < 10) || (tombRaiderStage >= 20)\n\t\treturn false\n\tendif\n\n\tint mode = JsonUtil.GetIntValue(LEAConfigPath, \"treasure.fallbackMode\", 1)\n\tif mode <= 0\n\t\treturn false\n\tendif\n\n\tif srcContainer == MQ.OwnerRef\n\t\treturn false\n\tendif\n\n\tif PlayerOwnsContainer(srcContainer)\n\t\treturn false\n\tendif\n\n\tif mode >= 2\n\t\treturn true\n\tendif\n\n\tint minGold = JsonUtil.GetIntValue(LEAConfigPath, \"treasure.minGold\", 100)\n\tif item == Gold && itemCount >= minGold\n\t\treturn true\n\tendif\n\n\tint minValue = JsonUtil.GetIntValue(LEAConfigPath, \"treasure.minItemValue\", 250)\n\tint lootValue = item.GetGoldValue() * itemCount\n\treturn lootValue >= minValue\nEndFunction\n\n"
+    },
+    {
+      "start": 6670,
+      "end": 6670,
+      "text": "\n"
+    }
+  ]
+}

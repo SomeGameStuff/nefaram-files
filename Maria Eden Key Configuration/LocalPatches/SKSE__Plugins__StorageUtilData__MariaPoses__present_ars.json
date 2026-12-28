@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "ff9b96a1b48b6ed6d5dfe1abe3348d9c1d2774e51a1c642126f642d9c4a971f7",
+  "result_sha256": "d5717099f49aba9e50ed1872fa0400144067a3cc88db2bf7ffbad2e1034e0297",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Present rear"
+    }
+  ]
+}

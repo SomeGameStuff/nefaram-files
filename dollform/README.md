@@ -1,10 +1,20 @@
 # Bodymorph Alterations
 
+> **Local build only where upstream files are involved.** Full upstream sources,
+> compiled overrides, copied plugins, and unverified legacy textures are excluded
+> from Git and release packages. The file lists and installation directions below
+> describe local build output, not a complete bundled download. Obtain the original
+> dependencies, then apply this project's `LocalPatches/*.json` recipes (if present)
+> with `tools/apply-local-patch.py` and compile locally. See the
+> [dependency and ownership guide](../docs/asset-ownership.md) for exact commands,
+> exclusions, and alternatives. Do not redistribute reconstructed files.
+
+
 Standalone MO2 add-on for self-cast NSFW Alteration bodymorph transformations.
 
 The MO2 mod folder and user-facing MCM name are `Bodymorph Alterations`. The plugin remains `Dollform.esp` for save compatibility with existing test saves and Papyrus properties.
 
-## Current Development State — 2026-10-24
+## Current Development State â€” 2026-10-24
 
 The October review fixes interrupted cleanup, repeated tattoo refreshes, unsafe
 MCM recovery, tier-up stat changes, DD stripping, horn ownership, Troll weapon
@@ -95,7 +105,7 @@ The Tolfdir trainer dialogue experiment is disabled in this build because the ge
 
 ### How Tiers Evolve
 
-Each form owns a persistent accumulated-use timer. While its effect is active, it adds active seconds to that timer; the current timer and tier are shown on the MCM Status page. Tier increases are automatic—there are no separate tier tomes.
+Each form owns a persistent accumulated-use timer. While its effect is active, it adds active seconds to that timer; the current timer and tier are shown on the MCM Status page. Tier increases are automaticâ€”there are no separate tier tomes.
 
 Current thresholds:
 

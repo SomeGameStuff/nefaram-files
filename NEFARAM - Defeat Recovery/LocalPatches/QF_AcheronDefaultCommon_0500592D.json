@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Acheron 1.12.1",
+  "upstream_data_path": "Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc",
+  "target": "NEFARAM - Defeat Recovery/Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "9bbf89b886d5863c11addee87da8d8b86b049a9d4efc23838df222bd088239fd",
+  "result_sha256": "ad2a73dfd33ab7d09d458d6a3fb52de4842ced516014da43d47fdff8a0f09049",
+  "edits": [
+    {
+      "start": 1100,
+      "end": 1100,
+      "text": "Debug.Notification(\"My strength gives out. I hear footsteps closing in.\")\n"
+    },
+    {
+      "start": 1817,
+      "end": 1817,
+      "text": "; Leave the player injured even if a regeneration effect ran during the fade.\n  Float fraction = player.GetActorValuePercentage(\"Health\")\n  If fraction > 0.0\n    Float health = player.GetActorValue(\"Health\")\n    Float difference = health * (0.20 / fraction - 1.0)\n    If difference > 0.0\n      player.RestoreActorValue(\"Health\", difference)\n    ElseIf difference < 0.0\n      player.DamageActorValue(\"Health\", -difference)\n    EndIf\n  EndIf\n  Debug.Notification(\"I wake up bruised and aching. They must have left me for dead.\")\n  "
+    }
+  ]
+}

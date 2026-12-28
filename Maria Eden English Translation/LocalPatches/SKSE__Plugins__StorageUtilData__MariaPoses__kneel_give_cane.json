@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "63fa9eccaa412ae2fb206dcefe3d9c0ac179ed25de7499dc64b16619f07ea8de",
+  "result_sha256": "884e6487b41a7b32035a86317435a3dbf80899dee51283a08ede333cccf73169",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Offer cane"
+    }
+  ]
+}

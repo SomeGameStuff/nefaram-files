@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEPPimpSlavesPlayerAlias.psc",
+  "target": "Maria Eden Quest Startup Fix/Source/Scripts/MEPPimpSlavesPlayerAlias.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "8ba628d26f7855185fa833c10f7a50d32f4f45f71c9d85c7bd3f4935a1c9b9d5",
+  "result_sha256": "05d27ab766053c1755f01c7d75617382a7d28070a3daf8d9d191911507951ad9",
+  "edits": [
+    {
+      "start": 58,
+      "end": 61,
+      "text": "\n"
+    }
+  ]
+}

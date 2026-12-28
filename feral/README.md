@@ -1,5 +1,15 @@
 # Feral
 
+> **Local build only where upstream files are involved.** Full upstream sources,
+> compiled overrides, copied plugins, and unverified legacy textures are excluded
+> from Git and release packages. The file lists and installation directions below
+> describe local build output, not a complete bundled download. Obtain the original
+> dependencies, then apply this project's `LocalPatches/*.json` recipes (if present)
+> with `tools/apply-local-patch.py` and compile locally. See the
+> [dependency and ownership guide](../docs/asset-ownership.md) for exact commands,
+> exclusions, and alternatives. Do not redistribute reconstructed files.
+
+
 Feral v13 turns hunting and transformation use into eight long-form mastery paths. Personally kill supported creatures to absorb their essence automatically, then spend time in the unlocked shape to deepen it from mastery level 1 to 100. Permanent family instincts, increasingly long transformations, continuous visuals, milestone traits, family techniques, creature kinship, and human notoriety make broad mastery increasingly valuable and consequential. The MO2 package is named **Feral - Bodymorph Addon**.
 
 ## Requirements
@@ -14,7 +24,7 @@ Install the complete **Feral - Bodymorph Addon** folder as one MO2 mod; do not i
 2. Personally kill any supported wolf, sabre cat, bear, skeever, spider, mudcrab, deer/stag, or troll.
 3. The matching essence is absorbed immediately. There is no Claim soul cast, expiration window, corpse queue, or retained corpse reference.
 4. Hunting grants family mastery according to rarity. While transformed, every completed 10 seconds grants another mastery point, up to 120 for a full level-100 transformation.
-5. Every family has mastery levels 1-100. The cost of the next level is `5 + ceil(current level × 0.45)`, rising from 5 points to 50; reaching level 100 takes 2,775 total mastery points.
+5. Every family has mastery levels 1-100. The cost of the next level is `5 + ceil(current level Ã— 0.45)`, rising from 5 points to 50; reaching level 100 takes 2,775 total mastery points.
 
 | Family | Mastery per harvest | Feral Path character XP | Full-expression transformed benefits | Drawback |
 |---|---:|---:|---|---|
@@ -31,7 +41,7 @@ One common-family path takes about 278 harvests if trained only through hunting;
 
 ## Mastery milestones
 
-Every path gains a permanent passive rank at levels 25, 50, and 75. Only its highest earned rank is applied, but passives earned from different families coexist and remain active outside transformations while Feral is enabled. These deliberately small legacy-derived bonuses stack with the stronger temporary shape kit. Every path also gains a shape-only trait at levels 25 and 75, one selectable family technique at level 50, and—except for the currently incomplete Spider apex—a stronger version of that technique at level 100.
+Every path gains a permanent passive rank at levels 25, 50, and 75. Only its highest earned rank is applied, but passives earned from different families coexist and remain active outside transformations while Feral is enabled. These deliberately small legacy-derived bonuses stack with the stronger temporary shape kit. Every path also gains a shape-only trait at levels 25 and 75, one selectable family technique at level 50, andâ€”except for the currently incomplete Spider apexâ€”a stronger version of that technique at level 100.
 
 The level-25 and level-75 traits below are temporary actor-value changes applied when the matching shape begins; they do not apply in human form and are removed when the shape ends. Techniques are lesser powers, require the matching active shape, use an independent 60-second real-time cooldown, and normally last 20 seconds where they provide a timed stat buff. Projectile, howl, invisibility, and slow-time behavior comes from the listed vanilla spell cast by the technique.
 
@@ -88,7 +98,7 @@ Feral Path has three modes:
 - **Balanced:** automatic harvests award 30/45/70 XP by rarity; quest, discovery, and clearing XP remain, while normal kill and skill XP are suppressed.
 - **Hardcore:** only Feral harvest and shape-use XP remains.
 
-The exact prior Experience settings are snapshotted and restored when the path is disabled. Shape use grants one character XP per mastery point—up to 120 XP for a full level-100 cast—when either Feral Path mode is active.
+The exact prior Experience settings are snapshotted and restored when the path is disabled. Shape use grants one character XP per mastery pointâ€”up to 120 XP for a full level-100 castâ€”when either Feral Path mode is active.
 
 ## Activity and adult-mod integrations
 
@@ -111,7 +121,7 @@ With `FeralCreatureKinship.esp` enabled, mastery level 10 in a family unlocks ki
 
 After **5 seconds** in a qualifying shape, the add-on checks every 15 seconds for a matching creature within 1200 units. The creature must be alive, loaded, in line of sight, out of combat, not commanded, not a teammate, not in a scene, and valid to SexLab. Candidate selection favors higher SLO Aroused NG arousal and then proximity. Arousal and elapsed checks produce a growing random chance; the default **Occasional** setting makes an approach plausible, not guaranteed, during a two-minute level-10 shape.
 
-The creature walks toward the player and a message offers **Accept** or **Refuse**. Accept starts a consensual two-actor SexLab scene with hook `FeralKinship`; Refuse starts nothing. There is at most one prompt per transformation and, after an accepted scene, a six-game-hour cooldown for that family. If the shape ends during an accepted scene, that partner remains calm until the scene finishes. Feral's existing scene listener—not the kinship controller—awards the one-time +12 matching-family mastery, so an initiated scene cannot award it twice.
+The creature walks toward the player and a message offers **Accept** or **Refuse**. Accept starts a consensual two-actor SexLab scene with hook `FeralKinship`; Refuse starts nothing. There is at most one prompt per transformation and, after an accepted scene, a six-game-hour cooldown for that family. If the shape ends during an accepted scene, that partner remains calm until the scene finishes. Feral's existing scene listenerâ€”not the kinship controllerâ€”awards the one-time +12 matching-family mastery, so an initiated scene cannot award it twice.
 
 The Settings page independently controls neutral kinship, approaches, minimum mastery (default 10), Rare/Occasional/Likely frequency, accepted-scene cooldown (default 6 game hours), and emergency cleanup. Disabling neutral kinship immediately requests cleanup. These systems do not change creature arousal, guarantee an animation, bypass SexLab validation, or initiate OStim scenes.
 

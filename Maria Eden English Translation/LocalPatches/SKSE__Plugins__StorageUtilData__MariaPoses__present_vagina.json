@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "9b5e1e9e23defe340f5c2c3db00ba9ae21e5943c05464e3b2d88016e41f3aebe",
+  "result_sha256": "a239bc22350b0dc30e2c1b2c5eb7d64598036ccea360b5f2387d861eadc2123e",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Present vagina"
+    }
+  ]
+}

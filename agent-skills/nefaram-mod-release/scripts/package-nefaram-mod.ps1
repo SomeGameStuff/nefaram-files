@@ -14,7 +14,8 @@ param(
     [string]$Title = "",
     [string]$Notes = "",
     [switch]$Draft,
-    [switch]$Prerelease
+    [switch]$Prerelease,
+    [string]$Python = $env:NEFARAM_PYTHON
 )
 
 $ErrorActionPreference = "Stop"
@@ -34,7 +35,7 @@ function Assert-InAllowedRoot {
         $repoRoot
     )
     foreach ($root in $allowed) {
-        if ($resolved.StartsWith($root, [System.StringComparison]::OrdinalIgnoreCase)) {
+        if (($resolved -eq $root -or $resolved.StartsWith($root.TrimEnd("\", "/") + [IO.Path]::DirectorySeparatorChar, [System.StringComparison]::OrdinalIgnoreCase))) {
             return $resolved
         }
     }
@@ -49,7 +50,7 @@ function Should-Exclude {
     $normalized = $RelativePath -replace "\\", "/"
     $parts = $normalized -split "/"
     $top = $parts[0]
-    $excludedDirs = @(".git", ".github", "Build", "build-stubs", "CompileStubs", "vanilla-source", "tools", "logs", "__temp__")
+    $excludedDirs = @(".git", ".github", "Build", "build-stubs", "CompileStubs", "vanilla-source", "tools", "logs", "__temp__", "LocalPatches", "__pycache__")
     if (!$IncludeSourceFiles) {
         $excludedDirs += "Source"
     }
@@ -86,6 +87,21 @@ if ([string]::IsNullOrWhiteSpace($Title)) {
 $zipPath = Join-Path $output "$PackageName-$Version.zip"
 $stageRoot = Join-Path $output "_stage-$PackageName-$Version"
 
+# Check actual bytes, including ignored local build files, before touching an old package.
+if ([string]::IsNullOrWhiteSpace($Python)) { $Python = 'python' }
+$ownershipCheck = Join-Path $repoRoot 'tools/check-owned-files.py'
+if (!(Test-Path -LiteralPath $ownershipCheck)) { throw 'Ownership checker is required for packaging.' }
+$files = Get-ChildItem -LiteralPath $project -Recurse -File | Where-Object {
+    $relative = $_.FullName.Substring($project.Length).TrimStart("\", "/")
+    -not (Should-Exclude -RelativePath $relative -IncludeSourceFiles:$IncludeSource.IsPresent)
+}
+
+
+$packageInputs = @($files | ForEach-Object { $_.FullName })
+if ($packageInputs.Count -eq 0) { throw 'No reviewed package inputs were selected.' }
+ConvertTo-Json -InputObject $packageInputs -Compress | & $Python $ownershipCheck --repo $repoRoot --paths-stdin
+if ($LASTEXITCODE -ne 0) { throw 'Ownership review failed; no package was staged or uploaded.' }
+
 if (Test-Path -LiteralPath $stageRoot) {
     $stageResolved = (Resolve-Path -LiteralPath $stageRoot).Path
     if (!$stageResolved.StartsWith($output, [System.StringComparison]::OrdinalIgnoreCase)) {
@@ -99,11 +115,6 @@ if (Test-Path -LiteralPath $zipPath) {
 
 New-Item -ItemType Directory -Path $stageRoot | Out-Null
 
-$files = Get-ChildItem -LiteralPath $project -Recurse -File | Where-Object {
-    $relative = $_.FullName.Substring($project.Length).TrimStart("\", "/")
-    -not (Should-Exclude -RelativePath $relative -IncludeSourceFiles:$IncludeSource.IsPresent)
-}
-
 foreach ($file in $files) {
     $relative = $file.FullName.Substring($project.Length).TrimStart("\", "/")
     $dest = Join-Path $stageRoot $relative
@@ -115,6 +126,12 @@ foreach ($file in $files) {
 }
 
 Compress-Archive -Path (Join-Path $stageRoot "*") -DestinationPath $zipPath -Force
+$projectRelative = $project.Substring($repoRoot.Length).TrimStart("\", "/") -replace "\\", "/"
+& $Python $ownershipCheck --repo $repoRoot --archive $zipPath --project $projectRelative
+if ($LASTEXITCODE -ne 0) {
+    Remove-Item -LiteralPath $zipPath -Force
+    throw 'Final ZIP failed ownership review and was removed; nothing was uploaded.'
+}
 Remove-Item -LiteralPath $stageRoot -Recurse -Force
 
 Write-Host "Created package: $zipPath"

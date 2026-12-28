@@ -1,0 +1,562 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Sex Grants Experience 1.8.0",
+  "upstream_data_path": "Source/Scripts/SexLabExperience.psc",
+  "target": "feral-sex-grants-experience-integration/Source/Scripts/SexLabExperience.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "28828b90595db4b3dedd0579cff10395bc27fd1bcb6cfbf61e8874f043308579",
+  "result_sha256": "c8572d33fa2adbcad2e980b14f9a70363d96672dd73510a40a8c0e984747fb81",
+  "edits": [
+    {
+      "start": 48,
+      "end": 120,
+      "text": ""
+    },
+    {
+      "start": 158,
+      "end": 201,
+      "text": ""
+    },
+    {
+      "start": 209,
+      "end": 215,
+      "text": "OnInit"
+    },
+    {
+      "start": 217,
+      "end": 228,
+      "text": "\n\tParent"
+    },
+    {
+      "start": 229,
+      "end": 235,
+      "text": "OnInit"
+    },
+    {
+      "start": 264,
+      "end": 298,
+      "text": "\n\t"
+    },
+    {
+      "start": 385,
+      "end": 438,
+      "text": "\n\t"
+    },
+    {
+      "start": 475,
+      "end": 480,
+      "text": "\n\t"
+    },
+    {
+      "start": 519,
+      "end": 524,
+      "text": "\n\t"
+    },
+    {
+      "start": 558,
+      "end": 563,
+      "text": "\n\t"
+    },
+    {
+      "start": 608,
+      "end": 615,
+      "text": "\n\tIf"
+    },
+    {
+      "start": 671,
+      "end": 676,
+      "text": "0x000D62"
+    },
+    {
+      "start": 677,
+      "end": 677,
+      "text": " "
+    },
+    {
+      "start": 712,
+      "end": 714,
+      "text": "If"
+    },
+    {
+      "start": 715,
+      "end": 716,
+      "text": ""
+    },
+    {
+      "start": 722,
+      "end": 778,
+      "text": ""
+    },
+    {
+      "start": 1023,
+      "end": 1028,
+      "text": "EndIf"
+    },
+    {
+      "start": 1030,
+      "end": 1079,
+      "text": "EndIf"
+    },
+    {
+      "start": 1113,
+      "end": 1119,
+      "text": "String"
+    },
+    {
+      "start": 1131,
+      "end": 1137,
+      "text": "String"
+    },
+    {
+      "start": 1146,
+      "end": 1151,
+      "text": "Float"
+    },
+    {
+      "start": 1171,
+      "end": 1217,
+      "text": ""
+    },
+    {
+      "start": 1248,
+      "end": 1253,
+      "text": "\n\t"
+    },
+    {
+      "start": 1272,
+      "end": 1276,
+      "text": "Self"
+    },
+    {
+      "start": 1289,
+      "end": 1297,
+      "text": "EndEvent"
+    },
+    {
+      "start": 1299,
+      "end": 1302,
+      "text": "Int"
+    },
+    {
+      "start": 1344,
+      "end": 1349,
+      "text": "animation"
+    },
+    {
+      "start": 1350,
+      "end": 1356,
+      "text": "\n\tReturn"
+    },
+    {
+      "start": 1357,
+      "end": 1405,
+      "text": "Math.Floor(Evaluate(animation"
+    },
+    {
+      "start": 1415,
+      "end": 1415,
+      "text": "))\nEndFunction\n\ncfl_FeralMCM Function GetFeral()"
+    },
+    {
+      "start": 1417,
+      "end": 1420,
+      "text": "Return"
+    },
+    {
+      "start": 1421,
+      "end": 1426,
+      "text": "(Game.GetFormFromFile(0x000950, \"Feral.esp\") as Quest) as cfl_FeralMCM\nEndFunction\n\nInt Function GetFeralMasteryReward()\n\tInt reward"
+    },
+    {
+      "start": 1429,
+      "end": 1492,
+      "text": "JsonUtil.GetIntValue"
+    },
+    {
+      "start": 1494,
+      "end": 1496,
+      "text": "../Feral/SexIntegration\","
+    },
+    {
+      "start": 1497,
+      "end": 1500,
+      "text": "\"MasteryPerMatchingScene\","
+    },
+    {
+      "start": 1501,
+      "end": 1503,
+      "text": "12)\n\tIf"
+    },
+    {
+      "start": 1504,
+      "end": 1504,
+      "text": "reward < 1\n\t\tReturn 12\n\tEndIf\n\tReturn reward\nEndFunction\n\nFunction ClearQualification(Int tid)\n\tStorageUtil.UnsetIntValue(Self, \"Feral.Qualified."
+    },
+    {
+      "start": 1508,
+      "end": 1513,
+      "text": "tid)\n\tStorageUtil"
+    },
+    {
+      "start": 1514,
+      "end": 1520,
+      "text": "UnsetIntValue(Self,"
+    },
+    {
+      "start": 1522,
+      "end": 1573,
+      "text": "Feral"
+    },
+    {
+      "start": 1574,
+      "end": 1630,
+      "text": "MatchingFamily."
+    },
+    {
+      "start": 1634,
+      "end": 1640,
+      "text": "tid"
+    },
+    {
+      "start": 1641,
+      "end": 2313,
+      "text": "\n"
+    },
+    {
+      "start": 2356,
+      "end": 2366,
+      "text": "eventName"
+    },
+    {
+      "start": 2375,
+      "end": 2380,
+      "text": "args"
+    },
+    {
+      "start": 2388,
+      "end": 2393,
+      "text": "argc"
+    },
+    {
+      "start": 2400,
+      "end": 2407,
+      "text": "sender"
+    },
+    {
+      "start": 2408,
+      "end": 2413,
+      "text": "\n\t"
+    },
+    {
+      "start": 2427,
+      "end": 2491,
+      "text": "\n\tInt"
+    },
+    {
+      "start": 2495,
+      "end": 2495,
+      "text": " = args as Int\n\tClearQualification(tid"
+    },
+    {
+      "start": 2496,
+      "end": 2501,
+      "text": "\n\tIf !SexLab\n\t\tReturn\n\tEndIf\n\t"
+    },
+    {
+      "start": 2530,
+      "end": 2536,
+      "text": "SexLab"
+    },
+    {
+      "start": 2555,
+      "end": 2563,
+      "text": "\n\tIf !thread ||"
+    },
+    {
+      "start": 2603,
+      "end": 2624,
+      "text": "\n\t\tReturn\n\tEndIf\n\tcfl_FeralMCM feral = GetFeral"
+    },
+    {
+      "start": 2625,
+      "end": 2647,
+      "text": ")\n\tIf"
+    },
+    {
+      "start": 2648,
+      "end": 2654,
+      "text": "!feral\n\t\tReturn\n\tEndIf\n\tInt"
+    },
+    {
+      "start": 2655,
+      "end": 2658,
+      "text": "family"
+    },
+    {
+      "start": 2659,
+      "end": 2667,
+      "text": "="
+    },
+    {
+      "start": 2668,
+      "end": 2670,
+      "text": "feral.GetActiveFamily()\n\tIf"
+    },
+    {
+      "start": 2671,
+      "end": 2680,
+      "text": "family < 1\n\t\tReturn\n\tEndIf\n\tStorageUtil.SetIntValue(Self"
+    },
+    {
+      "start": 2682,
+      "end": 2690,
+      "text": ""
+    },
+    {
+      "start": 2691,
+      "end": 2691,
+      "text": "Feral.Qualified.\" + tid, family"
+    },
+    {
+      "start": 2692,
+      "end": 2734,
+      "text": "\n\tActor[] positions = thread.Positions\n\tInt i = 0\n\tWhile i < positions.Length\n\t\tActor partner = positions[i]\n\t\tIf partner && partner != thread.PlayerRef && feral.GetFamily"
+    },
+    {
+      "start": 2735,
+      "end": 2735,
+      "text": "partner) == family\n\t\t\tStorageUtil.SetIntValue(Self, "
+    },
+    {
+      "start": 2736,
+      "end": 2757,
+      "text": "Feral.MatchingFamily.\""
+    },
+    {
+      "start": 2758,
+      "end": 2764,
+      "text": "+"
+    },
+    {
+      "start": 2765,
+      "end": 2773,
+      "text": "tid,"
+    },
+    {
+      "start": 2774,
+      "end": 2776,
+      "text": "family)\n\t\t\tReturn\n\t\tEndIf\n\t\ti"
+    },
+    {
+      "start": 2777,
+      "end": 2782,
+      "text": "+="
+    },
+    {
+      "start": 2783,
+      "end": 2792,
+      "text": "1\n\tEndWhile\nEndFunction\n\nFunction"
+    },
+    {
+      "start": 2793,
+      "end": 2800,
+      "text": "OnSexLabOrgasmSeparate(Form actorRef, Int tid"
+    },
+    {
+      "start": 2801,
+      "end": 2807,
+      "text": "\n\tsslThreadController thread = SexLab.GetController(tid)\n\tIf thread && thread.FindSlot(thread.PlayerRef) != -1\n\t\t"
+    },
+    {
+      "start": 2820,
+      "end": 2820,
+      "text": "\n\tEndIf"
+    },
+    {
+      "start": 2868,
+      "end": 2878,
+      "text": "eventName"
+    },
+    {
+      "start": 2887,
+      "end": 2892,
+      "text": "args"
+    },
+    {
+      "start": 2900,
+      "end": 2905,
+      "text": "argc"
+    },
+    {
+      "start": 2912,
+      "end": 2919,
+      "text": "sender"
+    },
+    {
+      "start": 2920,
+      "end": 2928,
+      "text": "\n\tInt"
+    },
+    {
+      "start": 2935,
+      "end": 2940,
+      "text": "args"
+    },
+    {
+      "start": 2944,
+      "end": 2952,
+      "text": "Int\n\t"
+    },
+    {
+      "start": 2981,
+      "end": 2987,
+      "text": "SexLab"
+    },
+    {
+      "start": 3006,
+      "end": 3014,
+      "text": "\n\tIf thread && thread.FindSlot(thread.PlayerRef) != -1\n\t\torgasm = true\n\tEndIf\nEndFunction\n\nFunction OnSexLabEnd(String eventName, String args, Float argc, Form sender)\n\tIf !SexLab\n\t\tReturn\n\tEndIf\n\tInt tid = args as Int\n\tsslThreadController thread = SexLab.GetController(tid)\n\tIf !thread ||"
+    },
+    {
+      "start": 3054,
+      "end": 3075,
+      "text": "\n\t\tClearQualification"
+    },
+    {
+      "start": 3076,
+      "end": 3087,
+      "text": "tid)\n\t\tReturn\n\tEndIf\n\tInt"
+    },
+    {
+      "start": 3088,
+      "end": 3242,
+      "text": "qualifiedFamily"
+    },
+    {
+      "start": 3245,
+      "end": 3283,
+      "text": "StorageUtil.GetIntValue"
+    },
+    {
+      "start": 3284,
+      "end": 3301,
+      "text": "Self"
+    },
+    {
+      "start": 3303,
+      "end": 3391,
+      "text": ""
+    },
+    {
+      "start": 3392,
+      "end": 3517,
+      "text": "Feral.Qualified."
+    },
+    {
+      "start": 3525,
+      "end": 3550,
+      "text": "\n\tInt"
+    },
+    {
+      "start": 3551,
+      "end": 3557,
+      "text": "matchingFamily"
+    },
+    {
+      "start": 3560,
+      "end": 3566,
+      "text": "StorageUtil"
+    },
+    {
+      "start": 3567,
+      "end": 3580,
+      "text": "GetIntValue"
+    },
+    {
+      "start": 3581,
+      "end": 3603,
+      "text": "Self, "
+    },
+    {
+      "start": 3604,
+      "end": 3610,
+      "text": "Feral.MatchingFamily."
+    },
+    {
+      "start": 3618,
+      "end": 3626,
+      "text": "\n\tClearQualification(tid)\n\tIf"
+    },
+    {
+      "start": 3627,
+      "end": 3660,
+      "text": "qualifiedFamily"
+    },
+    {
+      "start": 3661,
+      "end": 3663,
+      "text": "<"
+    },
+    {
+      "start": 3664,
+      "end": 3665,
+      "text": ""
+    },
+    {
+      "start": 3666,
+      "end": 3675,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 3689,
+      "end": 3695,
+      "text": "No"
+    },
+    {
+      "start": 3696,
+      "end": 3699,
+      "text": "EXP"
+    },
+    {
+      "start": 3700,
+      "end": 3708,
+      "text": "granted"
+    },
+    {
+      "start": 3709,
+      "end": 3711,
+      "text": "because"
+    },
+    {
+      "start": 3712,
+      "end": 3722,
+      "text": "no"
+    },
+    {
+      "start": 3723,
+      "end": 3731,
+      "text": "Feral shape was active when the scene began"
+    },
+    {
+      "start": 3733,
+      "end": 3936,
+      "text": "\n\t\tReturn\n\tEndIf\n\tInt"
+    },
+    {
+      "start": 3982,
+      "end": 3987,
+      "text": "\n\t"
+    },
+    {
+      "start": 4089,
+      "end": 4089,
+      "text": "\n\tIf matchingFamily == qualifiedFamily\n\t\tcfl_FeralMCM feral = GetFeral()\n\t\tIf feral\n\t\t\tferal.AddActivityMastery(matchingFamily, GetFeralMasteryReward(), \"matching creature scene\")\n\t\tEndIf\n\tEndIf"
+    },
+    {
+      "start": 4101,
+      "end": 4103,
+      "text": "\n"
+    }
+  ]
+}

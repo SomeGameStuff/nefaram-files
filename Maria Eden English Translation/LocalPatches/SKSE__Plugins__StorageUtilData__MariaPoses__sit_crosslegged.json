@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "a8c5c84c459611dfa71ce6d8a7e46bc3948f0fbd2f5a64ba1301195901705afd",
+  "result_sha256": "e3bfd8f44f513cf1274eff91553652781e850d1229b1c49f0ceca5e0022e5ca5",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Miscellaneous"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Sit cross-legged"
+    }
+  ]
+}

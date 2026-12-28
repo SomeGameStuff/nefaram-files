@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "208a4490f06fa9c959e7d2a8af72637b39a8ef9e9af3c4664309318a477fcb50",
+  "result_sha256": "4a06f0ca639b20ec0d6a2f240d72463707721ccfd08cf1cfb3fca5f7096d4493",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Actions"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Mining, wall"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaDefaults.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaDefaults.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "cf6a81aa61a793078865fe4f950feb7a13bdf7da78ccec36743060480bf493a5",
+  "result_sha256": "1cf356baff99beeec53b077705eb84b93c94e80764cdee0bff562921505faad1",
+  "edits": [
+    {
+      "op": "remove",
+      "path": [
+        "float",
+        "attach_point_x"
+      ]
+    },
+    {
+      "op": "remove",
+      "path": [
+        "float",
+        "attach_point_y"
+      ]
+    },
+    {
+      "op": "remove",
+      "path": [
+        "float",
+        "attach_point_z"
+      ]
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "playername"
+      ],
+      "value": "Slave Zaira"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "4aa154200609a9d3acfb557fe6ad40cb016a8dd8960423b3ecc9d587fe0c481f",
+  "result_sha256": "b749e3507f93e2db950fdf1a2481a69cd721bc6a62d4fd7f52daf219b2e78c6d",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Miscellaneous"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Gulp or cough"
+    }
+  ]
+}

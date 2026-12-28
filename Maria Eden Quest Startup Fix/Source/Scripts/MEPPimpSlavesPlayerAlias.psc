@@ -1,1 +1,0 @@
-Scriptname MEPPimpSlavesPlayerAlias extends ReferenceAlias

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "393bda75803260bfb00e5ef775ffd4d92207bfc872639b8520cc0f98e0d4d39b",
+  "result_sha256": "451d7892b2bc69354aaacfe6a2d24a8289271554dd1f80ad06f2e82bfa5973ee",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Urination"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Urinate, crouching"
+    }
+  ]
+}

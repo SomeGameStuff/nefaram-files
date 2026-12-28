@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "499ecc82884e66186dc5754ae726dd4ee898a1bd7ec7f50ab5071e8a41c7a224",
+  "result_sha256": "815f4d60768d3d7ee7cb3472f6efd56e37170ece3d993bfce97e2bd961511ac1",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Crucified"
+    }
+  ]
+}

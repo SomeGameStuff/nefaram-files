@@ -1,0 +1,1378 @@
+{
+  "base_commit": "4ea0bb807ea693b55adc5884ad680e10cea3f57a",
+  "removed_files": [
+    {
+      "path": "LolaOutfitGracePatch/Scripts/cfl_TaskOutfit.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "LolaOutfitGracePatch/Source/Scripts/cfl_TaskOutfit.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlavery.esp",
+      "reason": "byte-for-byte upstream plugin copy; obtain the original dependency"
+    },
+    {
+      "path": "Maria Eden - Legacy Simple Slavery Record Shim/mod/SimpleSlaveryRebuild.esp",
+      "reason": "byte-for-byte upstream plugin copy; obtain the original dependency"
+    },
+    {
+      "path": "Maria Eden Auction Inspection Timeout Fix/Scripts/MEP_AuctionQuest.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Auction Inspection Timeout Fix/Source/Scripts/MEP_AuctionQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaBase.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaDevices.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaProstitution.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaProstitutionMarkers.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaSlaveLocations.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Catalogs/MariaWhoreLocations.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/audit-location-facing.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/audit-translated-german-residue.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/audit-unchanged-likely-german.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/audit-unchanged-location-german.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-000.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-001.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-002.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-003.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-004.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-005.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-006.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-007.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-008.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-009.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-010.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-011.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-012.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-013.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-014.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-015.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-016.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-017.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-018.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-019.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-020.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-021.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-022.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-023.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-024.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-025.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-026.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-027.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-028.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-029.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-030.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-031.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-032.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-033.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-034.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-035.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-036.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-037.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-038.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-039.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-040.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-041.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-042.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-043.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-044.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-045.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-046.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-047.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-048.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-049.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-050.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-051.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-052.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-053.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-054.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-055.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-056.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-057.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-058.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-059.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/input/batch-060.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/manifest.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/manual-overrides.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-000.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-001.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-002.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-003.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-004.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-005.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-006.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-007.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-008.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-009.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-010.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-011.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-012.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-013.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-014.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-015.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-016.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-017.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-018.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-019.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-020.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-021.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-022.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-023.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-024.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-025.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-026.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-027.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-028.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-029.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-030.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-031.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-032.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-033.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-034.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-035.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-036.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-037.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-038.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-039.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-040.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-041.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-042.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-043.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-044.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-045.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-046.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-047.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-048.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-049.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-050.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-051.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-052.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-053.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-054.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-055.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-056.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-057.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-058.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-059.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Codex Review/output/batch-060.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaDefaults.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaIdles.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/dance.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_cage.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/device_strugglerope.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/fear.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/foodtable.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/hogtied.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_lick.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_holding.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_standing.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_wash_feet.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxefloor.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/piss_standing.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/serve_food.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/stand_on_tiptoes.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/woodchop.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_horny.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_struggle.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/zap_wrist.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/interface/translations/MariaBase_english.txt",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Data/interface/translations/MariaProstitution_english.txt",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaBase.esm",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaDevices.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaProstitution.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaProstitutionMarkers.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaSlaveLocations.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/MariaWhoreLocations.esp",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/README.md",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaDefaults.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaIdles.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaOutfits/female/outfits.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaOutfits/male/outfits.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/dance.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_cage.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_crucified.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/device_strugglerope.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/fear.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/fieldwork.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/foodtable.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/hogtied.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_lick.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_feet_on_face.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_holding.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_standing.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/paired_wash_feet.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxefloor.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pickaxewall.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/piss_kneeling.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/piss_standing.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/pudency_walk.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/serve_drinks.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/serve_food.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/sit_crosslegged.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/spread_legs.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/stand_on_tiptoes.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/sweeping.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/woodchop.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_horny.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_special.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_struggle.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/SKSE/Plugins/StorageUtilData/MariaPoses/zap_wrist.json",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_AnimalQuest.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_DumbEffect.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MEP_MiniNeedsAlias.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/Scripts/MariasUtils.pex",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/interface/translations/MariaBase_english.txt",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Final MO2 Mod/interface/translations/MariaProstitution_english.txt",
+      "reason": "full upstream-derived translation output or extracted review data; generate locally"
+    },
+    {
+      "path": "Maria Eden English Translation/Source/Scripts/MEP_AnimalQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden English Translation/Source/Scripts/MEP_DumbEffect.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden English Translation/Source/Scripts/MEP_MiniNeedsAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden English Translation/Source/Scripts/MariasUtils.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden Hygiene Diagnostics/Runtime/Scripts/MEP_PimpHygieneQuest.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Hygiene Diagnostics/Source/Scripts/MEP_PimpHygieneQuest.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaHotkeys.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/crawling.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/gulp.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/kneel.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/kneel_give_cane.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/masturbate.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/on_all_fours.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/present_ars.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/present_vagina.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/striptease.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/surrender.json",
+      "reason": "upstream configuration with local edits; replaced by a sparse recipe"
+    },
+    {
+      "path": "Maria Eden Location Menu Freeze Fix/Scripts/MariaLocationManager.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Location Menu Freeze Fix/Source/Scripts/MariaLocationManager.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPDLC1RagralAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPFarmerSlaverySlaveAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Runtime/Scripts/MEPPimpSlavesPlayerAlias.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPDLC1RagralAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPFarmerSlaverySlaveAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "Maria Eden Quest Startup Fix/Source/Scripts/MEPPimpSlavesPlayerAlias.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "NEFARAM - Defeat Recovery/SKSE/Plugins/Acheron.dll",
+      "reason": "modified upstream Acheron binary; build the retained patch against the original"
+    },
+    {
+      "path": "NEFARAM - Defeat Recovery/Scripts/QF_AcheronDefaultCommon_0500592D.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "NEFARAM - Defeat Recovery/Source/Scripts/QF_AcheronDefaultCommon_0500592D.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "RaceMenu Appearance Slots - Vampire Lord Bridge/Scripts/HNVVampLord.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "RaceMenu Appearance Slots - Vampire Lord Bridge/Source/Scripts/HNVVampLord.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "RaceMenu Appearance Slots/RMAppSlots.esp.pre-direct-esl-flag.bak",
+      "reason": "obsolete build backup; keep backups local"
+    },
+    {
+      "path": "RaceMenu Appearance Slots/RMAppSlots.esp.pre-esl-flag.bak",
+      "reason": "obsolete build backup; keep backups local"
+    },
+    {
+      "path": "SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "SPERG-Script-Lag-Patch/SPEWeaponSpeedScript.psc",
+      "reason": "upstream SPERG source; existing minimal patch retained"
+    },
+    {
+      "path": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/Source/sslActorLibrary.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "SexLab Humanoid Vampire Lord Female Player Patch/Scripts/sslActorLibrary.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "dollform/SEQ/Dollform.seq.disabled",
+      "reason": "obsolete build backup; keep backups local"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_barn_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_body_spots.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_face_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_first_letdown.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_full_udder.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_hoof_tint.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_milk_drops.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_perfect_dairy.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_small_safe_spots.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/cow_udder_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_attunement.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_blush_soft.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_display_sigil.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_joint_seals.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_perfect_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/doll_porcelain_lines.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_burdened_hands.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_hoof_tint.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_hoofbound_stride.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_perfect_courser.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_seed_brand.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/horse_strong_legs.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_leap_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "dollform/Textures/Actors/Character/slavetats/BodymorphAlterations/rabbit_moon_mark.dds",
+      "reason": "legacy texture without retained source art or a complete generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral-sex-grants-experience-integration/Scripts/OStimExperience.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "feral-sex-grants-experience-integration/Scripts/SexLabExperience.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "feral-sex-grants-experience-integration/Source/Scripts/OStimExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "feral-sex-grants-experience-integration/Source/Scripts/SexLabExperience.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/bear_mantle.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/horse_stride.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/mudcrab_carapace.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/sabre_stripes.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/skeever_mottle.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/spider_chitin.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/troll_hide.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "feral/build-output/Textures/Actors/Character/slavetats/Feral/wolf_pelt.dds",
+      "reason": "legacy texture without a retained generation recipe; provenance unverified"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_Drugs.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_LolaMonitor.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_MCM.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_Missives.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_config.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/cfl_lolaMain.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Scripts/vkjPlayerAliasScript.pex",
+      "reason": "compiled upstream-derived script; compile the local recipe instead"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_Drugs.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_LolaMonitor.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_MCM.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_Missives.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_config.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "lola-expanded-addons/Source/Scripts/vkjPlayerAliasScript.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    },
+    {
+      "path": "practical-defeat-humanoid-robbery-only/Source/Scripts/PD_DefeatHandler.psc",
+      "reason": "upstream-derived script; replaced by an edit-only local recipe"
+    }
+  ],
+  "verified_local_recipes": 86,
+  "limitations": [
+    "Provenance review is not an exhaustive authorship proof.",
+    "Historical Git objects, tags, forks, caches, and source archives still require separate review."
+  ]
+}

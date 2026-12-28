@@ -1,5 +1,15 @@
 # Maria Eden Key Configuration
 
+> **Local build only where upstream files are involved.** Full upstream sources,
+> compiled overrides, copied plugins, and unverified legacy textures are excluded
+> from Git and release packages. The file lists and installation directions below
+> describe local build output, not a complete bundled download. Obtain the original
+> dependencies, then apply this project's `LocalPatches/*.json` recipes (if present)
+> with `tools/apply-local-patch.py` and compile locally. See the
+> [dependency and ownership guide](../docs/asset-ownership.md) for exact commands,
+> exclusions, and alternatives. Do not redistribute reconstructed files.
+
+
 A standalone SkyUI MCM add-on for Maria Eden Prostitution. It fixes the shipped direct-pose key conflicts without modifying Maria Eden's plugin or scripts.
 
 ## What it does

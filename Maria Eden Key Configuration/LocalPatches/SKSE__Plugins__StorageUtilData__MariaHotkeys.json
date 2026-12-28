@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaHotkeys.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaHotkeys.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "6b02c7f8394cd6c75126edd36d28bc01ff52829a729f6e9bb9ad9f4f08b0dcde",
+  "result_sha256": "9937f127b657685db3d46cf4667f64851333e91d8df14dc8bf4dab841e9eb4fa",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "keyboard_actionmenu"
+      ],
+      "value": 156
+    },
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "keyboard_posemenu"
+      ],
+      "value": 83
+    }
+  ]
+}

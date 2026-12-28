@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Custom Framework Lola Addon",
+  "upstream_data_path": "Source/Scripts/cfl_Missives.psc",
+  "target": "lola-expanded-addons/Source/Scripts/cfl_Missives.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "2dca8c18a61429dbe02dbecb0e6f70acdea769deb14bfa0ba7a1ca72c2d1d126",
+  "result_sha256": "75f0bc192442fe62d7b14d04e9cb848a1b79dcb3d298a6cebeaeb949e472d33a",
+  "edits": [
+    {
+      "start": 1506,
+      "end": 1506,
+      "text": "()\n    ShowActiveMissivesMessage"
+    },
+    {
+      "start": 5736,
+      "end": 5736,
+      "text": "\nEndFunction\n\nString Function GetActiveMissivesStatus()\n    if !IsRunning()\n        return \"Not active\"\n    endif\n    if ActiveMissives == None || ActiveMissives.Length == 0\n        return \"Starting\"\n    endif\n    int total = ActiveMissives.Length\n    int finished = _GetFinishedQuestCount()\n    return finished + \"/\" + total + \" complete\"\nEndFunction\n\nString Function GetActiveMissivesDetail()\n    if !IsRunning()\n        return \"Forced adventuring is not active.\"\n    endif\n    if ActiveMissives == None || ActiveMissives.Length == 0\n        return \"Forced adventuring is active, but Lola has not selected Missives yet.\"\n    endif\n\n    string result = \"Forced adventuring:\\n\"\n    int i = 0\n    while i < ActiveMissives.Length\n        Quest missive = ActiveMissives[i] as Quest\n        if missive != None\n            string stateText = \"active\"\n            if !missive.IsRunning()\n                stateText = \"done\"\n            endif\n            result += \"- \" + missive.GetName() + \" (\" + stateText + \")\\n\"\n        endif\n        i += 1\n    endwhile\n\n    float hoursLeft = (endTime - cfg.GetGameTime()) * 24.0\n    if hoursLeft > 0.0\n        result += \"\\nAbout \" + Math.Ceiling(hoursLeft) + \" in-game hour(s) left.\"\n    endif\n    return result\nEndFunction\n\nFunction ShowActiveMissivesMessage()\n    Debug.MessageBox(GetActiveMissivesDetail())"
+    },
+    {
+      "start": 20218,
+      "end": 20218,
+      "text": "\n"
+    }
+  ]
+}

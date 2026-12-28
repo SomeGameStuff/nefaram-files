@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/stand_ready.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "74590a6a64ba25738b071dea1b867f3c781e2155a396e39cec050103b87c9a94",
+  "result_sha256": "d4385cff0512cd29cfd4f8a93c02dff44dc9023e3146ce17e6c41c5fd12e3af4",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Ready stance"
+    }
+  ]
+}

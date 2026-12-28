@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/laying.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/laying.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "19b41b140fc803e91ce3a31073987c2f7247c1b36c9781bfce1cc949987be77b",
+  "result_sha256": "86a35f4e510e4b32df98941cbdf862ae283810e6eb3595e62a689eb6f359cced",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Lie down"
+    }
+  ]
+}

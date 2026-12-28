@@ -1,5 +1,15 @@
 # Maria Eden Location Menu Freeze Fix
 
+> **Local build only where upstream files are involved.** Full upstream sources,
+> compiled overrides, copied plugins, and unverified legacy textures are excluded
+> from Git and release packages. The file lists and installation directions below
+> describe local build output, not a complete bundled download. Obtain the original
+> dependencies, then apply this project's `LocalPatches/*.json` recipes (if present)
+> with `tools/apply-local-patch.py` and compile locally. See the
+> [dependency and ownership guide](../docs/asset-ownership.md) for exact commands,
+> exclusions, and alternatives. Do not redistribute reconstructed files.
+
+
 NEFARAM loose-script compatibility patch for Maria Eden Prostitution `d2026.8.9`.
 
 ## Problem
@@ -32,7 +42,7 @@ Install `[NoDelete] Maria Eden Location Menu Freeze Fix` after
 No plugin is required.
 
 This patch is safe to add to an existing save. Load a save made before triggering
-the frozen menu and test **Numpad Enter → Location Menu**.
+the frozen menu and test **Numpad Enter â†’ Location Menu**.
 
 ## Build
 

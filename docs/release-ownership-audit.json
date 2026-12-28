@@ -1,0 +1,110 @@
+{
+  "repository": "SomeGameStuff/nefaram-files",
+  "assets": [
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "dollform-2026.07.04.zip",
+      "sha256": "6657086c7850ffd65cdbe369c8d44ff6f41ed09bf6a8ae2ef8dacc446c5f4614",
+      "reason": "Bundled legacy textures without retained ownership provenance.",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "lola-expanded-addons-2026.07.04.zip",
+      "sha256": "994e8b95c1af197f2ce828b3fc91f8b9b1cd98847c2a9ac7eab0afec7261b9d1",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "lola-milk-economy-2026.07.04.zip",
+      "sha256": "1ea82e0f85cdef45a8e609973cf53d6a4a63104690772af2b3946e350c6cbba0",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "lola-transformative-elixirs-2026.07.04.zip",
+      "sha256": "bb612c8d23fc88bb7fd4b115029e7c5242f77f541723dfe6cda7cb89e0e195fb",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "LolaOutfitGracePatch-2026.07.04.zip",
+      "sha256": "49f5f4e2064ad62c5566814e7d6480efa80ea0e75184ffe58446070831dd000c",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "RaceMenu.Appearance.Slots.-.Vampire.Lord.Bridge-2026.07.04.zip",
+      "sha256": "b24c41ba61396c2dfafe1b00a4f00ddfa03f6859515e6992fcfd0d3536418ad1",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "SexLab.Humanoid.Vampire.Lord.Female.Player.Patch-2026.07.04.zip",
+      "sha256": "9409c03d680deb68f63cfa6a320c05b75a858f43a1e118e45f7d57da571d7452",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "nefaram-mods-2026.07.04",
+      "asset": "SPERG-Script-Lag-Patch-2026.07.04.zip",
+      "sha256": "8f79d3cb20624753147049803282bb249f76f892c7115b573da45d68cba3445c",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "lola-expanded-addons-v2026.07.05",
+      "asset": "lola-expanded-addons-2026.07.05.zip",
+      "sha256": "1918d87ea09a35154e7e5dd2fda6603fde229ecfe78a064d3e17fa880de94bf5",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "lola-expanded-addons-v0.1.0-pre.1",
+      "asset": "lola-expanded-addons-0.1.0-pre.1.zip",
+      "sha256": "4db60b8a6e4168d8e57cad98f96cced722b33f189010d3964e4777afebb5d3a5",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "lola-expanded-addons-v0.1.0-pre.2",
+      "asset": "lola-expanded-addons-0.1.0-pre.2.zip",
+      "sha256": "5efdfc650b95cf50c814825009390973aa5cdf0b9113e1b7f505b99c4792f7b3",
+      "reason": "Bundled upstream-derived script override(s).",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "defeat-recovery-v1.0.0",
+      "asset": "NEFARAM-Defeat-Recovery-1.0.0.zip",
+      "sha256": "15f17c960366426d9a7a3db237b35d3a837ef43800d6724653da588ce9935543",
+      "reason": "Bundled modified Acheron binary/fragment or vendored upstream source/dependencies.",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "defeat-recovery-v1.0.0",
+      "asset": "NEFARAM-Defeat-Recovery-1.0.0-source.zip",
+      "sha256": "e77efb7ca5df42e643e9d6e88b2a73dcdcf363e61c22dcbfc2d0c4cc86528985",
+      "reason": "Bundled modified Acheron binary/fragment or vendored upstream source/dependencies.",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "actually-hard-mode-v0.1.0",
+      "asset": "Actually-Hard-Mode-Core-0.1.0.zip",
+      "sha256": "b2696e38ec167f01a2a5bee417e412535d345a13f2e93bc824c248f35262b94c",
+      "reason": "Bundled Skyrim Character Sheet or Static Skill Leveling upstream-derived script override.",
+      "status": "withdrawn"
+    },
+    {
+      "tag": "actually-hard-mode-v0.1.0",
+      "asset": "Actually-Hard-Mode-Local-Addons-0.1.0.zip",
+      "sha256": "9b19c7558baca41b9b44fb8949d2f556f20bb96a808ce6da4460a3eb27e99832",
+      "reason": "Bundled Skyrim Character Sheet or Static Skill Leveling upstream-derived script override.",
+      "status": "withdrawn"
+    }
+  ]
+}

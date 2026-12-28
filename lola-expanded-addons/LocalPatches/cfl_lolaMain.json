@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Custom Framework Lola Addon",
+  "upstream_data_path": "Source/Scripts/cfl_lolaMain.psc",
+  "target": "lola-expanded-addons/Source/Scripts/cfl_lolaMain.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "69d4f7c9a94c65f88045a1076a31de2dd3244bf628fc8f980afaef17f281784d",
+  "result_sha256": "2111af1f45ad4fe254a3f236d64c1fd6f24d6c658d13c854e6dbbaa20158afda",
+  "edits": [
+    {
+      "start": 5258,
+      "end": 5258,
+      "text": " || CFL_LongAddonTaskRunning()"
+    },
+    {
+      "start": 5287,
+      "end": 5287,
+      "text": "\n\nBool Function CFL_IsActiveTaskQuest(string questName, int minStage = 0, int maxStage = 64999)\n    Quest taskQuest = Quest.GetQuest(questName)\n    if taskQuest == None || !taskQuest.IsRunning()\n        return false\n    endif\n\n    int stage = taskQuest.GetStage()\n    return stage >= minStage && stage <= maxStage\nEndFunction\n\nBool Function CFL_LongAddonTaskRunning()\n    if CFL_IsActiveTaskQuest(\"cfl_SalesPet\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_PublicWhore\", 0)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_PublicService\", 0)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_Missives\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_ChangeTown\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_SlaveCaravan\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_SlaveCaravanStarter\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_LolaBuysAHouse\", 10)\n        return true\n    elseif CFL_IsActiveTaskQuest(\"cfl_DungeonBait\", 10)\n        return true\n    endif\n    return false\nEndFunction"
+    },
+    {
+      "start": 19564,
+      "end": 19564,
+      "text": "\n"
+    }
+  ]
+}

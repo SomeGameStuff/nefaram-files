@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEP_MiniNeedsAlias.psc",
+  "target": "Maria Eden English Translation/Source/Scripts/MEP_MiniNeedsAlias.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "da74a4d88e0a20693868b032a9dcb927e039dbec38d1f6c84c23a01abaf967c6",
+  "result_sha256": "ef3badbf4827dac39eb5fb5f3f36d29fe804ecbdcaeec7cfd32d34b659a17034",
+  "edits": [
+    {
+      "start": 52,
+      "end": 56,
+      "text": "\n\n"
+    },
+    {
+      "start": 2602,
+      "end": 2604,
+      "text": "You"
+    },
+    {
+      "start": 2605,
+      "end": 2609,
+      "text": "are"
+    },
+    {
+      "start": 2610,
+      "end": 2613,
+      "text": "now"
+    },
+    {
+      "start": 2614,
+      "end": 2621,
+      "text": "addicted"
+    },
+    {
+      "start": 2622,
+      "end": 2626,
+      "text": "to"
+    },
+    {
+      "start": 2627,
+      "end": 2633,
+      "text": "skooma"
+    }
+  ]
+}

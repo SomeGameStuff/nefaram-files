@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Humanoid Vampire Lords",
+  "upstream_data_path": "Scripts/Source/HNVVampLord.psc",
+  "target": "RaceMenu Appearance Slots - Vampire Lord Bridge/Source/Scripts/HNVVampLord.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "e82c832c1f06cca3e14a3348600d49c5528200921d1986f36898ae838d28e22d",
+  "result_sha256": "aa94d6a1ceff8077527d546f9a4dac9a738a499dcd21d2cab85be66038ebc6f0",
+  "edits": [
+    {
+      "start": 238,
+      "end": 246,
+      "text": "Property"
+    },
+    {
+      "start": 278,
+      "end": 286,
+      "text": "Property"
+    },
+    {
+      "start": 307,
+      "end": 307,
+      "text": "\n\nBool _applyingAppearance = false\n\nInt Function RAS_MCMQuestFormID()\n\tReturn 0x000805\nEndFunction\n\nFunction ApplyAppearanceSlot(Int aiSlot)\n\tIf _applyingAppearance\n\t\tReturn\n\tEndIf\n\n\t_applyingAppearance = true\n\tQuest rasQuest = Game.GetFormFromFile(RAS_MCMQuestFormID(), \"RMAppSlots.esp\") as Quest\n\tras_AppearanceSlotsMCM rasQuestScript = rasQuest as ras_AppearanceSlotsMCM\n\n\tIf rasQuestScript\n\t\trasQuestScript.ApplySlot(aiSlot)\n\tEndIf\n\tUtility.Wait(1.0)\n\t_applyingAppearance = false\nEndFunction"
+    },
+    {
+      "start": 342,
+      "end": 366,
+      "text": "_applyingAppearance"
+    },
+    {
+      "start": 369,
+      "end": 369,
+      "text": "Return\n\tEndIf\n\n\t"
+    },
+    {
+      "start": 372,
+      "end": 373,
+      "text": ""
+    },
+    {
+      "start": 420,
+      "end": 425,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 439,
+      "end": 439,
+      "text": ".0"
+    },
+    {
+      "start": 440,
+      "end": 444,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 471,
+      "end": 471,
+      "text": "\n\t\tIf ArmorCheck.GetValue() == 1"
+    },
+    {
+      "start": 502,
+      "end": 508,
+      "text": "EndIf\n\t\tUtility.Wait(0.25)\n\t\tApplyAppearanceSlot(2)\n\tElseIf"
+    },
+    {
+      "start": 509,
+      "end": 510,
+      "text": ""
+    },
+    {
+      "start": 553,
+      "end": 554,
+      "text": ""
+    },
+    {
+      "start": 558,
+      "end": 559,
+      "text": ""
+    },
+    {
+      "start": 606,
+      "end": 607,
+      "text": ""
+    },
+    {
+      "start": 611,
+      "end": 612,
+      "text": ""
+    },
+    {
+      "start": 656,
+      "end": 656,
+      "text": "\n\t\tIf ArmorCheck.GetValue("
+    },
+    {
+      "start": 657,
+      "end": 657,
+      "text": " == 1"
+    },
+    {
+      "start": 689,
+      "end": 695,
+      "text": "EndIf\n\t\tUtility.Wait(0.25)\n\t\tApplyAppearanceSlot(1)\n\tElseIf"
+    },
+    {
+      "start": 731,
+      "end": 732,
+      "text": ""
+    },
+    {
+      "start": 779,
+      "end": 780,
+      "text": ""
+    },
+    {
+      "start": 784,
+      "end": 785,
+      "text": ""
+    },
+    {
+      "start": 829,
+      "end": 829,
+      "text": "\n\t\tIf ArmorCheck.GetValue("
+    },
+    {
+      "start": 831,
+      "end": 835,
+      "text": "=="
+    },
+    {
+      "start": 836,
+      "end": 882,
+      "text": "1"
+    },
+    {
+      "start": 911,
+      "end": 915,
+      "text": "\n\t\tEndIf\n\t\t"
+    },
+    {
+      "start": 945,
+      "end": 950,
+      "text": "Utility.Wait(0.25)\n\t\tApplyAppearanceSlot(1)"
+    },
+    {
+      "start": 952,
+      "end": 957,
+      "text": "EndIf"
+    }
+  ]
+}

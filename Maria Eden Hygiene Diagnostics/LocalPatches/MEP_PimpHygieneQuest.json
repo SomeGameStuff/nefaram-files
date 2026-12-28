@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEP_PimpHygieneQuest.psc",
+  "target": "Maria Eden Hygiene Diagnostics/Source/Scripts/MEP_PimpHygieneQuest.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "8c1478c6fac2f04a793bc0a79e852212609ec4d642bc58bd096e1e77d6682cdb",
+  "result_sha256": "945fb4fc3b3ea517bb36c32afa75321c87ec5336fc1a453d34ea85bd048276e0",
+  "edits": [
+    {
+      "start": 3009,
+      "end": 3009,
+      "text": "\n    ShowNailDiagnostic()"
+    },
+    {
+      "start": 4841,
+      "end": 4844,
+      "text": "\n"
+    },
+    {
+      "start": 6282,
+      "end": 6296,
+      "text": "\n\n    "
+    },
+    {
+      "start": 6455,
+      "end": 6469,
+      "text": "\n\n    "
+    },
+    {
+      "start": 7955,
+      "end": 7969,
+      "text": "\n\n    "
+    },
+    {
+      "start": 8140,
+      "end": 8154,
+      "text": "\n\n    "
+    },
+    {
+      "start": 13483,
+      "end": 13486,
+      "text": "\nEndFunction\n\nFunction ShowNailDiagnostic()\n    if MESKSEUtils.WornHasKeyword(PlayerRef, MariaClothingNails)\n        Debug.Notification(\"Maria nail check: PASS - recognized equipable nails.\")\n        Debug.Trace(\"@@ HYGIENE NAIL DIAG : PASS equipable nails keyword\")\n        return\n    endif\n\n    int numOverlays = NiOverride.GetNumHandOverlays()\n    bool isFemale = (PlayerRef.GetLeveledActorBase().GetSex() == 1)\n    int j = numOverlays - 1\n    while j >= 0\n        string nodeName = \"Hands [Ovl\" + j + \"]\"\n        if NiOverride.HasNodeOverride(PlayerRef, isFemale, nodeName, 9, 0)\n            string texturePath = NiOverride.GetNodeOverrideString(PlayerRef, isFemale, nodeName, 9, 0)\n            if StringUtil.Find(texturePath, \"Nail\") >= 0 || StringUtil.Find(texturePath, \"nail\") >= 0\n                int rawColor = NiOverride.GetNodeOverrideInt(PlayerRef, isFemale, nodeName, 7, -1)\n                float overlayAlpha = NiOverride.GetNodeOverrideFloat(PlayerRef, isFemale, nodeName, 8, -1)\n                int red = Math.LogicalAnd(Math.RightShift(rawColor, 16), 0xFF)\n                int green = Math.LogicalAnd(Math.RightShift(rawColor, 8), 0xFF)\n                int blue = Math.LogicalAnd(rawColor, 0xFF)\n                int brightness = ((red + green + blue) / 3.0) as int\n                int alphaPercent = (overlayAlpha * 100.0) as int\n\n                Debug.Trace(\"@@ HYGIENE NAIL DIAG : node=\" + nodeName + \", texture=\" + texturePath + \", raw=\" + rawColor + \", rgb=\" + red + \",\" + green + \",\" + blue + \", alpha=\" + alphaPercent + \", brightness=\" + brightness)\n                Debug.Notification(\"Maria nail match: \" + nodeName + \", RGB \" + red + \"/\" + green + \"/\" + blue + \", alpha \" + alphaPercent + \"%.\")\n                if overlayAlpha <= 0.01\n                    Debug.Notification(\"Maria nail check: FAIL - matching overlay is transparent.\")\n                elseif rawColor < 0\n                    Debug.Notification(\"Maria nail check: FAIL - color value \" + rawColor + \" is treated as missing.\")\n                elseif brightness < 30\n                    Debug.Notification(\"Maria nail check: PASS - brightness \" + brightness + \" is below 30.\")\n                else\n                    Debug.Notification(\"Maria nail check: FAIL - brightness \" + brightness + \" must be below 30.\")\n                endif\n                return\n            endif\n        endif\n        j -= 1\n    endwhile\n\n    Debug.Trace(\"@@ HYGIENE NAIL DIAG : FAIL no visible Hand Paint texture containing Nail; slots=\" + numOverlays)\n    Debug.Notification(\"Maria nail check: FAIL - no Hand Paint texture containing 'Nail' was detected.\")\n"
+    }
+  ]
+}

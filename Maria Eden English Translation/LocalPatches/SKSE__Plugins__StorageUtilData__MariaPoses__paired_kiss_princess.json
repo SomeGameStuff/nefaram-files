@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/paired_kiss_princess.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "c8b9d5b8bf4351b57bbdf356819d8aa90acb7ecd8d0cfb075064b3ee3669af4a",
+  "result_sha256": "ac71fe2a0220b37fb8183277ac4cf44ad63a6bd58f7e714c4783d93717f4a23c",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Paired"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Kiss, carried"
+    }
+  ]
+}

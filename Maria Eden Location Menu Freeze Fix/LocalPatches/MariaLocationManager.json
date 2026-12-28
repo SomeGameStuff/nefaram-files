@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MariaLocationManager.psc",
+  "target": "Maria Eden Location Menu Freeze Fix/Source/Scripts/MariaLocationManager.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "547574acc893e1f07fa1ffcd4d87cde407b7e82fe98126fe2299a95bbe50009e",
+  "result_sha256": "2f7ed37992a34f2458580a77e72cff577ab996d6ef50f5c32b6b80d1e4eca7a6",
+  "edits": [
+    {
+      "start": 45,
+      "end": 49,
+      "text": "\n\n"
+    },
+    {
+      "start": 334,
+      "end": 337,
+      "text": "\n"
+    },
+    {
+      "start": 377,
+      "end": 380,
+      "text": "\n"
+    },
+    {
+      "start": 423,
+      "end": 426,
+      "text": "\n"
+    },
+    {
+      "start": 468,
+      "end": 471,
+      "text": "\n"
+    },
+    {
+      "start": 598,
+      "end": 602,
+      "text": "\n\n"
+    },
+    {
+      "start": 906,
+      "end": 909,
+      "text": "\n"
+    },
+    {
+      "start": 950,
+      "end": 954,
+      "text": "\n\n"
+    },
+    {
+      "start": 1332,
+      "end": 1336,
+      "text": "\n\n"
+    },
+    {
+      "start": 5768,
+      "end": 5772,
+      "text": ";"
+    },
+    {
+      "start": 5773,
+      "end": 5784,
+      "text": "NEFARAM: Do not synchronously call GetKeywords() on every registered\n\t; location before opening the UI. On the large NEFARAM registry that native\n\t; pre-scan can hang the game before the first menu is displayed. The shipped\n\t; location plugins are deterministic, so use their presence to expose the\n\t; matching categories. Category selection still filters the registered\n\t; markers with GetLocations(), preserving the original destinations."
+    },
+    {
+      "start": 5802,
+      "end": 5802,
+      "text": " = Game.GetModByName(\"MariaWhoreLocations.esp\") != 255\n\tbool hasSlaveLocations = Game.GetModByName(\"MariaSlaveLocations.esp\") != 255\n\tbool hasAuctions = hasSlaveLocations"
+    },
+    {
+      "start": 5821,
+      "end": 5821,
+      "text": " = hasSlaveLocations"
+    },
+    {
+      "start": 5838,
+      "end": 5838,
+      "text": " = hasSlaveLocations"
+    },
+    {
+      "start": 5855,
+      "end": 5875,
+      "text": ""
+    },
+    {
+      "start": 5878,
+      "end": 5878,
+      "text": "hasSlaveLocations\n\tTrace(\"SelectJumpLocation safe menu; registered markers=\" + "
+    },
+    {
+      "start": 5899,
+      "end": 5906,
+      "text": "GetSize"
+    },
+    {
+      "start": 5908,
+      "end": 6072,
+      "text": ""
+    },
+    {
+      "start": 6073,
+      "end": 6586,
+      "text": ""
+    },
+    {
+      "start": 6759,
+      "end": 6765,
+      "text": "\n\n\t\t"
+    },
+    {
+      "start": 8802,
+      "end": 8808,
+      "text": "\n\n\t\t"
+    },
+    {
+      "start": 18929,
+      "end": 18934,
+      "text": "\n\t\t\t"
+    },
+    {
+      "start": 18956,
+      "end": 18960,
+      "text": "\n\t\t"
+    }
+  ]
+}

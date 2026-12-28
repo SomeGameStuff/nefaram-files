@@ -1,0 +1,437 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Sex Grants Experience 1.8.0",
+  "upstream_data_path": "Source/Scripts/OStimExperience.psc",
+  "target": "feral-sex-grants-experience-integration/Source/Scripts/OStimExperience.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "c4c992f74a29d8b46ba9dc47c5878d7ca2a133e732a1a49665817a459483c5f8",
+  "result_sha256": "626a7ff4318ba51f74f1b2ece06aad6091bc7659aaf0af7e9c8f80fbbac7d737",
+  "edits": [
+    {
+      "start": 49,
+      "end": 129,
+      "text": ""
+    },
+    {
+      "start": 159,
+      "end": 165,
+      "text": "String"
+    },
+    {
+      "start": 168,
+      "end": 171,
+      "text": "values"
+    },
+    {
+      "start": 172,
+      "end": 201,
+      "text": "\n\tString"
+    },
+    {
+      "start": 215,
+      "end": 215,
+      "text": "Int i = 0\n\t"
+    },
+    {
+      "start": 221,
+      "end": 227,
+      "text": "i"
+    },
+    {
+      "start": 230,
+      "end": 233,
+      "text": "values"
+    },
+    {
+      "start": 240,
+      "end": 252,
+      "text": "\n\t\tIf"
+    },
+    {
+      "start": 253,
+      "end": 258,
+      "text": "i"
+    },
+    {
+      "start": 259,
+      "end": 261,
+      "text": ">"
+    },
+    {
+      "start": 263,
+      "end": 322,
+      "text": "\n\t\t\t"
+    },
+    {
+      "start": 335,
+      "end": 335,
+      "text": "\n\t\tEndIf\n\t\tresult"
+    },
+    {
+      "start": 337,
+      "end": 337,
+      "text": "="
+    },
+    {
+      "start": 338,
+      "end": 341,
+      "text": "values"
+    },
+    {
+      "start": 342,
+      "end": 347,
+      "text": "i"
+    },
+    {
+      "start": 348,
+      "end": 376,
+      "text": "\n\t\ti"
+    },
+    {
+      "start": 381,
+      "end": 405,
+      "text": "\n\tEndWhile\n\tReturn"
+    },
+    {
+      "start": 432,
+      "end": 438,
+      "text": "OnInit"
+    },
+    {
+      "start": 440,
+      "end": 451,
+      "text": "\n\tParent"
+    },
+    {
+      "start": 452,
+      "end": 458,
+      "text": "OnInit"
+    },
+    {
+      "start": 460,
+      "end": 465,
+      "text": "\n\t"
+    },
+    {
+      "start": 489,
+      "end": 836,
+      "text": "\n\t"
+    },
+    {
+      "start": 923,
+      "end": 975,
+      "text": "\n\t"
+    },
+    {
+      "start": 1011,
+      "end": 1016,
+      "text": "\n\t"
+    },
+    {
+      "start": 1059,
+      "end": 1064,
+      "text": "\n\t"
+    },
+    {
+      "start": 1098,
+      "end": 1103,
+      "text": "\n\t"
+    },
+    {
+      "start": 1140,
+      "end": 1147,
+      "text": "\n\tIf"
+    },
+    {
+      "start": 1169,
+      "end": 1237,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 1286,
+      "end": 1295,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 1358,
+      "end": 1367,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 1412,
+      "end": 1421,
+      "text": "\n\t\t"
+    },
+    {
+      "start": 1472,
+      "end": 1534,
+      "text": "\n\tEndIf"
+    },
+    {
+      "start": 1568,
+      "end": 1574,
+      "text": "String"
+    },
+    {
+      "start": 1586,
+      "end": 1592,
+      "text": "String"
+    },
+    {
+      "start": 1601,
+      "end": 1606,
+      "text": "Float"
+    },
+    {
+      "start": 1627,
+      "end": 1681,
+      "text": "\n\t"
+    },
+    {
+      "start": 1709,
+      "end": 1714,
+      "text": "\n\t"
+    },
+    {
+      "start": 1732,
+      "end": 1776,
+      "text": "Self\n\t"
+    },
+    {
+      "start": 1786,
+      "end": 1786,
+      "text": "\nEndEvent"
+    },
+    {
+      "start": 1788,
+      "end": 1796,
+      "text": "cfl_FeralMCM Function GetFeral()\n\tReturn (Game.GetFormFromFile(0x000950, \"Feral.esp\") as Quest) as cfl_FeralMCM\nEndFunction\n\nInt Function GetFeralMasteryReward()\n\tInt reward = JsonUtil.GetIntValue(\"../Feral/SexIntegration\", \"MasteryPerMatchingScene\", 12)\n\tIf reward < 1\n\t\tReturn 12\n\tEndIf\n\tReturn reward\nEndFunction"
+    },
+    {
+      "start": 1816,
+      "end": 1822,
+      "text": "String"
+    },
+    {
+      "start": 1834,
+      "end": 1840,
+      "text": "String"
+    },
+    {
+      "start": 1849,
+      "end": 1854,
+      "text": "Float"
+    },
+    {
+      "start": 1875,
+      "end": 1944,
+      "text": "\n\t"
+    },
+    {
+      "start": 1981,
+      "end": 2014,
+      "text": "\n\tStorageUtil"
+    },
+    {
+      "start": 2015,
+      "end": 2051,
+      "text": ""
+    },
+    {
+      "start": 2067,
+      "end": 2071,
+      "text": "Self"
+    },
+    {
+      "start": 2083,
+      "end": 2088,
+      "text": "\n\tStorageUtil."
+    },
+    {
+      "start": 2100,
+      "end": 2104,
+      "text": "Self"
+    },
+    {
+      "start": 2134,
+      "end": 2139,
+      "text": "\n\tStorageUtil.SetIntValue(Self, \"Feral.Qualified\", 0)\n\tStorageUtil.SetIntValue(Self, \"Feral.MatchingFamily\", 0)\n\t"
+    },
+    {
+      "start": 2153,
+      "end": 2155,
+      "text": "\n\tIf actors.Find(Game.GetPlayer()) < 0\n\t\tReturn\n\tEndIf\n\tcfl_FeralMCM feral = GetFeral()\n\tIf !feral\n\t\tReturn\n\tEndIf\n\tInt family = feral.GetActiveFamily()\n\tIf family < 1\n\t\tReturn\n\tEndIf\n\tStorageUtil.SetIntValue(Self, \"Feral.Qualified\", family)\n\tInt i = 0\n\tWhile i < actors.Length\n\t\tIf actors[i] && actors[i] != Game.GetPlayer() && feral.GetFamily(actors[i]) == family\n\t\t\tStorageUtil.SetIntValue(Self, \"Feral.MatchingFamily\", family)\n\t\t\tReturn\n\t\tEndIf\n\t\ti += 1\n\tEndWhile\n"
+    },
+    {
+      "start": 2190,
+      "end": 2196,
+      "text": "String"
+    },
+    {
+      "start": 2208,
+      "end": 2214,
+      "text": "String"
+    },
+    {
+      "start": 2223,
+      "end": 2228,
+      "text": "Float"
+    },
+    {
+      "start": 2249,
+      "end": 2341,
+      "text": "\n\tString"
+    },
+    {
+      "start": 2386,
+      "end": 2397,
+      "text": "\n\tInt"
+    },
+    {
+      "start": 2398,
+      "end": 2570,
+      "text": "i"
+    },
+    {
+      "start": 2574,
+      "end": 2579,
+      "text": "\n\t"
+    },
+    {
+      "start": 2585,
+      "end": 2591,
+      "text": "i"
+    },
+    {
+      "start": 2608,
+      "end": 2655,
+      "text": "\n\t\tStorageUtil."
+    },
+    {
+      "start": 2669,
+      "end": 2673,
+      "text": "Self"
+    },
+    {
+      "start": 2686,
+      "end": 2690,
+      "text": "actions[i]"
+    },
+    {
+      "start": 2691,
+      "end": 2705,
+      "text": "\n\t\ti"
+    },
+    {
+      "start": 2710,
+      "end": 2715,
+      "text": "\n\t"
+    },
+    {
+      "start": 2723,
+      "end": 2726,
+      "text": "\n"
+    },
+    {
+      "start": 2755,
+      "end": 2761,
+      "text": "String"
+    },
+    {
+      "start": 2773,
+      "end": 2779,
+      "text": "String"
+    },
+    {
+      "start": 2788,
+      "end": 2793,
+      "text": "Float"
+    },
+    {
+      "start": 2814,
+      "end": 2881,
+      "text": "\n\t"
+    },
+    {
+      "start": 2921,
+      "end": 2927,
+      "text": "String"
+    },
+    {
+      "start": 2939,
+      "end": 2945,
+      "text": "String"
+    },
+    {
+      "start": 2954,
+      "end": 2959,
+      "text": "Float"
+    },
+    {
+      "start": 2980,
+      "end": 3053,
+      "text": "\n\tString"
+    },
+    {
+      "start": 3066,
+      "end": 3066,
+      "text": "StorageUtil."
+    },
+    {
+      "start": 3084,
+      "end": 3088,
+      "text": "Self"
+    },
+    {
+      "start": 3100,
+      "end": 3105,
+      "text": "\n\tStorageUtil."
+    },
+    {
+      "start": 3121,
+      "end": 3125,
+      "text": "Self"
+    },
+    {
+      "start": 3137,
+      "end": 3145,
+      "text": "\n\tInt"
+    },
+    {
+      "start": 3146,
+      "end": 3147,
+      "text": "family"
+    },
+    {
+      "start": 3150,
+      "end": 3150,
+      "text": "StorageUtil.GetIntValue(Self, \"Feral.Qualified\")\n\tInt matchingFamily = StorageUtil.GetIntValue(Self, \"Feral.MatchingFamily\")\n\tStorageUtil.SetIntValue(Self, \"Feral.Qualified\", 0)\n\tStorageUtil.SetIntValue(Self, \"Feral.MatchingFamily\", 0)\n\tIf family < 1\n\t\tDebugMessage(\"No EXP granted because no Feral shape was active when the scene began\")\n\t\tReturn\n\tEndIf\n\tGrantExp("
+    },
+    {
+      "start": 3167,
+      "end": 3182,
+      "text": ""
+    },
+    {
+      "start": 3184,
+      "end": 3184,
+      "text": "StorageUtil."
+    },
+    {
+      "start": 3196,
+      "end": 3200,
+      "text": "Self"
+    },
+    {
+      "start": 3267,
+      "end": 3267,
+      "text": "\n\tIf matchingFamily == family\n\t\tcfl_FeralMCM feral = GetFeral()\n\t\tIf feral\n\t\t\tferal.AddActivityMastery(family, GetFeralMasteryReward(), \"matching creature scene\")\n\t\tEndIf\n\tEndIf"
+    },
+    {
+      "start": 3276,
+      "end": 3276,
+      "text": "\n"
+    }
+  ]
+}

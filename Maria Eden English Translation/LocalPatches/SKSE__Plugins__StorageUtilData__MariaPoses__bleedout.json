@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json",
+  "target": "Maria Eden English Translation/Data/SKSE/Plugins/StorageUtilData/MariaPoses/bleedout.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "f46295a8c661a9d1c19f2dd4ac5965807b278690376006330fce0c5b49ad9a30",
+  "result_sha256": "0947647482d8add3d06c0d0490d6299a03f0ed05e0dac2101c3a34af88afb360",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Miscellaneous"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "Wounded"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MariasUtils.psc",
+  "target": "Maria Eden English Translation/Source/Scripts/MariasUtils.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "28d829eef52175bff3b51e63dba7ca4cd2f79aeebeeaaf603311535bb7ec7971",
+  "result_sha256": "e7d2b24b7a0426a4bbd45d238555e3bf334069aab9704daedf5b5c9279a83cd1",
+  "edits": [
+    {
+      "start": 394,
+      "end": 400,
+      "text": "\n    "
+    },
+    {
+      "start": 4575,
+      "end": 4577,
+      "text": "\n"
+    },
+    {
+      "start": 5731,
+      "end": 5734,
+      "text": "\n\t"
+    },
+    {
+      "start": 6129,
+      "end": 6132,
+      "text": "\n\t"
+    },
+    {
+      "start": 6636,
+      "end": 6639,
+      "text": "\n\t"
+    },
+    {
+      "start": 8641,
+      "end": 8644,
+      "text": "\n\t"
+    },
+    {
+      "start": 8853,
+      "end": 8856,
+      "text": "\n\t"
+    },
+    {
+      "start": 10650,
+      "end": 10654,
+      "text": "\n\n\t"
+    },
+    {
+      "start": 18021,
+      "end": 18034,
+      "text": ""
+    },
+    {
+      "start": 18044,
+      "end": 18052,
+      "text": "liked that"
+    },
+    {
+      "start": 18766,
+      "end": 18779,
+      "text": ""
+    },
+    {
+      "start": 18789,
+      "end": 18794,
+      "text": "did"
+    },
+    {
+      "start": 18795,
+      "end": 18803,
+      "text": "not like that"
+    },
+    {
+      "start": 19638,
+      "end": 19641,
+      "text": "is"
+    },
+    {
+      "start": 19642,
+      "end": 19647,
+      "text": "angry"
+    },
+    {
+      "start": 19741,
+      "end": 19744,
+      "text": "\n\n"
+    },
+    {
+      "start": 30971,
+      "end": 30975,
+      "text": "\n\n"
+    },
+    {
+      "start": 31229,
+      "end": 31233,
+      "text": "\n\n\t"
+    },
+    {
+      "start": 38371,
+      "end": 38376,
+      "text": "\n\t\t\t"
+    },
+    {
+      "start": 42831,
+      "end": 42841,
+      "text": "\n\n    "
+    },
+    {
+      "start": 43010,
+      "end": 43020,
+      "text": "\n\n    "
+    },
+    {
+      "start": 44426,
+      "end": 44436,
+      "text": "\n\n    "
+    },
+    {
+      "start": 44767,
+      "end": 44772,
+      "text": "\n\t"
+    }
+  ]
+}

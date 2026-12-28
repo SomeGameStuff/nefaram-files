@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEP_DumbEffect.psc",
+  "target": "Maria Eden English Translation/Source/Scripts/MEP_DumbEffect.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "7d07b2c8a3fd47b1f17990bb68481872f48d022ae0769858ef58812ac8fa5520",
+  "result_sha256": "503541a9053009ebaa89075cca6883b0e2cd46da476559a04b7ef4591f70d596",
+  "edits": [
+    {
+      "start": 51,
+      "end": 57,
+      "text": "\n\n\n"
+    },
+    {
+      "start": 243,
+      "end": 248,
+      "text": "You"
+    },
+    {
+      "start": 249,
+      "end": 253,
+      "text": "are"
+    },
+    {
+      "start": 254,
+      "end": 256,
+      "text": "stupid"
+    },
+    {
+      "start": 257,
+      "end": 261,
+      "text": "now"
+    },
+    {
+      "start": 410,
+      "end": 420,
+      "text": "\n\n    "
+    },
+    {
+      "start": 1445,
+      "end": 1455,
+      "text": "\n\n    "
+    },
+    {
+      "start": 1663,
+      "end": 1671,
+      "text": "Lost"
+    }
+  ]
+}

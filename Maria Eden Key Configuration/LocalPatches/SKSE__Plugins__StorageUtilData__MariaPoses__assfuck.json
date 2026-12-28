@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "kind": "json-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json",
+  "target": "Maria Eden Key Configuration/SKSE/Plugins/StorageUtilData/MariaPoses/assfuck.json",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "e3a624dbd7c23dd9bfc2746fc22b8e86972dc43edf0ac174e3c9affd1c9d92ea",
+  "result_sha256": "8ea1907ca192a899cad131d319675e431f0dbaa39fa8a4579729c9f3c5eb9303",
+  "edits": [
+    {
+      "op": "set",
+      "path": [
+        "int",
+        "hotkey"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "group"
+      ],
+      "value": "Slave Poses"
+    },
+    {
+      "op": "set",
+      "path": [
+        "string",
+        "name"
+      ],
+      "value": "All fours, spread"
+    }
+  ]
+}

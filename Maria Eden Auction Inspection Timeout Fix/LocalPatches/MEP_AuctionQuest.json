@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "kind": "text-edits",
+  "dependency": "Maria Eden 2026-08 build",
+  "upstream_data_path": "source/scripts/MEP_AuctionQuest.psc",
+  "target": "Maria Eden Auction Inspection Timeout Fix/Source/Scripts/MEP_AuctionQuest.psc",
+  "base_encoding": "utf-8-sig",
+  "base_sha256": "2368bf07e9133ce153e5eebd7f65b489514e84b2d04d09da7ae149b4e4c87316",
+  "result_sha256": "2e4fa4341f112d81b1c284667835dc0bfbc14b5a32f9e0dd63bce0e57548b8fd",
+  "edits": [
+    {
+      "start": 10469,
+      "end": 10469,
+      "text": "inspectionWatchdogArmed = false\n\tUnregisterForUpdate()\n\t"
+    },
+    {
+      "start": 16791,
+      "end": 16791,
+      "text": "if inspectionWatchdogArmed\n\t\tinspectionWatchdogArmed = false\n\t\tif GetStage() == 73\n\t\t\tTrace(\"inspection timed out; forcing normal inspection cleanup\")\n\t\t\tif MEPAuctionCustomerInspection.IsPlaying()\n\t\t\t\tMEPAuctionCustomerInspection.Stop()\n\t\t\t\tUtility.Wait(1.0)\n\t\t\tendif\n\t\t\tif GetStage() == 73\n\t\t\t\tSetStage(74)\n\t\t\tendif\n\t\tendif\n\t\treturn\n\tendif\n\n\t"
+    },
+    {
+      "start": 19031,
+      "end": 19031,
+      "text": "\nbool inspectionWatchdogArmed\nfloat Property InspectionTimeoutSeconds = 90.0 AutoReadOnly"
+    },
+    {
+      "start": 19132,
+      "end": 19132,
+      "text": ")\n\t\tinspectionWatchdogArmed = false\n\t\tUnregisterForUpdate("
+    },
+    {
+      "start": 20055,
+      "end": 20055,
+      "text": "inspectionWatchdogArmed = true\n\tRegisterForSingleUpdate(InspectionTimeoutSeconds)\n\t"
+    },
+    {
+      "start": 20146,
+      "end": 20146,
+      "text": "\n\tinspectionWatchdogArmed = false\n\tUnregisterForUpdate()"
+    }
+  ]
+}
