@@ -1,16 +1,46 @@
 # Ownership, dependencies, and local builds
 
-Only our authored files belong in this repository and its releases. Do not bundle
-another author's files, including modified, renamed, converted, translated, or
-compiled copies. Attribution or a permissive license alone does not override this
-repository's stricter distribution choice. Keep credits and required notices, but
-require original mods as dependencies. Never describe all repository contents as
-our original work under a blanket license.
+Publish our authored add-ons by default. Third-party files, including modified
+or compiled copies, may be included only after an exact-file permission review
+covering the intended distribution and workflow. Record all authors and upstream
+dependencies, official permission URLs, review dates, evidence, required credit
+and conditions. Keep dependencies external whenever that review is unresolved.
+Attribution alone is insufficient. Never describe permitted third-party files as
+our original work or place all repository contents under a blanket license.
 
 For a new asset, retain its original source art or a complete generation recipe,
 record how it was created, and review the result. If ownership cannot be established,
 exclude the file. A familiar filename, our filename prefix, or a missing hash match
 against installed mods is not evidence of authorship.
+
+## Documented permission exceptions
+
+The maintainer approved narrow author-permitted exceptions on 29 December 2026.
+This does not retroactively approve the old excluded assets or releases. The
+[Hard Mode review](actually-hard-mode-release-guide.md#permissions-and-local-setup) records the first review;
+no third-party runtime file was approved by it.
+
+Keep reviewed grants in `ownership-policy.json` under `permissions`, separate
+from `owned_files`. Each grant needs `author`, `mod`, `source_url` (official HTTPS
+page), `checked_on` (ISO date), `evidence`, `credit`, `conditions`, and `scopes`.
+For modified files in the current GitHub/AI-assisted workflow, scopes must include
+`modification`, `redistribution`, `off-site-upload`, and `ai-assisted-modification`.
+Retain the applicable permission statement and required notices/source. Check the
+entire upstream chain; one patch author's grant cannot clear someone else's work.
+
+Record an approved file under `permitted_files` using its exact repository path,
+`kind: permitted-third-party`, reviewed `sha256`, provenance `evidence`, and a
+`permission_ids` list naming every required grant. No entry may also be in
+`owned_files`. Renaming or changing content requires another review. Permission
+does not allow generated/local-only directory inputs, unsafe paths or embedded
+archives through the public packager. Keep public runtime inputs in a separately
+reviewed source-controlled runtime tree. The checker validates records and hashes;
+it cannot establish authorship or interpret an unseen permission grant for us.
+
+If a page requires asking first, is unreadable, forbids the intended upload, or
+leaves a contributor's scope unresolved, do not bundle that file. Give official
+dependency links and local setup/omission instructions instead. Do not contact
+authors on the maintainer's behalf without an explicit request.
 
 ## Getting the originals
 

@@ -1,7 +1,8 @@
 # NEFARAM Local Mods
 
-> **Distribution policy:** This repository ships our authored work and edit/build
-> recipes. Upstream files and locally rebuilt derivatives are external dependencies.
+> **Distribution policy:** This repository defaults to our authored work and edit/build
+> recipes. Upstream files and locally rebuilt derivatives remain external dependencies
+> unless an exact-file author-permission review clears their intended distribution.
 > Some patches previously supplied as ready-to-install overrides now require a local
 > build. Read [ownership, dependencies, and rebuild instructions](docs/asset-ownership.md)
 > before installing or publishing. File inventories below describe local build output
@@ -11,6 +12,11 @@
 **[Open the NEFARAM 18 add-on guide](https://somegamestuff.github.io/nefaram-files/)** · Browse by type, compare your MO2 profile and download installer groups. [Get the offline ZIP](https://somegamestuff.github.io/nefaram-files/NEFARAM-18-Addons-Guide.zip)
 
 Source and packaged files for local NEFARAM add-on mods.
+
+For **Actually Hard Mode**, see the [release guide](docs/actually-hard-mode-release-guide.md),
+including recommended companion mods (AYOP Companions + joining requirements,
+Burdens Of Skyrim, ISL DESTified and Unattuned), the permission review and current
+installation boundaries.
 
 Source of record: use this repository at `<repo-root>` for source edits, commits, tags, and GitHub releases. Treat `<mo2-root>` as an installed MO2 runtime/reference tree, not the release source.
 

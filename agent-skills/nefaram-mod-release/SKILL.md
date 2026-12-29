@@ -14,8 +14,8 @@ description: Package NEFARAM Skyrim MO2 mod project folders into release ZIPs an
    - Check git state before packaging. Do not include unrelated dirty changes in commits or release notes.
 
 2. Verify release readiness.
-   - Apply the repository's authored-files-only rule in `docs/asset-ownership.md`.
-   - Never include copied/modified upstream files, even when their license permits redistribution. Ship dependency instructions or our minimal local build recipes instead.
+   - Apply the authored-file and documented-permission rules in `docs/asset-ownership.md`.
+   - Default to original files and external dependencies. The maintainer permits narrowly reviewed third-party exceptions: record all upstream grants, official permission URLs/dates, scope (including off-site upload and AI-assisted work), credits/conditions and exact paths/hashes in `ownership-policy.json`. Follow `docs/asset-ownership.md`. If a required grant is restricted or unresolved, ship dependency links and local setup/omission instructions instead. Attribution alone is insufficient.
    - Run `python tools/check-owned-files.py --staged` before publishing source.
    - Review every selected package input and every final ZIP member. The bundled packager performs both checks and fails closed on unreviewed content, changed asset hashes, dependency output, and nested archives.
    - Python 3.10+ is required; set `NEFARAM_PYTHON` or pass `-Python` when Python is not on PATH.
