@@ -1,5 +1,7 @@
 {
   "format": 1,
+  "permissions": {},
+  "permitted_files": {},
   "blocked_paths": [
     "artifacts/*",
     "vcpkg/*",

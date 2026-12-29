@@ -44,19 +44,21 @@ Release artifacts go to `<repo-root>\artifacts`.
 6. Other MO2 instances exist on this machine (e.g. `<other-mo2-instance>`). Confirm you
    are in the NEFARAM instance before touching anything.
 
-7. **Publish only our own work.** Never commit, upload, or package another author's
-   textures, meshes, animations, audio, scripts, plugins, presets, interfaces, archives,
-   or downloaded tool/source trees. Renaming, recoloring, converting, editing,
-   translating, compiling, attribution, or an upstream redistribution license does
-   not make those files ours under this repository's policy. Require the original
-   mod as an external dependency and document its official source/version, or keep
-   only our minimal edit/build recipe and let users build against their own download.
-   Otherwise make an original replacement from scratch and retain its source or
-   generator plus provenance. Unknown ownership means exclude it. Keep all local
-   dependency copies and derivative build output ignored and out of releases.
-   Review the full staged tree and actual ZIP contents with `tools/check-owned-files.py`
-   before pushing or uploading; `.gitignore` alone is insufficient. Follow
-   [the ownership and dependency guide](docs/asset-ownership.md).
+7. **Publish our own work and specifically permitted third-party files only.**
+   The default is original add-ons plus external dependencies or minimal local
+   edit/build instructions. A third-party exception requires reviewed author
+   permission covering modification, redistribution, off-site GitHub upload and
+   the actual workflow, including AI-assisted modification where applicable.
+   Record every upstream contributor, official URL, review date, scope, credits,
+   conditions and retained evidence. Preserve required notices/source. Credit or
+   a public download alone is insufficient. Unknown or restricted permission means
+   exclude the file and document local setup or omission. Record exact approved
+   paths/hashes under `permitted_files` and grants under `permissions` in
+   `ownership-policy.json`; never label them our original work. Keep unapproved
+   dependency copies and derivative output ignored and out of public releases.
+   Check the full staged tree and actual ZIP contents with
+   `tools/check-owned-files.py` before pushing/uploading; `.gitignore` is insufficient.
+   Follow [the ownership and dependency guide](docs/asset-ownership.md).
 
 ## Runtime path map
 

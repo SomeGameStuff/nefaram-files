@@ -11,3 +11,5 @@ jobs:
         run: python3 tools/check-owned-files.py --staged
       - name: Test ownership checks and local recipes
         run: python3 -m unittest discover -s tools/tests -p 'test_ownership.py'
+      - name: Test exact-file permission grants
+        run: python3 -m unittest discover -s tools -p 'test_check_owned_files.py'

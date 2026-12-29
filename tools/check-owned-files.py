@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fail closed on bundled dependencies and assets without reviewed provenance."""
 import argparse
+from datetime import date
 import fnmatch
 import hashlib
 import io
@@ -12,6 +13,7 @@ import zipfile
 
 RISKY = set('.dds .nif .hkx .wav .fuz .mp3 .ogg .flac .bsa .ba2 .dll .exe .swf .pex .psc .esp .esm .esl .seq .png .jpg .jpeg .webp .gif .tga .bmp .zip .7z .rar .bak .disabled'.split())
 ARCHIVES = {'.zip', '.7z', '.rar', '.bsa', '.ba2'}
+PERMISSION_SCOPES = {'modification', 'redistribution', 'off-site-upload', 'ai-assisted-modification'}
 
 
 def digest(data):
@@ -25,6 +27,30 @@ def fingerprint(name, data):
     return digest(data)
 
 
+def permission_error(entry, policy):
+    """Validate reviewed grants; this does not infer permission from a URL."""
+    ids = entry.get('permission_ids')
+    if not isinstance(ids, list) or not ids or any(not isinstance(item, str) for item in ids):
+        return 'third-party file needs reviewed permission IDs for every upstream contributor'
+    for permission_id in ids:
+        grant = policy.get('permissions', {}).get(permission_id, {})
+        fields = ('author', 'mod', 'source_url', 'checked_on', 'evidence', 'credit', 'conditions')
+        if any(not isinstance(grant.get(field), str) or not grant[field].strip() for field in fields):
+            return f'incomplete permission evidence: {permission_id}'
+        if not grant['source_url'].startswith('https://'):
+            return f'permission needs an official HTTPS source: {permission_id}'
+        try:
+            date.fromisoformat(grant['checked_on'])
+        except ValueError:
+            return f'invalid permission review date: {permission_id}'
+        scopes = grant.get('scopes')
+        if not isinstance(scopes, list) or any(not isinstance(scope, str) for scope in scopes):
+            return f'invalid permission scopes: {permission_id}'
+        if not PERMISSION_SCOPES.issubset(scopes):
+            return f'permission does not cover this modified GitHub distribution: {permission_id}'
+    return None
+
+
 def check_file(name, data, policy):
     name = name.replace('\\', '/')
     path = PurePosixPath(name)
@@ -33,12 +59,26 @@ def check_file(name, data, policy):
     lower = name.lower()
     if any(fnmatch.fnmatchcase(lower, pat.lower()) for pat in policy['blocked_paths']):
         return 'dependency, generated derivative, or local-only directory'
-    entry = policy['owned_files'].get(name, {})
-    approved_stub = entry.get('kind') == 'compile-stub' and entry.get('sha256') == fingerprint(name, data)
-    if path.name.lower() in {n.lower() for n in policy['blocked_basenames']} and not approved_stub:
-        return 'upstream script override; distribute its local build recipe instead'
+    owned = policy['owned_files'].get(name, {})
+    permitted = policy.get('permitted_files', {}).get(name, {})
+    if owned and permitted:
+        return 'file cannot be both our own work and permitted third-party work'
+    entry = owned or permitted
     sha = fingerprint(name, data)
-    if sha in policy['blocked_hashes']:
+    approved_permission = False
+    if permitted:
+        if permitted.get('kind') != 'permitted-third-party':
+            return 'third-party entry must identify its permitted-third-party kind'
+        reason = permission_error(permitted, policy)
+        if reason:
+            return reason
+        if not permitted.get('evidence') or permitted.get('sha256') != sha:
+            return 'third-party content changed since permission review'
+        approved_permission = True
+    approved_stub = entry.get('kind') == 'compile-stub' and entry.get('sha256') == fingerprint(name, data)
+    if path.name.lower() in {n.lower() for n in policy['blocked_basenames']} and not (approved_stub or approved_permission):
+        return 'upstream script override; distribute its local build recipe instead'
+    if sha in policy['blocked_hashes'] and not approved_permission:
         return 'known excluded content (renaming does not establish ownership)'
     ext = path.suffix.lower()
     archive_magic = data.startswith((b'PK\x03\x04', b'7z\xbc\xaf\x27\x1c', b'Rar!', b'BSA\x00', b'BTDX'))
