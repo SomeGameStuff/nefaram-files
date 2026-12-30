@@ -1,0 +1,1 @@
+Scriptname _SHFatigueSystem extends Quest

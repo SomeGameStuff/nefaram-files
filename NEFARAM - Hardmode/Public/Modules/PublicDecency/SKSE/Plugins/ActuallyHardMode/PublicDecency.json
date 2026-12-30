@@ -1,0 +1,11 @@
+{
+  "int": {
+    "enabled": 1,
+    "fine": 100
+  },
+  "float": {
+    "graceseconds": 15.0,
+    "radius": 650.0,
+    "cooldownhours": 6.0
+  }
+}

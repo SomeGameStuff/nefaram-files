@@ -390,3 +390,13 @@ __pycache__/
 /SkyrimNet-Asha-*/*
 /Sleepo-Outfit-*-Asset-Fixes/runtime/*
 /Ordinator Setup */Guide/*
+
+# Hard Mode local builds, dependency copies and experiments
+/NEFARAM - Hardmode/unsafe-rest/BuildOutput/
+/NEFARAM - Hardmode/rest-prototype/BuildOutput/
+/NEFARAM - Hardmode/Dragonsreach/
+/NEFARAM - Hardmode/progression/local-source/
+/NEFARAM - Hardmode/**/bin/
+/NEFARAM - Hardmode/**/obj/
+/NEFARAM - Hardmode/backups/
+/NEFARAM - Hardmode/**/__pycache__/

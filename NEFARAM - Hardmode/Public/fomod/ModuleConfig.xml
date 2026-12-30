@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Actually Hard Mode 0.2.0</moduleName>
+  <requiredInstallFiles>
+    <file source="README-INSTALL.txt" destination="README-INSTALL.txt" />
+    <file source="Configure Actually Hard Mode.cmd" destination="Configure Actually Hard Mode.cmd" />
+    <folder source="AHM-Setup" destination="AHM-Setup" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="Choose Hard Mode modules">
+      <optionalFileGroups order="Explicit">
+        <group name="Install matching dependencies first; run the included setup command after installation." type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Unsafe rest">
+              <description>Warnings and nearby encounters during unsafe sleep/wait, paid follower watch and recoverable purse theft. Needs Audio Overhaul Skyrim, Acheron, Campfire and Devious Followers. No complete captivity/injury system.</description>
+              <files>
+                <folder source="Modules\UnsafeRest" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="Audio Overhaul Skyrim.esp" state="Active" />
+                        <fileDependency file="DeviousFollowers.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Follower prices">
+              <description>DF extra follower rate 150% and discount cap 50%. Run the included setup command to preserve and update your DF config. Universal wage contracts remain planned.</description>
+              <files>
+                <folder source="Modules\Followers" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="DeviousFollowers.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Display and weapon support">
+              <description>Separate MCM switches for bars, status and widgets; character-sheet injection suppression; torso/approved-belt weapon sheathing. Requires TrueHUD, SkyUI, MCM Helper, SkyHUD, Needs Widget AIO, STB and Character Sheet. Run setup for HUD defaults. Third-party Active Effects/menu-clock edits are not included.</description>
+              <files>
+                <folder source="Modules\Interface" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="TrueHUD.esl" state="Active" />
+                        <fileDependency file="SkyUI_SE.esp" state="Active" />
+                        <fileDependency file="MCMHelper.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Condition cues">
+              <description>Original hunger/thirst/withdrawal and harmful-effect cue integration. Requires SunHelm, SexLab Survival and Notification Filter. Run setup to add passive-needs filters. SL Survival withdrawal-script text needs a separate local patch.</description>
+              <files>
+                <folder source="Modules\ConditionCues" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="SunHelmSurvival.esp" state="Active" />
+                        <fileDependency file="SL Survival.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Guard warnings and fines">
+              <description>A detected guard on settlement streets warns you to cover up, waits 15 seconds, then announces a 100-gold bounty. Requires AND, Devious Curses NG and Fuz Ro D-oh. Configurable cooldown/radius. New dialogue behavior needs further gameplay testing.</description>
+              <files>
+                <folder source="Modules\PublicDecency" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="Devious Curses.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Adventuring XP settings">
+              <description>Run setup: zero discovery/objective/ordinary reading XP; kill XP 0.5, contribution threshold 0.25. Preserves quest/clear settings. Requires Experience. Does not block direct scripted XP awards or convert ORD practice.</description>
+              <files>
+                <folder source="Modules\Experience" destination="" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Combat armor stripping settings">
+              <description>Run setup: Acheron 3% unblocked-hit armor stripping, unequip only, no item destruction or dropping. Preserves other settings. Requires Acheron.</description>
+              <files>
+                <folder source="Modules\CombatGear" destination="" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Stronger and faster wolves (optional)">
+              <description>WolfRace health 50, bite 12 and NPC speed multiplier 135. Requires SkyPatcher. Optional balance experiment; not assumed gameplay-tested.</description>
+              <files>
+                <folder source="Modules\Wolves" destination="" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

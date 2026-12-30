@@ -1,0 +1,11 @@
+name: Hard Mode installer
+on:
+  push:
+  pull_request:
+jobs:
+  synthetic-install:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check FOMOD selections and local setup
+        run: python "NEFARAM - Hardmode/release/test_public_installer.py" -v

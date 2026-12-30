@@ -1925,6 +1925,256 @@
       "kind": "compile-stub",
       "sha256": "e294ece1c5fd2441b6db106bac1b0af14f795eccd2fafb8437ebc999869c3dd4",
       "evidence": "Locally authored API declarations/no-op compile stubs; never ship at runtime."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/build-stubs/CampCampfire.psc": {
+      "kind": "compile-stub",
+      "sha256": "52a0f0b61491855857f0ad341dd9b9ba8f30b56b3bf3d40f6ed084ccb2cdc723",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/build-stubs/CampfireAPI.psc": {
+      "kind": "compile-stub",
+      "sha256": "18c9e45d10e781b091b1c1c16146fdb049e2818326af29c0b4003e93d50c5f95",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/build-stubs/RentRoomScript.psc": {
+      "kind": "compile-stub",
+      "sha256": "b3a6bae576887cffbdd12a2971a6de11c469aaa554d235e84434e28da0bfafe2",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/Source/AHM_RestController.psc": {
+      "kind": "authored-source",
+      "sha256": "b8570db32afb73f5ea155f4bfa15993909a1729f41bd1021a99dbb9dd61804f2",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/Source/AHM_RestPlayer.psc": {
+      "kind": "authored-source",
+      "sha256": "2b66a80ac6b88e0391b26c823c6f131eba83141c7d93dcec9be988102d9806e5",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/Source/AHM_StolenPurse.psc": {
+      "kind": "authored-source",
+      "sha256": "629b021938bc90224941b3a5d55365b7bdd708ad14a76420d5a9d1abf5cef295",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/unsafe-rest/Source/AHM_WatchEffect.psc": {
+      "kind": "authored-source",
+      "sha256": "22b6bcc5a6526df0602738aceaca7fc1e45f8868e0fbdb59dbc2866c01815486",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/ui/build-stubs/IED.psc": {
+      "kind": "compile-stub",
+      "sha256": "1598ccb26f363324f2e51e8b58f2873ae5104d9acfa4eb0bf0db5142583b9af8",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/ui/build-stubs/MCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "0fab3517affe0e7bb1c7ca001bd6d0239f7fe9235be69825903f2c201ec2a9c1",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/ui/build-stubs/SKI_ConfigBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "dd7cc3376d13a6f9bea8c4d4237a8def0beb9d70fa9f49ae8be8ed1066b0ae51",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/ui/build-stubs/TrueHUD_MCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "30bcf6d4cf0b70002ff431b8ea3445a7982cc752e4d58874ef6e7f92596ce9bf",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/ui/Source/AHM_Interface.psc": {
+      "kind": "authored-source",
+      "sha256": "5b736bd878911a8c85ebf05a3b13be2d2d3a61a327e235a299f9c831a8b1162b",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/ui/Source/AHM_InterfacePlayer.psc": {
+      "kind": "authored-source",
+      "sha256": "2d453a4e59f8bf6cd0e58c644eacbb7ed30c70447ca4249baf2113edfb4e16c2",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/ui/Source/SkyrimCharacterSheetUI_Script.psc": {
+      "kind": "authored-compatibility-replacement",
+      "sha256": "5f1baa8b6dd3e63d997ff4c8d66b1b0a8b1406635d0ff605103808d781557032",
+      "evidence": "Reviewed 2026-12-30: independent 17-line compatibility no-op; Init unregisters two menu hooks and queued callbacks do nothing. External class/event names are API identifiers; no upstream procedural implementation is copied. See PERMISSIONS.md and public release CHANGELOG."
+    },
+    "NEFARAM - Hardmode/start/build-stubs/SkyrimUnboundMCMScript.psc": {
+      "kind": "compile-stub",
+      "sha256": "b63859d99556be16b276598a2e2c57fcae44faa0d43324d3290b9d09bc8c30a4",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/start/Source/AHM_NewGameRules.psc": {
+      "kind": "authored-source",
+      "sha256": "53ad63f52f394eb06e333719f0f6dc322555bab97f2a5b9e1519d80f463e5082",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/rest-prototype/Source/AHM_RestProbe.psc": {
+      "kind": "authored-source",
+      "sha256": "8d04f6dbd34bf22f1509360eda4ad450afcbd22561c80588d890eb45efc93ad0",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/rest-prototype/Source/AHM_RestProbePlayer.psc": {
+      "kind": "authored-source",
+      "sha256": "7293a7ab5f2a2a7a70c9a243ed78169c42cf8ab5cb75b9a4ac560055ac2d2a5b",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/public-decency/build-stubs/DCurses_MCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "e02d620a60113db86a262a137a69fad6d6b57b01fc7f9c77da2dbaa9262fb0df",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/public-decency/Source/AHM_PublicDecency.psc": {
+      "kind": "authored-source",
+      "sha256": "2b57fbbd7e7b7edc9369680164a3e3b3b37c9739952b0a112158ef9ad856b6e8",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/public-decency/Source/TIF_AHM_DecencyFine.psc": {
+      "kind": "authored-source",
+      "sha256": "7a59535accd69c463807d6c3b4f6207e1990348204439fbb36c996193155c8d3",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/public-decency/Source/TIF_AHM_DecencyWarning.psc": {
+      "kind": "authored-source",
+      "sha256": "049be20067d27caba19f3a7cd576f206f5b49386d7058d4561eabfca981af196",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/progression/build-stubs/SexExpMCM.psc": {
+      "kind": "compile-stub",
+      "sha256": "256ddfade6da98d0a76bcb5fb3047148a8082fc3a3f0a8cd23ca014971bcb9ae",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/progression/build-stubs/SKI_QuestBase.psc": {
+      "kind": "compile-stub",
+      "sha256": "466ec6573c5dc7250e378ccf4c341a1945ea693489bffc29fe488179457231cd",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/progression/build-stubs/_SHFatigueSystem.psc": {
+      "kind": "compile-stub",
+      "sha256": "54f74e936192cfb3f1b05f4da45dda8d9b4154f32e7dc35ceb6242fb2900d831",
+      "evidence": "Reviewed 2026-12-30: locally authored minimal API declarations/no-op compile interfaces; no external implementation. Compile only, excluded from runtime."
+    },
+    "NEFARAM - Hardmode/progression/Source/StaticSkillLevelingQuestScript.psc": {
+      "kind": "authored-compatibility-replacement",
+      "sha256": "f96516b23198dc2e0ac6d5b69ffbda9c1f2e5e4ed7e206b3c83c484e840ada61",
+      "evidence": "Reviewed 2026-12-30: independently authored ORD compatibility replacement with signature declarations, disabled allocation callbacks and explicit practice-rate restoration. Documented in PERMISSIONS.md; source only, binary/config/movie combination remains local and is not in the public ZIP."
+    },
+    "NEFARAM - Hardmode/followers/Source/AHM_FollowerTerms.psc": {
+      "kind": "authored-source",
+      "sha256": "6e847b6f906e3cc2c09c1f13634ec02a23cd12609d568fa35d029245c9b6b0f5",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/condition-cues/Source/AHM_ConditionCues.psc": {
+      "kind": "authored-source",
+      "sha256": "86b79a9dd637931512edd04a6ffb735c2f0639e9ec775873970856f41f5b2eb4",
+      "evidence": "Reviewed 2026-12-30: original AHM quest/alias/fragment implementation retained in this project; source history/local current modules and corresponding authored generators document its behavior. No complete dependency implementation is incorporated."
+    },
+    "NEFARAM - Hardmode/Public/Modules/ConditionCues/AHM_ConditionCues.esp": {
+      "kind": "authored-runtime",
+      "sha256": "51bd1ece17f5d575cdf1bce37edaa240ace92763507a52889ec2552b24c19389",
+      "evidence": "Reviewed 2026-12-30: ConditionCues original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Followers/AHM_FollowerTerms.esp": {
+      "kind": "authored-runtime",
+      "sha256": "5258f2e2e48d8d487ae22d78827b4a5689e40f69bdb78c27c85cc9cd437ac955",
+      "evidence": "Reviewed 2026-12-30: Followers original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Interface/AHM_Interface.esp": {
+      "kind": "authored-runtime",
+      "sha256": "ec0ef1ac6ab2c7026cbea87c56be712aa68ff3a5528fa8126f6b41295a6451b4",
+      "evidence": "Reviewed 2026-12-30: Interface original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/PublicDecency/AHM_PublicDecency.esp": {
+      "kind": "authored-runtime",
+      "sha256": "b13ddd4f6a2862050a6df9fc638a5e071544eaa283a4cf190a7b9a4a9f80ca73",
+      "evidence": "Reviewed 2026-12-30: PublicDecency original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/AHM_UnsafeRest.esp": {
+      "kind": "authored-runtime",
+      "sha256": "8550dc0232afea2e03889fb6f1997b57e46fbbc3855294f057a6b04419145db6",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/Scripts/AHM_RestController.pex": {
+      "kind": "authored-runtime",
+      "sha256": "cbe1caf28ffae2f50d4547f3d98250daebecd114c854f71aee1a17f6929370f9",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/Scripts/AHM_RestPlayer.pex": {
+      "kind": "authored-runtime",
+      "sha256": "d95813cf433c812cafc9ebd98720db2b3fb11affa70c16bd6c72958ec5e94d45",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/Scripts/AHM_StolenPurse.pex": {
+      "kind": "authored-runtime",
+      "sha256": "2ebb87a8d52db0a64ff9ab20696748526be735b54413eec89f9a6a342a2ae165",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/Scripts/AHM_WatchEffect.pex": {
+      "kind": "authored-runtime",
+      "sha256": "e9855c9dc38c0f35f8fde584618eb1a2ff181ee759c8cb87dadc5d9a5b0a1251",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/UnsafeRest/SEQ/AHM_UnsafeRest.seq": {
+      "kind": "authored-runtime",
+      "sha256": "4de3ae3925b47ed6d34293e238d47ae45ff5cea481f51363ab5a64ad02b8ce27",
+      "evidence": "Reviewed 2026-12-30: UnsafeRest original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/PublicDecency/Scripts/AHM_PublicDecency.pex": {
+      "kind": "authored-runtime",
+      "sha256": "8823ffaf14850271780be5f8a0061d775c6f032482bf64d90ff92c65f84d325e",
+      "evidence": "Reviewed 2026-12-30: PublicDecency original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/PublicDecency/Scripts/TIF_AHM_DecencyFine.pex": {
+      "kind": "authored-runtime",
+      "sha256": "d1f65cff6d5d5519413ae548bce58aa83521aeec8ea797b0f87806cf67edaba8",
+      "evidence": "Reviewed 2026-12-30: PublicDecency original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/PublicDecency/Scripts/TIF_AHM_DecencyWarning.pex": {
+      "kind": "authored-runtime",
+      "sha256": "2032ce45838318d947564f8c77c0470f9c66f6926efd6cfe02d30c6decb062c6",
+      "evidence": "Reviewed 2026-12-30: PublicDecency original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/PublicDecency/SEQ/AHM_PublicDecency.seq": {
+      "kind": "authored-runtime",
+      "sha256": "004be5580012efcdec118fce2444cf2dab6a4709d71924066ed03b59a19969de",
+      "evidence": "Reviewed 2026-12-30: PublicDecency original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Interface/Scripts/AHM_Interface.pex": {
+      "kind": "authored-runtime",
+      "sha256": "86968de8e401c9ba25a10949fbdfb2e0f39c0c0939d9da2fa94a78368e11c9d0",
+      "evidence": "Reviewed 2026-12-30: Interface original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Interface/Scripts/AHM_InterfacePlayer.pex": {
+      "kind": "authored-runtime",
+      "sha256": "33cc93cd81e6a5da4c36954c75f2315caab91a7c59244805677d7d1f9ff74d3c",
+      "evidence": "Reviewed 2026-12-30: Interface original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Interface/Scripts/SkyrimCharacterSheetUI_Script.pex": {
+      "kind": "authored-runtime",
+      "sha256": "be6f68dc29b041f5663454ced383775bf0defeabd5c3b6f29a98afaa60fe0a46",
+      "evidence": "Reviewed 2026-12-30: compiled only from the independently authored ui/Source/SkyrimCharacterSheetUI_Script.psc no-op (menu unregistration and empty callback). PEX header identity normalized. No upstream binary or procedural source used."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Interface/SEQ/AHM_Interface.seq": {
+      "kind": "authored-runtime",
+      "sha256": "004be5580012efcdec118fce2444cf2dab6a4709d71924066ed03b59a19969de",
+      "evidence": "Reviewed 2026-12-30: Interface original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Followers/Scripts/AHM_FollowerTerms.pex": {
+      "kind": "authored-runtime",
+      "sha256": "4006edabfe48940458acc2e95e65c2d7cc013af2713dbc7991c7619b45899990",
+      "evidence": "Reviewed 2026-12-30: Followers original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/Followers/SEQ/AHM_FollowerTerms.seq": {
+      "kind": "authored-runtime",
+      "sha256": "004be5580012efcdec118fce2444cf2dab6a4709d71924066ed03b59a19969de",
+      "evidence": "Reviewed 2026-12-30: Followers original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/ConditionCues/Scripts/AHM_ConditionCues.pex": {
+      "kind": "authored-runtime",
+      "sha256": "e0eda48833358ad589f99b392f18d755e18f377ef565cbf87bf874ab0a5a7628",
+      "evidence": "Reviewed 2026-12-30: ConditionCues original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
+    },
+    "NEFARAM - Hardmode/Public/Modules/ConditionCues/SEQ/AHM_ConditionCues.seq": {
+      "kind": "authored-runtime",
+      "sha256": "004be5580012efcdec118fce2444cf2dab6a4709d71924066ed03b59a19969de",
+      "evidence": "Reviewed 2026-12-30: ConditionCues original AHM output rebuilt by release/Build-Public.ps1 from this project's authored PSC and Mutagen generators. New records/reference-only links to external forms; no external asset or full upstream record copy is bundled. PEX build identity normalized; startup quest/alias/SEQ and dialogue generation checked."
     }
   }
 }

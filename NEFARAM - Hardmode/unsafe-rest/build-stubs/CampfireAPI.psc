@@ -1,0 +1,4 @@
+Scriptname CampfireAPI extends Quest
+ObjectReference Property CurrentTent Auto
+ObjectReference Property LastUsedCampfire Auto
+Keyword Property isCampfireTentNoShelter Auto

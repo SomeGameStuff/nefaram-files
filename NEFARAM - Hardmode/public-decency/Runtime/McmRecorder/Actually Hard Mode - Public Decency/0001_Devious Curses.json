@@ -1,0 +1,8 @@
+[
+  {
+    "Mod": "Devious Curses",
+    "option": "$DCURSES_consGuardScanNude",
+    "page": "$DCURSES_PAGE_Consequences",
+    "slider": 0.0
+  }
+]
