@@ -1,9 +1,24 @@
 ---
 name: nefaram-mod-release
-description: Package NEFARAM Skyrim MO2 mod project folders into release ZIPs and optionally publish them as GitHub Releases. Use when asked to package a local NEFARAM mod project, create a distributable archive, tag a release, upload artifacts with gh, or set up or verify GitHub release publishing for these mods.
+description: Prepare NEFARAM MO2 mod releases, write player-facing release notes and installation guides, and verify or publish GitHub releases. Use for release packaging, publishing, or improving existing release documentation.
 ---
 
 # NEFARAM Mod Release
+
+## Release writing
+
+When drafting or revising public notes and guides, read
+[writing for players](references/release-writing.md). Describe the gameplay
+change, why it exists, and where the player can configure or obtain it. Write
+for someone who has not seen the chat or the maintainer's private installation.
+Explain unfinished features separately from external dependencies and unsupported
+frameworks; identify the actual behavior, affected users and available next step.
+
+For a wording-only request, update the public release body and relevant guide.
+Keep runtime archives, checksums and historical tags intact unless an artifact
+change is part of the request. Verify the published text and guide links. Keep
+developer build logs, tool counts and implementation detail in technical docs
+unless they change a player's decision.
 
 ## Workflow
 
