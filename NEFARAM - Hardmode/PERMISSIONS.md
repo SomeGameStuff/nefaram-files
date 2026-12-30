@@ -1,3 +1,27 @@
+# Public 0.3.0 permission review — 30 December 2026
+
+The new Papyrus integrations are original scripts calling installed APIs. Unbound,
+SGE and SL Survival implementations and Dear Diary/SkyUI movies are not shipped.
+The native DLL incorporates CommonLibSSE-NG v4.39.3 and permissively licensed
+native dependencies. Exact grants, dates, URLs, retained notice paths, required
+conditions and DLL hashes are recorded under permissions/permitted_files in
+ownership-policy.json. It is not labeled solely original code. The complete
+notices are installed under Docs/ActuallyHardMode/Licenses. This is the supported
+attribution-based exception; credit is accompanied by the actual permissive grant.
+
+CommonLibSSE-NG v4.39.3 is pinned to its MIT-licensed tag. Later versions are not
+approved by this review. The library was built locally with the supported MSVC
+toolset; the verified prebuilt package was not linked. See native-ui/README.md.
+Original native integration source is MIT-licensed separately from the repository.
+
+The historical reviews below describe prior copied/derived implementations and
+remain relevant to files still omitted. They do not imply that independently
+authored API integrations require redistribution of dependency implementations.
+ORD conversion remains incomplete for this installer, not inherently prohibited
+by copyright. OStim routing is outside the current SexLab adapter's support.
+
+## Historical review
+
 # Public 0.2.0 review — 30 December 2026
 
 The public runtime contains original AHM quest/alias/fragment scripts, original

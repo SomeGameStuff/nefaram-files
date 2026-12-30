@@ -12,13 +12,13 @@ def main():
     repo=project.parent
     public=project/'Public'
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output',type=Path,default=repo/'artifacts/Actually-Hard-Mode-MO2-0.2.0.zip')
+    parser.add_argument('--output',type=Path,default=repo/'artifacts/Actually-Hard-Mode-MO2-0.3.0.zip')
     args=parser.parse_args()
     output=args.output.resolve()
     if output.exists(): raise ValueError('Choose a new output path; existing artifacts are not overwritten.')
     files=sorted(f for f in public.rglob('*') if f.is_file())
     if not files or not (public/'fomod/ModuleConfig.xml').is_file(): raise ValueError('Missing public installer inputs.')
-    if any(f.suffix.lower() in {'.psc','.swf','.dll','.bsa','.zip','.java','.cs','.pyc'} or '__pycache__' in f.parts for f in files):
+    if any(f.suffix.lower() in {'.psc','.swf','.bsa','.zip','.java','.cs','.pyc','.cmd','.bat','.ps1','.py','.exe'} or '__pycache__' in f.parts for f in files):
         raise ValueError('Unexpected developer or dependency file in the public runtime tree.')
     checker=repo/'tools/check-owned-files.py'
     subprocess.run([sys.executable,str(checker),'--paths-stdin'],input=json.dumps([str(f) for f in files]),text=True,check=True,cwd=repo)

@@ -31,7 +31,7 @@ function Compile-Owned([string]$Folder, [string]$Module, [string[]]$Names, [stri
 if ($LASTEXITCODE) { throw 'Generator restore failed.' }
 & dotnet build $generator --no-restore --verbosity quiet
 if ($LASTEXITCODE) { throw 'Generator build failed.' }
-foreach ($entry in @(@('UnsafeRest',''),@('Followers','followers'),@('Interface','interface'),@('ConditionCues','condition-cues'),@('PublicDecency','public-decency'))) {
+foreach ($entry in @(@('UnsafeRest',''),@('Followers','followers'),@('Interface','interface'),@('ConditionCues','condition-cues'),@('PublicDecency','public-decency'),@('Integrations','integrations'),@('SceneXP','scene-xp'))) {
     $target = Join-Path $runtime $entry[0]
     if ($entry[1]) { & dotnet run --no-build --project $generator -- $entry[1] $target }
     else { & dotnet run --no-build --project $generator -- $target }
@@ -42,6 +42,8 @@ Compile-Owned 'followers' 'Followers' @('AHM_FollowerTerms')
 Compile-Owned 'ui' 'Interface' @('AHM_Interface','AHM_InterfacePlayer','SkyrimCharacterSheetUI_Script')
 Compile-Owned 'condition-cues' 'ConditionCues' @('AHM_ConditionCues')
 Compile-Owned 'public-decency' 'PublicDecency' @('AHM_PublicDecency','TIF_AHM_DecencyWarning','TIF_AHM_DecencyFine')
+Compile-Owned 'integrations' 'Integrations' @('AHM_Integrations','AHM_StartModule','AHM_NewGameRules') @("$mods\Experience\Scripts\Source")
+Compile-Owned 'scene-xp' 'SceneXP' @('AHM_SceneXP')
 # PEX header user and machine strings are build metadata, never runtime behavior.
 # The repository utility preserves the rest of each compiled file byte for byte.
 $strip = Join-Path $repo 'dollform\build\Remove-PexBuildIdentity.ps1'
@@ -51,4 +53,6 @@ foreach ($folder in Get-ChildItem -LiteralPath $runtime -Directory) {
 }
 & java -cp "$($environment.Runtime)\tools\ReSaver\target\ReSaver.jar" "$project\ui\tests\WeaponSupportPexTests.java" "$runtime\Interface\Scripts\AHM_InterfacePlayer.pex"
 if ($LASTEXITCODE) { throw 'Weapon support bytecode verification failed.' }
+& java -cp "$($environment.Runtime)\tools\ReSaver\target\ReSaver.jar" "$project\release\IntegrationPexTests.java" $runtime
+if ($LASTEXITCODE) { throw 'Integration API bytecode checks failed.' }
 Write-Host 'Public runtime rebuilt from original project source. Run ownership checks before packaging.'

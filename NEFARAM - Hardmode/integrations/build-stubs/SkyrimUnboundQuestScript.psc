@@ -1,0 +1,5 @@
+Scriptname SkyrimUnboundQuestScript extends Quest
+Bool Property IsFullyInitialized Auto
+FormList Property SkyrimUnboundModules Auto
+SkyrimUnboundModuleInventory Property Inventory Auto
+SkyrimUnboundModuleLocations Property Locations Auto

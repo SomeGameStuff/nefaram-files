@@ -1,15 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
-  <moduleName>Actually Hard Mode 0.2.0</moduleName>
+  <moduleName>Actually Hard Mode 0.3.0</moduleName>
   <requiredInstallFiles>
     <file source="README-INSTALL.txt" destination="README-INSTALL.txt" />
-    <file source="Configure Actually Hard Mode.cmd" destination="Configure Actually Hard Mode.cmd" />
-    <folder source="AHM-Setup" destination="AHM-Setup" />
+    <folder source="Modules\Integrations" destination="" />
   </requiredInstallFiles>
   <installSteps order="Explicit">
     <installStep name="Choose Hard Mode modules">
       <optionalFileGroups order="Explicit">
-        <group name="Install matching dependencies first; run the included setup command after installation." type="SelectAny">
+        <group name="Install matching dependencies first; selected settings apply automatically in-game." type="SelectAny">
           <plugins order="Explicit">
             <plugin name="Unsafe rest">
               <description>Warnings and nearby encounters during unsafe sleep/wait, paid follower watch and recoverable purse theft. Needs Audio Overhaul Skyrim, Acheron, Campfire and Devious Followers. No complete captivity/injury system.</description>
@@ -32,7 +31,7 @@
               </typeDescriptor>
             </plugin>
             <plugin name="Follower prices">
-              <description>DF extra follower rate 150% and discount cap 50%. Run the included setup command to preserve and update your DF config. Universal wage contracts remain planned.</description>
+              <description>DF extra follower rate 150% and discount cap 50%. Applied through DF globals. Universal wage contracts remain planned.</description>
               <files>
                 <folder source="Modules\Followers" destination="" />
               </files>
@@ -51,7 +50,7 @@
               </typeDescriptor>
             </plugin>
             <plugin name="Display and weapon support">
-              <description>Separate MCM switches for bars, status and widgets; character-sheet injection suppression; torso/approved-belt weapon sheathing. Requires TrueHUD, SkyUI, MCM Helper, SkyHUD, Needs Widget AIO, STB and Character Sheet. Run setup for HUD defaults. Third-party Active Effects/menu-clock edits are not included.</description>
+              <description>Separate MCM switches for bars, status and widgets; character-sheet injection suppression; torso/approved-belt weapon sheathing. Requires TrueHUD, SkyUI, MCM Helper, SkyHUD, Needs Widget AIO, STB and Character Sheet. Defaults are controlled in-game. Third-party Active Effects/menu-clock edits are not included.</description>
               <files>
                 <folder source="Modules\Interface" destination="" />
               </files>
@@ -72,7 +71,7 @@
               </typeDescriptor>
             </plugin>
             <plugin name="Condition cues">
-              <description>Original hunger/thirst/withdrawal and harmful-effect cue integration. Requires SunHelm, SexLab Survival and Notification Filter. Run setup to add passive-needs filters. SL Survival withdrawal-script text needs a separate local patch.</description>
+              <description>Original hunger/thirst/withdrawal and harmful-effect cue integration. Requires SunHelm, SexLab Survival and Notification Filter. Includes original automatic hunger/addiction notification filters; explicit status reports remain. Custom NotificationFilter overrides need merging.</description>
               <files>
                 <folder source="Modules\ConditionCues" destination="" />
               </files>
@@ -111,7 +110,7 @@
               </typeDescriptor>
             </plugin>
             <plugin name="Adventuring XP settings">
-              <description>Run setup: zero discovery/objective/ordinary reading XP; kill XP 0.5, contribution threshold 0.25. Preserves quest/clear settings. Requires Experience. Does not block direct scripted XP awards or convert ORD practice.</description>
+              <description>Experience public API: zero discovery/objective/generic reading XP; kill XP 0.5 and contribution threshold 0.25. Preserves unrelated settings without saving its INI. Scene awards and ORD conversion are separate.</description>
               <files>
                 <folder source="Modules\Experience" destination="" />
               </files>
@@ -119,8 +118,8 @@
                 <type name="Recommended" />
               </typeDescriptor>
             </plugin>
-            <plugin name="Combat armor stripping settings">
-              <description>Run setup: Acheron 3% unblocked-hit armor stripping, unequip only, no item destruction or dropping. Preserves other settings. Requires Acheron.</description>
+            <plugin name="Combat armor stripping (default ON)">
+              <description>Automatic in-game settings: Acheron 3% unblocked-hit armor stripping, unequip only, no item destruction or dropping. Preserves other settings. Requires Acheron.</description>
               <files>
                 <folder source="Modules\CombatGear" destination="" />
               </files>
@@ -128,13 +127,80 @@
                 <type name="Recommended" />
               </typeDescriptor>
             </plugin>
-            <plugin name="Stronger and faster wolves (optional)">
-              <description>WolfRace health 50, bite 12 and NPC speed multiplier 135. Requires SkyPatcher. Optional balance experiment; not assumed gameplay-tested.</description>
+            <plugin name="Stronger and faster wolves (default ON)">
+              <description>WolfRace health 50, bite 12 and NPC speed multiplier 135. Requires SkyPatcher. Enabled by default. Balance settings require gameplay testing.</description>
               <files>
                 <folder source="Modules\Wolves" destination="" />
               </files>
               <typeDescriptor>
-                <type name="Optional" />
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Zero-gold and zero-spell departure">
+              <description>Independent Skyrim Unbound extension: zero gold and regular spells, roadside/native jail route. New or pre-departure games only; never strips an established character. No upstream script replacement. Needs the supported Unbound module interfaces.</description>
+              <files>
+                <folder source="Modules\StartingConditions" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="Skyrim Unbound.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Block positive SexLab scene XP">
+              <description>Independent event adapter for Sex Grants Experience 1.8.0 with SexLab/PPLUS. Positive awards are suppressed; eligible negative losses use the original callback. Original scripts stay installed. OStim is not supported by this adapter.</description>
+              <files>
+                <folder source="Modules\SceneXP" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="SexGrantsExperience.esp" state="Active" />
+                        <fileDependency file="SexLab.esm" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Remove free Dragonsreach collars">
+              <description>Original script disables four known leashing-collar references and two blanks. Does not copy cell/placement records or remove owned inventory. Can choose four-only through the module JSON.</description>
+              <files>
+                <folder source="Modules\Dragonsreach" destination="" />
+              </files>
+              <typeDescriptor>
+                <dependencyType>
+                  <defaultType name="NotUsable" />
+                  <patterns>
+                    <pattern>
+                      <dependencies operator="And">
+                        <fileDependency file="paradise_halls_farengars_study.esp" state="Active" />
+                      </dependencies>
+                      <type name="Recommended" />
+                    </pattern>
+                  </patterns>
+                </dependencyType>
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Hide Active Effects and menu clocks (runtime API)">
+              <description>Original SKSE DLL acts on installed SkyUI/Dear Diary menu objects; no third-party movie is included. Targets Skyrim 1.6.1170. Needs Address Library. Rendering/first-frame and search/controller checks remain pending.</description>
+              <files>
+                <folder source="Modules\MenuRules" destination="" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
               </typeDescriptor>
             </plugin>
           </plugins>

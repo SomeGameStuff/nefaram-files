@@ -1,5 +1,30 @@
 # Changes
 
+## 0.3.0 — API integrations and one-ZIP install
+
+* Removed all consumer .cmd/.ps1 launchers and separate setup commands.
+* Original integration quest applies Acheron and Experience settings through
+  their own APIs, preserving unrelated settings and avoiding config Save calls.
+* Combat armor stripping and stronger/faster wolves are selected by default.
+* Original Skyrim Unbound module uses before/after teleportation hooks and
+  departure events for new-game zero-gold/zero-spell roadside/jail rules.
+* Original SexLab event adapter blocks positive SGE awards and delegates eligible
+  losses to the installed original callback. OStim remains unsupported.
+* Original Notification Filter preset hides automatic withdrawal/addiction
+  reminders while preserving the separate explicit-status prefix.
+* Original reference-based Dragonsreach removal avoids copied cell/placement
+  records. Includes four-only option through JSON.
+* Original native menu integration uses existing Scaleform objects rather than
+  distributing modified SkyUI/Dear Diary movies. Restricted to runtime 1.6.1170.
+* CommonLibSSE-NG v4.39.3 and native dependency notices retained under permissive
+  licenses; exact DLL permission/provenance record accompanies the release.
+* ORD conversion was investigated but stays outside this installer because its
+  zeroed practice rates and allocator require coordinated validation. Existing
+  private practice patches are preserved.
+
+New API integrations and native UI behavior require loaded-world testing.
+
+
 ## 0.2.0 — 30 December 2026
 
 * One public MO2 ZIP with an eight-choice FOMOD installer and explicit dependencies.

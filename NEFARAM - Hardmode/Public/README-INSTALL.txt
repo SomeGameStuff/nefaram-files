@@ -1,94 +1,101 @@
-ACTUALLY HARD MODE 0.2.0 - MO2 INSTALLER
+ACTUALLY HARD MODE 0.3.0 - ONE MO2 ZIP
 
-For matching NEFARAM on Skyrim 1.6.1170. This is an add-on, not a complete modlist.
-The ZIP includes original compiled modules and a guided MO2 installer. It does
-not include third-party frameworks, menu movies, sounds, or copied mod settings.
+Install Actually-Hard-Mode-MO2-0.3.0.zip through MO2's archive installer. Choose
+modules, enable this mod after its dependencies, and enable its AHM_*.esp plugins
+after their masters. Start Skyrim through SKSE/MO2. There is no .cmd file, shell
+command, compiler, separate patch builder or full MCM Recorder import to run.
+Framework dependencies must already be installed from their authors.
 
-NEW INSTALL
-1. Make a copied MO2 profile and save. Install this ZIP with MO2's "Install a new
-   mod from an archive" button. Choose the modules whose dependencies you use.
-2. Enable the mod after the referenced dependencies in MO2's left pane. Enable
-   its selected AHM_*.esp plugins after their masters in the right pane.
-3. For the full supported settings, close MO2 and Skyrim. Open the installed
-   mod folder (right click the mod -> Open in Explorer), then double-click
-   Configure Actually Hard Mode.cmd. This uses your selected profile's existing
-   winning settings and creates overrides only in this mod. No compilers or
-   downloads are needed. It preserves unrelated settings. Read any reported
-   missing-input error; unsupported inputs stop before writing anything.
-4. Restart MO2 and Skyrim. Open MCM -> Actually Hard Mode for Bars, Status,
-   Widgets and the Equipment weapon-support switch. Test on your copied save.
+DEFAULTS
+Acheron combat stripping and wolf tuning are selected by default. Combat Gear
+sets Acheron's own runtime settings to a 3% strip chance, 0% destruction, and
+no dropping. Other Acheron settings stay intact. Wolves use SkyPatcher: WolfRace
+health 50, bite 12, NPC speed multiplier 135. You can deselect either at install.
+The other available public modules are recommended when dependencies are active.
 
-CONTENTS
-- Unsafe rest: context-sensitive warnings/encounters, paid follower watch and
-  recoverable purse theft. This is the implemented model, not every planned
-  captivity or injury consequence.
-- Follower terms: DF extra-follower rate 150% and discount cap 50%. Universal
-  hire fees, external wage contracts and billing ledgers remain planned.
-- Display and equipment: independent display switches, character-sheet injection
-  suppression and torso/approved-belt support for sheathing weapons. Held weapons
-  stay usable; unsupported sheathing returns them to inventory, never the ground.
-- Condition cues: original scripts reference sounds in your installed mods.
-  Setup adds passive-needs notification filters while preserving other filters.
-- Public decency: an exposed player on settlement streets gets a guard warning,
-  15 seconds to cover up, then an announced 100-gold nonviolent bounty. It needs
-  a detected, eligible guard, confirmed speech, Advanced Nudity Detection and
-  Fuz Ro D-oh. Missing Fuz disables enforcement. Indoors and mere city-parent
-  outskirts are excluded. Per-hold bounty and normal jail rules remain native.
-  Its scan supersedes the old native guard-nudity scan to avoid duplicate fines.
-- Adventuring XP setup: no discovery/objective/generic reading XP; kill multiplier
-  0.5 and contribution threshold 0.25. Quest and clearing settings are preserved.
-- Combat Gear setup: optional 3% unblocked-hit armor unequip, no item destruction
-  or drops. Other Acheron settings are preserved.
-- Wolves: optional, off by default. WolfRace health 50, bite 12 and NPC movement
-  multiplier 135. Requires SkyPatcher. These are balance experiments.
+WHAT IS INCLUDED
+Unsafe rest, paid DF watch, recoverable purse theft, DF extra-follower rate 150%
+and discount cap 50%, independent Bars/Status/Widgets switches, current torso or
+approved-belt weapon sheathing rules, original character-sheet no-op, condition
+cues, and the original public-decency warning/grace/fine system from 0.2.0.
+
+New independent integrations:
+- Starting conditions use Skyrim Unbound's module hook and departure events.
+  Zero gold and regular spells; powers/abilities stay. The existing roadside
+  selection and optional native Whiterun jail route are used. No Unbound script
+  replacement is shipped. Install BEFORE beginning an adventure. Established
+  characters are never retroactively stripped; existing starts are not migrated.
+- Experience settings use its public Papyrus API: zero discovery/objective/book
+  awards, no skill-to-character XP, kill multiplier 0.5 and contribution 0.25.
+  Other Experience settings are retained. Settings reapply on load/MCM closure.
+- Sex Grants Experience 1.8.0 with SexLab/PPLUS uses an event-routing adapter.
+  Positive end-of-scene awards are suppressed; configured victim losses invoke
+  the original callback with its cooldown, orgasm and loss-cap behavior. Original
+  scripts/config remain installed. Initialization/re-registration needs gameplay
+  testing, including a save loaded during a scene. OStim is NOT covered.
+- Withdrawal reminders use original Notification Filter rules, without a copied
+  SL Survival script. The automatic hunger/addiction-change prefixes are hidden;
+  explicit status output uses a different prefix and remains. Translations or
+  changed messages need matching rules. This is an AHM filter preset; merge any
+  custom NotificationFilter.ini from another mod if you need its extra rules.
+- Dragonsreach removal uses a script resolving six known placed references:
+  four leashing collars plus two blanks. No cell/placement records are copied.
+  Inventory items are untouched. Set includeblanks to 0 in the module JSON for
+  four-only. Disabled-reference state persists; restore a prior save to undo it.
+- Menu rules use an original SKSE DLL and installed Scaleform objects to filter
+  Active Effects entries/categories and hide named time/date fields in supported
+  Magic, sleep/wait, map, Tab and journal menus. No Dear Diary/SkyUI movies are
+  distributed. Address Library and Skyrim 1.6.1170 are required. First-frame,
+  search/All, controller and rendering checks are still pending in the engine.
+
+REMAINING LIMITS
+ORD practice conversion is NOT in this ZIP. The independently authored bridge
+source exists, but the zeroed Uncapper rates and static allocation menu require
+a coordinated supported setup that this new installer has not validated. Keep
+your legitimate working local practice integration. This release also does not
+claim OStim award blocking, universal follower wage contracts, every planned
+defeat consequence, or comprehensive hidden-status coverage across arbitrary mods.
 
 DEPENDENCIES
-Use the matching NEFARAM installation, SKSE64, SkyUI, MCM Helper, PapyrusUtil and
-powerofthree's Papyrus Extender. Module-specific dependencies:
-Unsafe rest: Audio Overhaul Skyrim, Acheron, Campfire and Devious Followers.
-Follower terms: Devious Followers. Display: TrueHUD, SkyHUD, Needs Widget AIO,
-STB Active Effects and Skyrim Character Sheet - Show in UI. Cues: SunHelm,
-SexLab Survival and Notification Filter. Public decency: Advanced Nudity
-Detection, Devious Curses NG with matching DLL, and Fuz Ro D-oh - Silent Voice.
-XP settings: Experience. Combat Gear: Acheron. Wolves: SkyPatcher.
-Obtain dependencies from their original authors; none are bundled.
+Matching NEFARAM on Skyrim 1.6.1170, SKSE64, SkyUI, MCM Helper, PapyrusUtil and
+powerofthree's Papyrus Extender. By selected module: Audio Overhaul Skyrim,
+Acheron, Campfire, Devious Followers, TrueHUD, SkyHUD, matching Needs Widget/STB/
+Character Sheet providers, SunHelm, SL Survival, Notification Filter, Devious
+Curses NG, Advanced Nudity Detection, Fuz Ro D-oh, Experience, Skyrim Unbound,
+Sex Grants Experience 1.8.0/SexLab, Farengar's Study/Diary of Mine, SkyPatcher,
+and Address Library. FOMOD gates plugin-dependent choices where possible;
+DLL-only dependencies still need checking against this list.
 
-UPGRADING AN EXISTING AHM SAVE
-Keep the same AHM plugin names/FormIDs. Save your custom WeaponSupport.json and
-PublicDecency.json before replacing files. On a copied profile, replace the old
-individual versions of the selected modules with this installer. Keep any older
-AHM plugin used by the save that this public package does not replace, including
-AHM_Dragonsreach.esp. Preserve existing legitimate local-only start/ORD/menu/XP
-and withdrawal patches in a separate mod. Do not disable an entire old combined
-mod unless every required plugin and local-only file remains provided elsewhere.
-Do not enable duplicate old versions of the same included AHM modules. Give this
-mod priority over older copies of its own scripts. Setup uses the selected
-profile; use -Profile with its name in PowerShell if needed. It never edits
-modlist.txt, plugins.txt, installed dependencies or saves.
+UPGRADING / LOCAL FILES
+Use a copied profile and save. Keep every plugin your save used, including old
+AHM_Dragonsreach.esp even though this version can disable the same references by
+script. Replace matching old AHM script modules; preserve custom WeaponSupport
+and PublicDecency JSONs, existing ORD practice and other local integrations not
+replaced. Do not remove a combined old mod until all still-needed files/plugins
+are provided elsewhere. Keep patched Unbound scripts out of a NEW test of the
+independent starting module, or you will be testing both implementations.
+Disable old local movie overrides when testing the new runtime menu integration.
+Do not blindly remove your existing legitimate, working local patches.
 
-LOCAL FEATURES NOT IN THIS PUBLIC ZIP
-The enforced zero-gold/zero-spell roadside/jail departure, blocking direct Sex
-Grants Experience awards, quieter SL Survival withdrawal-script messages, ORD
-practice conversion, Dragonsreach collar removals, and Active Effects/menu-clock
-edits still require local dependency integrations. Their current source/build
-recipes and precise requirements are published at the 0.2.0 source tag.
-The XP INI cannot block direct script awards. The display switches cannot promise
-complete hidden-status coverage without the omitted menu integrations. Optional
-recommended mods (AYOP Companions/joining requirements, Burdens Of Skyrim, ISL
-DESTified and Unattuned) remain separate downloads. Follow their author pages.
-This installer is complete for the public modules listed above, not the entire
-private playtested profile or every design goal.
+VALIDATION / STATUS
+This is a prerelease. Compilation, generated record round trips, binary checks,
+installer choice tests, notification rules, ownership and packaging are checked.
+The newer runtime API integrations have NOT been accepted in a loaded-world
+gameplay test. Native build success is not proof of DLL loading or UI behavior.
+Test departure, positive/negative XP, guard speech, menus and settings on a copied
+save before a main playthrough. Log: SKSE/AHM_RuntimeUI.log beside SKSE logs.
 
-VALIDATION AND ROLLBACK
-The release build checks compilation, generated startup quests/dialogue, weapon
-support bytecode, installer file selection, setup behavior, ZIP contents and exact
-ownership hashes. Earlier installed features were reported gameplay-tested on
-29 December. This newly assembled installer and newer guard-dialogue behavior
-still need a fresh loaded-world playtest; the release remains a prerelease.
-Before removing weapon support, turn it off in MCM and save. For full rollback,
-restore the prior mod files/profile and pre-install save; disabling plugins alone
-does not undo persisted settings. Configuration reruns back up changed existing
-overrides under AHM-Setup/Backups. Removing this mod restores original providers.
+ROLLBACK
+Disable weapon support in MCM and save before removing that rule. Restore prior
+mod files and a pre-install save for complete rollback; removing plugins does
+not undo persisted globals, disabled references or quest state. Acheron/Experience
+runtime settings reapply from their own configuration after restarting without
+this module. Do not call SaveSettings on their behalf; base configs are untouched.
 
-Source, changelog, dependency/local-build instructions:
-https://github.com/SomeGameStuff/nefaram-files/releases/tag/actually-hard-mode-v0.2.0
+THIRD-PARTY CREDITS
+The native integration uses CommonLibSSE-NG v4.39.3 (Ryan McKenzie, Alan Tse and
+contributors), spdlog, fmt and Microsoft DirectX libraries under their retained
+permissive notices. Full notices are installed under Docs/ActuallyHardMode/Licenses.
+Other mods remain separate dependencies; their assets/scripts are not bundled.
+
+https://github.com/SomeGameStuff/nefaram-files/releases/tag/actually-hard-mode-v0.3.0

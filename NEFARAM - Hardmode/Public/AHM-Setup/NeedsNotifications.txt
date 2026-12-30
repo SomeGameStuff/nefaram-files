@@ -1,7 +1,0 @@
-; AHM passive condition reminders. Anchored to avoid hiding action/error messages.
-HideRegex=^(You|I) could use a drink[.!…]*$
-HideRegex=^(You are|I am) (feeling (hungry|peckish|sated|satisfied|weary)|well fed|well rested|rested|slightly tired|tired|exhausted|ravenous|starving|thirsty|parched|dehydrated|severely dehydrated|chilly|cold|comfortable|freezing|frigid|warm)[.!]*$
-HideRegex=^(Your|My) thirst is quenched[.!]*$
-HideRegex=^The air is (chilly|cold|comfortable|freezing|frigid|[Ww]arm)[.!]*$
-HideRegex=^The heat warms you[.!]*$
-HideRegex=^You are (still )?feeling (a little )?stressed[.!…]*$

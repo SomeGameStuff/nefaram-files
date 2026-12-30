@@ -2,7 +2,7 @@
 <fomod>
   <Name>Actually Hard Mode</Name>
   <Author>SomeGameStuff</Author>
-  <Version>0.2.0</Version>
+  <Version>0.3.0</Version>
   <Website>https://github.com/SomeGameStuff/nefaram-files</Website>
-  <Description>Modular NEFARAM hard mode add-on with an MO2 installer and local settings setup.</Description>
+  <Description>One-ZIP modular NEFARAM add-on with automatic in-game API configuration.</Description>
 </fomod>

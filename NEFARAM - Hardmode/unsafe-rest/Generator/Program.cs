@@ -3,6 +3,16 @@ using Mutagen.Bethesda.Plugins;
 using Mutagen.Bethesda.Plugins.Records;
 using Mutagen.Bethesda.Skyrim;
 
+if (args.Length == 2 && args[0] == "integrations")
+{
+    Integrations.Build(args[1]);
+    return;
+}
+if (args.Length == 2 && args[0] == "scene-xp")
+{
+    PlayerQuest.Build(args[1], "AHM_SceneXP", "SexGrantsExperience.esp", "SexLab.esm");
+    return;
+}
 if (args.Length == 2 && args[0] == "interface")
 {
     PlayerQuest.BuildWithController(args[1], "AHM_Interface", "AHM_InterfacePlayer",

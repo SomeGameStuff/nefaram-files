@@ -1,0 +1,19 @@
+; Actually Hard Mode display preset, authored from functional SkyHUD settings.
+[Gameplay]
+bHideActivateButton=0
+bHideStealthMeter=1
+bHideEnemyHealth=1
+bHideEnemyMarker=1
+bHideQuest=1
+bHideLocations=1
+uPersistentMeter=2
+[Scale]
+fHealth=0
+fMagica=0
+fStamina=0
+fChargeMeter=0
+fCrosshair=0
+fCompass=0
+fCompassMarker=0
+fStealthMeter=0
+fLevelUpMeter=0

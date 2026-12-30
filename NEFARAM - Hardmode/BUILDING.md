@@ -1,3 +1,18 @@
+# Public 0.3.0 maintainer build
+
+Players install the one ZIP through MO2 and launch the game; no shell setup is
+required. Developer source includes Build-Public.ps1, native-ui/CMakeLists.txt,
+test_public_installer.py and IntegrationPexTests.java. The build writes only
+project Public outputs; it never deploys or edits profile lists. Source recipes
+for older private integrations remain outside the runtime archive.
+
+After any build, review original-code provenance and exact binary hashes, retain
+the native dependency notices, run the full staged ownership/privacy checks and
+validate every archive member. Package-Public.py excludes launchers, developer
+tools, SWFs and dependency archives. Compiler/core tests are not an engine test.
+
+## Historical maintainer and local build details
+
 # Public installer build
 
 Players use the ZIP and setup command; these are maintainer build instructions.
