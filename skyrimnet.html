@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="How to set up SkyrimNet 1.3.1 with NEFARAM, Mod Organizer 2, SeverActions, SexLab P+ and Unforgiving Devices.">
+<meta name="description" content="How to set up SkyrimNet 1.3.1 with NEFARAM, Mod Organizer 2, SeverActions, SexLab P+ and Unforgiving Devices, plus our local fixes and playtest notes.">
 <title>SkyrimNet for NEFARAM</title>
 <style>
 :root{color-scheme:light dark;--paper:#faf9f5;--text:#212725;--muted:#53615c;--ink:#075e53;--line:#cbd3ca;--shade:#edf1eb}
@@ -33,11 +33,11 @@ details{margin:1.15rem 0}summary{cursor:pointer;color:var(--ink);font-weight:650
 <body>
 <main id="top">
 <header>
-<small>NEFARAM 18 &nbsp; / &nbsp; Skyrim SE 1.6.1170 &nbsp; / &nbsp; 23 December 2026</small>
+<small>NEFARAM 18 &nbsp; / &nbsp; Skyrim SE 1.6.1170 &nbsp; / &nbsp; Updated 31 December 2026 UTC</small>
 <h1>SkyrimNet for NEFARAM</h1>
 <p>I use SkyrimNet 1.3.1 with SeverActions, Nether’s Follower Framework (NFF) and SexLab P+. These are the versions and settings I use on a copy of my NEF-ORD profile. If you only want to talk to NPCs, stop after step 2.</p>
 <nav aria-label="Jump to a section">
-<a href="#profile">Profile</a><a href="#core">SkyrimNet</a><a href="#actions">SeverActions</a><a href="#bridges">SexLab and devices</a><a href="#extras">Add-ons</a><a href="#checks">Checks</a>
+<a href="#profile">Profile</a><a href="#core">SkyrimNet</a><a href="#actions">SeverActions</a><a href="#bridges">SexLab and devices</a><a href="#extras">Add-ons</a><a href="#fixes">Our fixes</a><a href="#checks">Checks</a>
 </nav>
 </header>
 <section id="profile">
@@ -56,7 +56,7 @@ details{margin:1.15rem 0}summary{cursor:pointer;color:var(--ink);font-weight:650
 <li>Check the <a href="https://github.com/FatelessAI/SkyrimNet-GamePlugin#requirements">SkyrimNet requirements</a>. My list already has SKSE, Address Library, PapyrusUtil, powerofthree’s Papyrus Extender and Tweaks, Prisma UI and Media Keys Fix. Leave <strong>Load EditorIDs</strong> enabled in Tweaks.</li>
 <li>Install <a href="https://github.com/FatelessAI/SkyrimNet-GamePlugin/releases/tag/v1.3.1-rc1">SkyrimNet 1.3.1</a> from <code>SkyrimNet-1.3.1-rc1.zip</code> using MO2’s <strong>Install a new mod from an archive</strong>. Enable the mod and <code>SkyrimNet.esp</code>.</li>
 <li>Launch <strong>PLAY NEFARAM</strong>. While the game is running, open <a href="http://localhost:8080/">http://localhost:8080</a> on the same PC. Complete the setup wizard. I sign in to <a href="https://fateless.ai/">Fateless</a> for dialogue and speech. You can also configure your own provider. Keep your credentials private.</li>
-<li>Load the test save. Face one awake NPC, press <kbd>F1</kbd>, type a greeting and send it. Wait for a spoken reply. Try <kbd>F4</kbd> for voice input. My dashboard key is <kbd>F6</kbd>. Leave continuous mode off during setup. <kbd>F10</kbd> toggles it.</li>
+<li>Load the test save. Face one awake NPC, press your configured text-input key (<kbd>End</kbd> in my current setup; <kbd>F1</kbd> before my hotkey change), type a greeting and send it. Wait for a spoken reply. Try <kbd>F4</kbd> for voice input. My dashboard key is <kbd>F6</kbd>. Leave continuous mode off during setup. <kbd>F10</kbd> toggles it.</li>
 </ol>
 <h3>My voice and conversation settings</h3>
 <p>I use <code>fateless/dialogue</code>, Fateless TTS (<code>fateless/speech</code>) and English Whisper <code>small</code> with GPU support for microphone input. Narration is on and pauses during combat.</p>
@@ -71,6 +71,7 @@ details{margin:1.15rem 0}summary{cursor:pointer;color:var(--ink);font-weight:650
 <tr><th scope="row">Game Master nearby actor radius</th><td>400</td></tr>
 <tr><th scope="row">Check line of sight</th><td>On</td></tr>
 </tbody>
+</table>
 <details><summary>Exact YAML fields</summary>
 <pre><code>dialogue:
   speakerSelector:
@@ -107,7 +108,7 @@ narration:
 <ol>
 <li>Check that JContainers, SkyUI, UIExtensions and <a href="https://www.nexusmods.com/skyrimspecialedition/mods/120352">SKSE Menu Framework v3</a> are enabled. Install <a href="https://github.com/SkyrimScripting/MessageBox/releases/tag/v1">Papyrus MessageBox 1.0</a> and <a href="https://www.nexusmods.com/skyrimspecialedition/mods/84329">Dragonborn Voice Over 2</a> (2.0.2.2). I use no DBVO voice pack.</li>
 <li>On <a href="https://www.nexusmods.com/skyrimspecialedition/mods/81928">Ace Animations – SexLab Port</a>, choose <code>aceanimations_romance_sexlab</code> 1.22f. For P+, check for the registry file below first. If it’s missing, install the contents of the <code>Ace_Romance</code> folder from <a href="https://discord.com/channels/906462751101177886/1147800465531215942">Automated SLSB Conversions 1.0</a> as a separate mod. The Discord link requires server access. Let the conversion overwrite the original pack. Check MO2’s Data tab for <code>SKSE/SexLab/Registry/Ace_Romance.slr</code>. P+ reads the registry automatically.</li>
-<li>Install <a href="https://github.com/naitro2010/SkyrimNet_UDNG/releases/tag/alpha12">SkyrimNet DDUDNG alpha 12</a>. Then install <a href="https://github.com/GoodProvider/SkyrimNet_SexLab/releases/tag/0.37.10">SkyrimNet SexLab 0.37.10</a>. Select <strong>Devious Devices bondage</strong>. Leave the DOM handler, SexLab 1.66 patch and first-time option off. Enable the three bridge plugins listed in <a href="#checks">step 6</a>.</li>
+<li>Install <a href="https://github.com/naitro2010/SkyrimNet_UDNG/releases/tag/alpha12">SkyrimNet DDUDNG alpha 12</a>. Then install <a href="https://github.com/GoodProvider/SkyrimNet_SexLab/releases/tag/0.37.10">SkyrimNet SexLab 0.37.10</a>. Select <strong>Devious Devices bondage</strong>. Leave the DOM handler, SexLab 1.66 patch and first-time option off. Enable the three bridge plugins listed in <a href="#checks">step 7</a>.</li>
 <li>Run <strong>Pandora Behaviour Engine+</strong> through MO2 with your existing NEFARAM selections. Check that Pandora finds <code>Ace_Romance</code> and finishes without errors. The generated files should land in the new Pandora output.</li>
 </ol>
 <p>Keep narration enabled. In the dashboard’s Plugins page, look for <code>severause.severactions</code>, <code>naitro2010.skyrimnet-ddudng</code> and <code>goodprovider.sexlab</code>.</p>
@@ -117,7 +118,7 @@ narration:
 <p>Enable each mod and its plugins in MO2. Test one addition at a time.</p>
 <ul>
 <li><a href="https://github.com/deadohiosky48/SkyrimNet-Relationships/releases/tag/v2.6.1">Relationships 2.6.1</a> tracks friendships and romance. Choose the light-flagged <code>SNRom_Integration.esp</code> for large load orders. If SeverActions still has <strong>Intimacy &amp; Consent</strong> enabled, turn it off to avoid duplicate relationship prompts.</li>
-<li><a href="https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.6">Delectatio et Dominium 0.6.6</a> connects Baka Interactions, FHU Inflation and SlaveTats. I selected those three and the framework, leaving GS Poses and DeD Defeat off. Open the DeD MCM once. My setup includes a local fix for a Mutagen parsing error in <code>SkyrimNet_BakaIntegration.esp</code>. Skip DeD if that error blocks your patcher.</li>
+<li><a href="https://github.com/regalrascal/Delectatio-et-Dominium/releases/tag/v0.6.6">Delectatio et Dominium 0.6.6</a> connects Baka Interactions, FHU Inflation and SlaveTats. I selected those three and the framework, leaving GS Poses and DeD Defeat off. Open the DeD MCM once. My setup includes a <a href="#fix-ded-vmad">local empty-VMAD compatibility fix</a> for a Mutagen parsing error in <code>SkyrimNet_BakaIntegration.esp</code>. The linked notes explain the version-specific repair; they do not supply the patched dependency plugin. Skip DeD if that error blocks your patcher and you do not have a reviewed local build.</li>
 <li><a href="https://github.com/FatelessAI/SkyrimNet-Plugins/tree/1e78f593efd0a291fd7b6fa78612b8926fe742db/plugins/min/seen-not-heard">Seen and Not Heard 1.0.1</a> excludes listed child races from AI conversations. Search the SkyrimNet Plugin Hub for the title. For manual installation, put <code>manifest.json</code> and <code>filters/</code> inside <code>SKSE/Plugins/SkyrimNet/external/min.seen-not-heard/</code>.</li>
 <li><a href="https://github.com/urtubesrclogged/BattleSummaries/releases/tag/v1.7.1">Battle Summaries 1.7.1</a> gives NPCs a record of recent fights. I use the defaults.</li>
 <li><a href="https://github.com/Nosimo-SN/AND-Awareness/releases/tag/v1.2.0">AND-Awareness 1.2.0</a> reads clothing coverage from Advanced Nudity Detection 4.x and its KID files. Stay on 1.2.0 with this setup. <a href="https://github.com/Nosimo-SN/AND-Awareness/releases/tag/v1.2.1">Version 1.2.1</a> requires SkyrimNet 1.4.2.</li>
@@ -127,10 +128,66 @@ narration:
 EnableConstantWhining=0
 EnableANDNudityThoughts=0</code></pre></li>
 </ul>
-<p>My local Sleep Filter, Agreements, Collar Agreements and Device Bargains are separate projects. The public downloads above leave out their custom rules and dialogue.</p>
+<p>The public packages above do not include our custom patches. See <a href="#fixes">our local fixes and additions</a> for the full list and a link to each project’s notes.</p>
+</section>
+<section id="fixes">
+<h2>6. Our local fixes and additions</h2>
+<p>Each link below opens public notes describing the change, requirements, setup limits and rollback. The notes are documentation, not ready-to-install downloads or complete source packages. Modified dependency files stay local; obtain the original mods from their authors using the links above.</p>
+<p>These builds target SkyrimNet 1.3.1 and the versions listed in this guide. Several have only offline checks and still need a live playtest. Keep a pre-install save, install changes as separate MO2 add-ons and check which copy wins. Rebuild or review version-specific overrides when updating their dependencies.</p>
+<ul>
+<li><a href="#fix-ded-vmad">DeD Empty VMAD Compatibility</a></li>
+<li><a href="#fix-fertility-mode">Fertility Mode Compatibility</a></li>
+<li><a href="#fix-scripted-scene-guard">Scripted Scene Guard</a></li>
+<li><a href="#fix-quiet-conversations">Quiet Conversations and Sleep Filter</a></li>
+<li><a href="#fix-quiet-thoughts">Quiet Thoughts</a></li>
+<li><a href="#fix-omnisight">End key, OmniSight capture budget and logging</a></li>
+<li><a href="#fix-agreements">Agreements</a></li>
+<li><a href="#fix-collar-agreements">Collar Agreements</a></li>
+<li><a href="#fix-device-bargains">Device Bargains</a></li>
+<li><a href="#fix-college-dialogue">College Dialogue</a></li>
+<li><a href="#fix-scene-decisions">Scene Decisions</a></li>
+<li><a href="#fix-bodymorph-awareness">Bodymorph transformation awareness</a></li>
+</ul>
+<h3 id="fix-ded-vmad"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/ded-vmad.md">DeD Empty VMAD Compatibility</a></h3>
+<p>Adds the missing empty alias count in DeD 0.6.6’s <code>SkyrimNet_BakaIntegration.esp</code>, allowing Mutagen to parse it. The other records remain unchanged. The separate whole-file override must win over DeD; remove or rebuild it when updating DeD.</p>
+<p><small>The parsing repair passed the original integrity sweep. The modified dependency plugin is a local build, not a download supplied here.</small></p>
+<h3 id="fix-fertility-mode"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/fertility-mode.md">Fertility Mode Compatibility</a></h3>
+<p>Repairs SeverActions’ Fertility Mode bridge for Fertility Mode 3 Fixes and Updates. It reads the actual cycle day and father form instead of missing storage properties. Enable the separate loose-script override at higher priority than SeverActions; it adds no plugin.</p>
+<p><small>Enabled in the current test profile. Compilation and round-trip checks passed; confirmation from a fresh gameplay log is still pending.</small></p>
+<h3 id="fix-scripted-scene-guard"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/scripted-scene-guard.md">Scripted Scene Guard</a></h3>
+<p>Defers generated SexLab-bridge replies while SexLab Survival owns a begging transaction with the player and its current client. Survival’s native success, refusal and reward dialogue keeps control. It does not grant a missed reward or rewrite old memories.</p>
+<p><small>Built for SexLab bridge 0.37.10. Offline bytecode checks passed; live playtesting is still needed. The rebuilt dependency script stays local.</small></p>
+<h3 id="fix-quiet-conversations"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/quiet-conversations.md">Quiet Conversations and Sleep Filter</a></h3>
+<p>The conversation settings reduce the nearby cast and use strict speaker selection. Sleep Filter excludes marked sleeping NPCs and recognized bed occupants from AI conversations. It needs SPID and the enabled <code>ANQ_SkyrimNetSleep.esp</code>. The same project records the SeverActions Extras and Daegon outfit-patch selections.</p>
+<p><small>Installed in the test profile. The filter can miss custom sleep animations and does not stop already queued or forced dialogue. Test sleep, waking and ordinary conversation on a copied save.</small></p>
+<h3 id="fix-quiet-thoughts"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/quiet-thoughts.md">Quiet Thoughts</a></h3>
+<p>Shares one 300-second cooldown across device thoughts and the two frequent Messageless Immersion events, with the two standalone triggers disabled to prevent double handling. This is additional to the three Messageless Immersion INI settings above.</p>
+<p><small>Log replay estimates fewer thought responses; it is not a live rate guarantee. A routine event can suppress an important one during the cooldown, and there is no queue.</small></p>
+<h3 id="fix-omnisight"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/omnisight.md">End key, OmniSight capture budget and logging</a></h3>
+<p>Text input is now <kbd>End</kbd>, replacing F1 to avoid the profiler shortcut conflict. OmniSight uses one concurrent capture, a 120-second cooldown, longer location refresh intervals and a 12-per-hour cap. General and actor image limits are 768 and 1024. Logging is set to <code>info</code>.</p>
+<p><small>The linked notes provide the exact fields and manual setup. Saved settings and MO2 winners were verified; in-game key behavior, capture limits and hitch improvement still need testing. This does not make framebuffer readback asynchronous.</small></p>
+<h3 id="fix-agreements"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/agreements.md">Agreements</a></h3>
+<p>Records confirmed terms, checks supported objectives and tracks settlement separately from an NPC’s generated promises. The current prototype includes advances and service balances, verified duties, free-lesson refunds, carriage fares, passage and encounter/grievance records. <kbd>Right Ctrl + Home</kbd> opens its journal.</p>
+<p><small>Local prototype with a new ESL-flagged plugin. Recent payment and travel paths have simulated tests and still need live validation. Confirm actual terms and transfers; generated dialogue alone does not prove completion.</small></p>
+<h3 id="fix-collar-agreements"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/collar-agreements.md">Collar Agreements</a></h3>
+<p>Records a confirmed service collar and supports voluntary orders, release and the Faralda tuition advance. <kbd>Right Ctrl + End</kbd> confirms a negotiated deal or opens the service menu. The current advance is 3000 gold, with 250 per full service day and 50 for a verified NPC-issued order; explicit refusal adds 50.</p>
+<p><small>Requires Device Bargains, the DD/UDNG bridge and the matching Agreements build for the advance ledger. Its player-alias override must win over Device Bargains and the original bridge. It does not start Submissive Lola or automatically rewrite an old deal.</small></p>
+<h3 id="fix-device-bargains"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/device-bargains.md">Device Bargains</a></h3>
+<p>Adds confirmed gold, favor, free or intimacy bargains for device removal, including an exact named item or a selected batch. An intimacy offer covers at most four eligible devices. Protected items stay excluded, and the script verifies the agreed removals before payment or an optional scene request.</p>
+<p><small>Requires the DD/UDNG bridge and its player-unequip permission. Keep it enabled beneath Collar Agreements. The new handoff delay is an attempted UI-race mitigation and still needs live confirmation and cancellation tests.</small></p>
+<h3 id="fix-college-dialogue"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/college-dialogue.md">College Dialogue</a></h3>
+<p>Scopes the player biography by character name and live race, gives Tolfdir current spell/form context, and asks Enthir to state concrete terms without treating curiosity as acceptance. It changes prompt context, not rewards or quest stages.</p>
+<p><small>Four generated overlay files, built against the local profiles. Offline template checks are not a live model test. Preserve any newer profile-editor changes before replacing an overlay.</small></p>
+<h3 id="fix-scene-decisions"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/scene-decisions.md">Scene Decisions</a></h3>
+<p>Guides the bridge toward a supported scene action after both adults accept a specific immediate offer, preserving the agreed method and roles. An undress-only request, future plan or refusal should not start a scene. The project also provides a specific action and animation-tag setting.</p>
+<p><small>Local prompt/action/scene configuration. Model decisions, bridge confirmation and actual animation selection require live testing; a prompt cannot guarantee the selected action.</small></p>
+<h3 id="fix-bodymorph-awareness"><a href="https://github.com/SomeGameStuff/nefaram-files/blob/gh-pages/skyrimnet-fixes/bodymorph-awareness.md">Bodymorph transformation awareness</a></h3>
+<p>Gives nearby NPCs with line of sight current context for the five Bodymorph forms and their mastery tiers. It distinguishes a brief rehearsal from the ordinary form, recognizes the same player and discourages repeated or invented observations.</p>
+<p><small>Requires the matching local Bodymorph Alterations build and its live effects/globals. This is a prompt integration, not a standalone public mod; live dialogue still needs validation.</small></p>
+<p>For the three connected bargain projects, keep the original DD/UDNG bridge and Device Bargains enabled. Collar Agreements must supply the winning player-alias script. Build or restore Agreements and Collar Agreements together. Their notes describe the additional SkyMessage, PapyrusUtil, DD and animation dependencies; the base setup above does not install this custom stack.</p>
 </section>
 <section id="checks">
-<h2>6. Check the load order and test</h2>
+<h2>7. Check the load order and test</h2>
 <p>This is the relative order of the public plugins in MO2’s right pane. Skip entries for mods you left out. Keep the rest of NEFARAM in its existing order.</p>
 <pre><code>SkyrimNet.esp
 SeverActions.esp
@@ -142,6 +199,7 @@ DeD_Framework.esp
 SkyrimNet_BakaIntegration.esp
 SNRom_Integration.esp
 SNMI_Papyrus_Bridge.esp</code></pre>
+<p>The custom Sleep Filter additionally needs <code>ANQ_SkyrimNetSleep.esp</code>; Agreements also has its own ESL-flagged plugin. Follow their project notes if using local builds. Script-only fixes do not add another right-pane plugin, but their left-pane file priority still matters.</p>
 <p>Check for missing masters before launching. On the copied save, try a conversation, a follower command and a short scene. Confirm you regain control when the scene ends. Save to a new slot and reload.</p>
 <p>If the dashboard won’t open, confirm that Skyrim is running through SKSE and check <code>Documents/My Games/Skyrim Special Edition/SKSE/SkyrimNet.log</code>. If an add-on is missing, check its folder in MO2’s Data tab for an extra <code>Data</code> directory.</p>
 <p>To go back, exit Skyrim, switch to your original MO2 profile and load a save from before the installation.</p>
